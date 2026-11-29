@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-11-29T00:38:59Z; **32/32** query windows succeeded. 1,516 distinct identifiers; 0 new to the candidate queue.
+Latest pass: 2026-11-29T08:18:22Z; **32/32** query windows succeeded. 1,496 distinct identifiers; 0 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 
@@ -151,7 +151,7 @@ These are ranked search windows. New identifiers go through primary metadata ver
 | General computer use | computer use agents | 80 / 80 | success |
 | Grounding evaluation | GUI grounding benchmark | 80 / 80 | success |
 | Mobile learning | mobile GUI agent reinforcement learning | 80 / 80 | success |
-| Web data and evaluation | web agent dataset benchmark | 80 / 80 | success |
+| Web data and evaluation | web agent dataset benchmark | 55 / 80 | success |
 | Safety and security | computer use agent safety | 80 / 80 | success |
 | Memory and planning | GUI agent memory planning | 80 / 80 | success |
 | Desktop platforms | desktop computer use agent Windows macOS Linux | 80 / 80 | success |

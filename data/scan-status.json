@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-11-29T08:16:48Z",
+  "id": "scan:2026-11-29T16:14:08Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-11-29T08:16:48Z",
-  "finished_at": "2026-11-29T08:22:36Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46241817379",
+  "started_at": "2026-11-29T16:14:08Z",
+  "finished_at": "2026-11-29T16:18:20Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46282815795",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -42,19 +42,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1496,
+    "unique_identifiers": 1516,
     "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-11-29T08:18:34Z",
-    "finished_at": "2026-11-29T08:22:01Z",
+    "started_at": "2026-11-29T16:15:45Z",
+    "finished_at": "2026-11-29T16:17:42Z",
     "ok": false,
     "exit_code": 1,
     "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-11-29T08:22:35Z",
+      "checked_at": "2026-11-29T16:18:19Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -68,24 +68,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-11-29T08:16:49Z",
-      "finished_at": "2026-11-29T08:17:22Z",
+      "started_at": "2026-11-29T16:14:10Z",
+      "finished_at": "2026-11-29T16:14:40Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-11-29T08:17:22Z",
-      "finished_at": "2026-11-29T08:18:23Z",
+      "started_at": "2026-11-29T16:14:40Z",
+      "finished_at": "2026-11-29T16:15:34Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-11-29T08:18:23Z",
-      "finished_at": "2026-11-29T08:18:23Z",
+      "started_at": "2026-11-29T16:15:34Z",
+      "finished_at": "2026-11-29T16:15:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -97,23 +97,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-11-29T08:18:23Z",
-      "finished_at": "2026-11-29T08:18:24Z",
+      "started_at": "2026-11-29T16:15:35Z",
+      "finished_at": "2026-11-29T16:15:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-11-29T08:18:34Z",
-      "finished_at": "2026-11-29T08:22:01Z",
+      "started_at": "2026-11-29T16:15:45Z",
+      "finished_at": "2026-11-29T16:17:42Z",
       "ok": false,
       "exit_code": 1,
       "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-11-29T08:22:35Z",
+        "checked_at": "2026-11-29T16:18:19Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -126,16 +126,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-11-29T08:22:01Z",
-      "finished_at": "2026-11-29T08:22:07Z",
+      "started_at": "2026-11-29T16:17:42Z",
+      "finished_at": "2026-11-29T16:17:49Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-11-29T08:22:07Z",
-      "finished_at": "2026-11-29T08:22:25Z",
+      "started_at": "2026-11-29T16:17:49Z",
+      "finished_at": "2026-11-29T16:18:09Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -148,16 +148,16 @@
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "22228ea27c304b558dedf666eb665e8e",
+    "round_id": "ed5ccf4445ab4a3e878e8684105d9ed6",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 163,
-    "responses_received": 163,
+    "requests_reserved": 151,
+    "responses_received": 151,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "github_candidates": 22
+      "github_candidates": 10
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -172,15 +172,15 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 2,
       "arxiv.org": 2,
-      "api.github.com": 22
+      "api.github.com": 10
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-11-29T08:22:40.297343+00:00"
+      "api.github.com": "2026-11-29T16:18:21.376083+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "9f9c93fd619eeb9d2b5f5ae78ec6c54b10280ae550dba5b9469da651337663e2",
+    "ledger_sha256": "a0e07eb8a11f0b2246ed6feebe8a7d9af750a2e999a77c586312d67d2026e82d",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

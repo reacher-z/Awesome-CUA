@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-11-30T00:37:54Z",
+  "id": "scan:2026-11-30T08:21:32Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-11-30T00:37:54Z",
-  "finished_at": "2026-11-30T00:41:47Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46330020901",
+  "started_at": "2026-11-30T08:21:32Z",
+  "finished_at": "2026-11-30T08:27:14Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46380947958",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -23,16 +23,59 @@
     "candidates": 9925
   },
   "after": {
-    "resources": 6624,
-    "bibliographic_records": 2942,
-    "arxiv_archive_records": 4250,
+    "resources": 6631,
+    "bibliographic_records": 2949,
+    "arxiv_archive_records": 4257,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9925
+    "candidates": 9932
   },
-  "new_papers": [],
-  "new_candidate_count": 0,
+  "new_papers": [
+    {
+      "id": "arxiv:2611.35635",
+      "name": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+      "url": "https://arxiv.org/abs/2611.35635",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.35691",
+      "name": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
+      "url": "https://arxiv.org/abs/2611.35691",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.35786",
+      "name": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+      "url": "https://arxiv.org/abs/2611.35786",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.36290",
+      "name": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "url": "https://arxiv.org/abs/2611.36290",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.36377",
+      "name": "Harness Tax for GUI Agents",
+      "url": "https://arxiv.org/abs/2611.36377",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.36484",
+      "name": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+      "url": "https://arxiv.org/abs/2611.36484",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.36988",
+      "name": "Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen",
+      "url": "https://arxiv.org/abs/2611.36988",
+      "review_status": "metadata_verified"
+    }
+  ],
+  "new_candidate_count": 7,
   "pending_metadata_changes": 17,
   "source_fetches": {
     "successful": 103,
@@ -43,57 +86,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1517,
-    "new_candidates": 0
+    "new_candidates": 2
   },
   "candidate_observations": {
-    "started_at": "2026-11-30T00:39:01Z",
-    "finished_at": "2026-11-30T00:40:32Z",
-    "ok": true,
-    "exit_code": 0,
-    "error": null,
-    "state": "rate_limited",
-    "complete": false,
-    "scan_status": "rate_limited",
-    "run_id": "run:d06ede4be0e475c960eb76fd",
-    "request_attempted": true,
-    "successful_responses": 0,
-    "requests_attempted": 6,
-    "new_unique_repositories": 0,
-    "total_unique_repositories": 10252,
-    "pending_queries": 129,
-    "unknown_requests": 6,
-    "epoch_id": "epoch:7af5896d0fa831b031e99cdd",
-    "query_status_counts": {
-      "observed_pages_exhausted": 388,
-      "pending": 129,
-      "split": 23,
-      "superseded_input": 104
-    },
-    "rejected_rows": {},
-    "settled_unknown_requests": 5,
-    "warnings": [
-      "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
-      "1 GitHub candidate requests have no accepted metadata response."
-    ],
-    "notices": [
-      "5 existing GitHub candidate names now redirect, return 404 or are forks; the answers are recorded and those names are skipped for 30 days."
-    ],
-    "files": {
-      "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-      "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
-      "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
-    },
-    "published": true,
-    "network_reservations": 6,
-    "staged_files": {
-      "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-      "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
-      "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
-    },
-    "comparison_context_rebound": true,
+    "started_at": "2026-11-30T08:22:53Z",
+    "finished_at": "2026-11-30T08:26:33Z",
+    "ok": false,
+    "deferred": true,
+    "error": "Stage exceeded 220 seconds; last verified records retained.",
+    "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-11-30T00:41:46Z",
+      "checked_at": "2026-11-30T08:27:13Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -107,98 +111,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-11-30T00:37:55Z",
-      "finished_at": "2026-11-30T00:38:16Z",
+      "started_at": "2026-11-30T08:21:34Z",
+      "finished_at": "2026-11-30T08:22:02Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-11-30T00:38:16Z",
-      "finished_at": "2026-11-30T00:38:52Z",
+      "started_at": "2026-11-30T08:22:02Z",
+      "finished_at": "2026-11-30T08:22:43Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-11-30T00:38:52Z",
-      "finished_at": "2026-11-30T00:38:52Z",
+      "started_at": "2026-11-30T08:22:43Z",
+      "finished_at": "2026-11-30T08:22:43Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-11-30T00:38:52Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-11-30T00:38:52Z",
-      "finished_at": "2026-11-30T00:38:53Z",
+      "started_at": "2026-11-30T08:22:43Z",
+      "finished_at": "2026-11-30T08:22:44Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-11-30T00:39:01Z",
-      "finished_at": "2026-11-30T00:40:32Z",
-      "ok": true,
-      "exit_code": 0,
-      "error": null,
-      "state": "rate_limited",
-      "complete": false,
-      "scan_status": "rate_limited",
-      "run_id": "run:d06ede4be0e475c960eb76fd",
-      "request_attempted": true,
-      "successful_responses": 0,
-      "requests_attempted": 6,
-      "new_unique_repositories": 0,
-      "total_unique_repositories": 10252,
-      "pending_queries": 129,
-      "unknown_requests": 6,
-      "epoch_id": "epoch:7af5896d0fa831b031e99cdd",
-      "query_status_counts": {
-        "observed_pages_exhausted": 388,
-        "pending": 129,
-        "split": 23,
-        "superseded_input": 104
-      },
-      "rejected_rows": {},
-      "settled_unknown_requests": 5,
-      "warnings": [
-        "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
-        "1 GitHub candidate requests have no accepted metadata response."
-      ],
-      "notices": [
-        "5 existing GitHub candidate names now redirect, return 404 or are forks; the answers are recorded and those names are skipped for 30 days."
-      ],
-      "files": {
-        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-        "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
-        "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
-      },
-      "published": true,
-      "baseline_files": {
-        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-        "github-candidates-manifest.json": "21bfb68bd027030bdaf9a0cebde791ed46768b0f7e01ec552f081f3fca039cde",
-        "github-candidate-progress.json": "d4994ad72c6649d7311c7d6c6440712a450d64acf8757f44feed5c9ad795f1c8"
-      },
-      "ready_to_publish": false,
-      "network_reservations": 6,
-      "staged_files": {
-        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-        "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
-        "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
-      },
-      "comparison_context_rebound": true,
+      "started_at": "2026-11-30T08:22:53Z",
+      "finished_at": "2026-11-30T08:26:33Z",
+      "ok": false,
+      "deferred": true,
+      "error": "Stage exceeded 220 seconds; last verified records retained.",
+      "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-11-30T00:41:46Z",
+        "checked_at": "2026-11-30T08:27:13Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -211,40 +169,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-11-30T00:40:40Z",
-      "finished_at": "2026-11-30T00:40:46Z",
+      "started_at": "2026-11-30T08:26:33Z",
+      "finished_at": "2026-11-30T08:26:41Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-11-30T00:41:24Z",
-      "finished_at": "2026-11-30T00:41:38Z",
+      "started_at": "2026-11-30T08:26:41Z",
+      "finished_at": "2026-11-30T08:27:01Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
-    "1 GitHub candidate requests have no accepted metadata response."
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
-  "network_deferred_only": false,
+  "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "24e6d53e942745d5bf913b99b06b1ea6",
+    "round_id": "9a8609ff3f3f4446b07ffb2df83a7afe",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 148,
-    "responses_received": 148,
+    "requests_reserved": 166,
+    "responses_received": 166,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
-      "github_candidates": 6
+      "harvest": 1,
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -259,15 +216,15 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 6
+      "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-11-30T00:40:58.798535+00:00"
+      "api.github.com": "2026-11-30T08:27:16.873574+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "195e17002c1928247b0422e5e0559616f5a10a88200a349ef0e0ccdb8086591a",
+    "ledger_sha256": "7e9c1178b4c70359e2a8f9ed3e976e4a26d0f7b9bdceff2f30980e3fe2f65c49",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

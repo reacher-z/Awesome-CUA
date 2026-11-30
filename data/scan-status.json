@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-11-29T16:14:08Z",
+  "id": "scan:2026-11-30T00:37:54Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-11-29T16:14:08Z",
-  "finished_at": "2026-11-29T16:18:20Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46282815795",
+  "started_at": "2026-11-30T00:37:54Z",
+  "finished_at": "2026-11-30T00:41:47Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46330020901",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -42,25 +42,64 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1516,
+    "unique_identifiers": 1517,
     "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-11-29T16:15:45Z",
-    "finished_at": "2026-11-29T16:17:42Z",
-    "ok": false,
-    "exit_code": 1,
-    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
-    "published": false,
+    "started_at": "2026-11-30T00:39:01Z",
+    "finished_at": "2026-11-30T00:40:32Z",
+    "ok": true,
+    "exit_code": 0,
+    "error": null,
+    "state": "rate_limited",
+    "complete": false,
+    "scan_status": "rate_limited",
+    "run_id": "run:d06ede4be0e475c960eb76fd",
+    "request_attempted": true,
+    "successful_responses": 0,
+    "requests_attempted": 6,
+    "new_unique_repositories": 0,
+    "total_unique_repositories": 10252,
+    "pending_queries": 129,
+    "unknown_requests": 6,
+    "epoch_id": "epoch:7af5896d0fa831b031e99cdd",
+    "query_status_counts": {
+      "observed_pages_exhausted": 388,
+      "pending": 129,
+      "split": 23,
+      "superseded_input": 104
+    },
+    "rejected_rows": {},
+    "settled_unknown_requests": 5,
+    "warnings": [
+      "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
+      "1 GitHub candidate requests have no accepted metadata response."
+    ],
+    "notices": [
+      "5 existing GitHub candidate names now redirect, return 404 or are forks; the answers are recorded and those names are skipped for 30 days."
+    ],
+    "files": {
+      "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+      "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
+      "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
+    },
+    "published": true,
+    "network_reservations": 6,
+    "staged_files": {
+      "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+      "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
+      "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
+    },
+    "comparison_context_rebound": true,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-11-29T16:18:19Z",
+      "checked_at": "2026-11-30T00:41:46Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
         "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-        "github-candidates-manifest.json": "21bfb68bd027030bdaf9a0cebde791ed46768b0f7e01ec552f081f3fca039cde",
-        "github-candidate-progress.json": "d4994ad72c6649d7311c7d6c6440712a450d64acf8757f44feed5c9ad795f1c8"
+        "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
+        "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
       },
       "repositories": 10252
     }
@@ -68,96 +107,144 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-11-29T16:14:10Z",
-      "finished_at": "2026-11-29T16:14:40Z",
+      "started_at": "2026-11-30T00:37:55Z",
+      "finished_at": "2026-11-30T00:38:16Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-11-29T16:14:40Z",
-      "finished_at": "2026-11-29T16:15:34Z",
+      "started_at": "2026-11-30T00:38:16Z",
+      "finished_at": "2026-11-30T00:38:52Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-11-29T16:15:34Z",
-      "finished_at": "2026-11-29T16:15:35Z",
+      "started_at": "2026-11-30T00:38:52Z",
+      "finished_at": "2026-11-30T00:38:52Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": true,
-      "source_retrieved_at": "2026-11-29T00:38:59Z"
+      "cache_used": false,
+      "rate_limited": false,
+      "deferred": false
     },
     {
       "name": "harvest",
-      "started_at": "2026-11-29T16:15:35Z",
-      "finished_at": "2026-11-29T16:15:35Z",
+      "started_at": "2026-11-30T00:38:52Z",
+      "finished_at": "2026-11-30T00:38:53Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-11-29T16:15:45Z",
-      "finished_at": "2026-11-29T16:17:42Z",
-      "ok": false,
-      "exit_code": 1,
-      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
-      "published": false,
+      "started_at": "2026-11-30T00:39:01Z",
+      "finished_at": "2026-11-30T00:40:32Z",
+      "ok": true,
+      "exit_code": 0,
+      "error": null,
+      "state": "rate_limited",
+      "complete": false,
+      "scan_status": "rate_limited",
+      "run_id": "run:d06ede4be0e475c960eb76fd",
+      "request_attempted": true,
+      "successful_responses": 0,
+      "requests_attempted": 6,
+      "new_unique_repositories": 0,
+      "total_unique_repositories": 10252,
+      "pending_queries": 129,
+      "unknown_requests": 6,
+      "epoch_id": "epoch:7af5896d0fa831b031e99cdd",
+      "query_status_counts": {
+        "observed_pages_exhausted": 388,
+        "pending": 129,
+        "split": 23,
+        "superseded_input": 104
+      },
+      "rejected_rows": {},
+      "settled_unknown_requests": 5,
+      "warnings": [
+        "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
+        "1 GitHub candidate requests have no accepted metadata response."
+      ],
+      "notices": [
+        "5 existing GitHub candidate names now redirect, return 404 or are forks; the answers are recorded and those names are skipped for 30 days."
+      ],
+      "files": {
+        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+        "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
+        "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
+      },
+      "published": true,
+      "baseline_files": {
+        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+        "github-candidates-manifest.json": "21bfb68bd027030bdaf9a0cebde791ed46768b0f7e01ec552f081f3fca039cde",
+        "github-candidate-progress.json": "d4994ad72c6649d7311c7d6c6440712a450d64acf8757f44feed5c9ad795f1c8"
+      },
+      "ready_to_publish": false,
+      "network_reservations": 6,
+      "staged_files": {
+        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+        "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
+        "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
+      },
+      "comparison_context_rebound": true,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-11-29T16:18:19Z",
+        "checked_at": "2026-11-30T00:41:46Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
           "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-          "github-candidates-manifest.json": "21bfb68bd027030bdaf9a0cebde791ed46768b0f7e01ec552f081f3fca039cde",
-          "github-candidate-progress.json": "d4994ad72c6649d7311c7d6c6440712a450d64acf8757f44feed5c9ad795f1c8"
+          "github-candidates-manifest.json": "04a25bb4230733bb9d43c90f0be8ced16c35255e6a61922df092bfad2878fddd",
+          "github-candidate-progress.json": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2"
         },
         "repositories": 10252
       }
     },
     {
       "name": "build",
-      "started_at": "2026-11-29T16:17:42Z",
-      "finished_at": "2026-11-29T16:17:49Z",
+      "started_at": "2026-11-30T00:40:40Z",
+      "finished_at": "2026-11-30T00:40:46Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-11-29T16:17:49Z",
-      "finished_at": "2026-11-29T16:18:09Z",
+      "started_at": "2026-11-30T00:41:24Z",
+      "finished_at": "2026-11-30T00:41:38Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
+    "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
+    "1 GitHub candidate requests have no accepted metadata response."
   ],
   "rate_limit_only": false,
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "ed5ccf4445ab4a3e878e8684105d9ed6",
+    "round_id": "24e6d53e942745d5bf913b99b06b1ea6",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 151,
-    "responses_received": 151,
+    "requests_reserved": 148,
+    "responses_received": 148,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "github_candidates": 10
+      "recent_arxiv": 1,
+      "github_candidates": 6
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -170,17 +257,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 2,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 10
+      "api.github.com": 6
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-11-29T16:18:21.376083+00:00"
+      "api.github.com": "2026-11-30T00:40:58.798535+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "a0e07eb8a11f0b2246ed6feebe8a7d9af750a2e999a77c586312d67d2026e82d",
+    "ledger_sha256": "195e17002c1928247b0422e5e0559616f5a10a88200a349ef0e0ccdb8086591a",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

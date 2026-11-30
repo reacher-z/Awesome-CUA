@@ -1,10 +1,10 @@
 {
   "active_catalog_context": {
-    "records": 6624,
+    "records": 6631,
     "role": "Comparison context only; not the observation source, selection, or approval.",
-    "sha256": "2c9c1933e3afb348b3cc91b77399f4d99bfc2b5a1ddf50c719406f029415425c"
+    "sha256": "18ee9cb2412734a339c16be9bbcdd12b5bcec128d05a777114d776783ec09100"
   },
-  "checkpoint_state_sha256": "51d64e13c539b71970256ec4bb145d41675b452e97fdfed25906a6e2e9ac5c92",
+  "checkpoint_state_sha256": "2a329d7dd51f10c8aa199043f87854978a65a19b5e2437df8f4f79a63e6829c9",
   "count": {
     "unit": "repositories",
     "value": 10252
@@ -2641,6 +2641,31 @@
         }
       },
       "id": "01948ab796526a240ea02812bb38bb333225f68bc21e1cad503ba032bf2042a1"
+    },
+    {
+      "files": {
+        "candidate-reviews.json": {
+          "bytes": 1666016,
+          "sha256": "6bb5e92d23409a3ba6dfd5ff2fb36727292c0ddd84b5fcfc661f5f66623a0009"
+        },
+        "candidates.jsonl": {
+          "bytes": 12819827,
+          "sha256": "c4004fb6072567205bba03680290da6d570cd57ad9cd7346be2fdd8d71140c4c"
+        },
+        "catalog.jsonl": {
+          "bytes": 15719044,
+          "sha256": "18ee9cb2412734a339c16be9bbcdd12b5bcec128d05a777114d776783ec09100"
+        },
+        "primary-evidence.jsonl": {
+          "bytes": 5490770,
+          "sha256": "10c2f2fce7e354578ee323a3fb17067c1dcaeee3ea20903ffbc4d7d96702ff0a"
+        },
+        "repository-aliases.json": {
+          "bytes": 74877,
+          "sha256": "bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452"
+        }
+      },
+      "id": "b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6"
     }
   ],
   "manifest_schema": "/schemas/github-candidate-observation-manifest.schema.json",
@@ -4210,10 +4235,16 @@
     "limit": "Bounded observed requests, not an exhaustive GitHub/CUA census. Per-query totals and overlapping shards are not a global union.",
     "queries": [
       {
+        "id": "existing:b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6",
+        "input_id": "b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6",
+        "kind": "existing",
+        "status": "pending"
+      },
+      {
         "id": "existing:01948ab796526a240ea02812bb38bb333225f68bc21e1cad503ba032bf2042a1",
         "input_id": "01948ab796526a240ea02812bb38bb333225f68bc21e1cad503ba032bf2042a1",
         "kind": "existing",
-        "status": "pending"
+        "status": "superseded_input"
       },
       {
         "id": "existing:f29cca61d8ed24e350aa56569b262d18e71c373b5ca79bcc5b88a1cf8a2f1f19",
@@ -10236,7 +10267,7 @@
       "fetch_failed": 4,
       "fork_not_recorded": 7,
       "quarantined": 5,
-      "rate_limited": 19,
+      "rate_limited": 20,
       "redirect_not_followed": 83,
       "unavailable": 10
     },
@@ -11548,16 +11579,28 @@
         "requests_attempted": 6,
         "started_at": "2026-11-30T00:39:18.477526+00:00",
         "status": "rate_limited"
+      },
+      {
+        "accepted_metadata_rows": 0,
+        "after_unique_repositories": 10252,
+        "before_unique_repositories": 10252,
+        "finished_at": "2026-11-30T16:17:43.209201+00:00",
+        "id": "run:efddee62ded5c09d22ed70ea",
+        "input_id": "b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6",
+        "new_unique_repositories": 0,
+        "requests_attempted": 1,
+        "started_at": "2026-11-30T16:17:31.380004+00:00",
+        "status": "rate_limited"
       }
     ]
   },
   "schema": "/schemas/github-candidate-observation.schema.json",
   "schema_version": 1,
   "scope": "candidate-observations",
-  "source_ledger_sha256": "e5a724d618fa1c0f5ba46f8010035b2857625a9a5b84aa9f35131d98ab2f1a87",
+  "source_ledger_sha256": "7a2847ca0d34dba3e955847177dd6ad8a55fe56a84ec3a56fa28234cd56398e9",
   "supporting_primary_bodies": 604,
   "verification": {
-    "baseline_checkpoint_sha256": "d4994ad72c6649d7311c7d6c6440712a450d64acf8757f44feed5c9ad795f1c8",
+    "baseline_checkpoint_sha256": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2",
     "baseline_observation_sha256": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
     "historical_raw_replayed": false,
     "mode": "incremental_retained_replay",

@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-662 source-reviewed resources tagged `mobile-navigation`. Curated metadata; unknown facts are shown as —.
+663 source-reviewed resources tagged `mobile-navigation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (31)](#benchmarks) · [Datasets (38)](#datasets) · [Models (85)](#models) · [Agents (92)](#agents) · [Frameworks (54)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (19)](#infrastructure) · [Products (6)](#products) · [Learning resources (5)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (260)](#papers)
+**Contents:** [Benchmarks (31)](#benchmarks) · [Datasets (38)](#datasets) · [Models (85)](#models) · [Agents (92)](#agents) · [Frameworks (54)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (19)](#infrastructure) · [Products (7)](#products) · [Learning resources (5)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (260)](#papers)
 
 ## Benchmarks
 
@@ -434,6 +434,7 @@
 | --- | --- | --- | --- | --- |
 | [agent-qa](https://vostride.com) | — | cross-platform, web, android, ios | A QA agent that runs plain-language tests against web, Android, and iOS apps. It navigates user flows, verifies outcomes, and stores validated run evidence for reuse. | [✓ 2026‑11‑09](https://vostride.com) |
 | [AskUI](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) | — | android | AskUI runs plain-language Android app tests through visual screen interaction on devices and emulators, with screenshot traces and CI integrations. | [✓ 2026‑11‑09](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) |
+| [Droid](https://github.com/AlexanderDetkov/droid) | — | android | Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone. | [✓ 2026‑11‑30](https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/README.md) |
 | [FluidGPT](https://fluiz.ai/benchmark) | — | android | Android agent product presented through recorded AndroidWorld runs. Fluiz reports completion of 116 tasks across 20 apps through screen interaction. | [✓ 2026‑11‑09](https://fluiz.ai/benchmark) |
 | [Tongyi UI Agent API](https://help.aliyun.com/zh/model-studio/ui-agent-api) | — | cross-platform, desktop, windows | Alibaba Cloud Model Studio API that returns the next GUI action with its reasoning for a screenshot and task, with a mobile pipeline and a PC pipeline using planner, worker, reflector and memory agents. | [✓ 2026‑10‑19](https://help.aliyun.com/zh/model-studio/ui-agent-api.md) |
 | [Wuying Agentic Mobile](https://help.aliyun.com/zh/ecp/what-is-cloud-phone-mobile-use-agent) | — | android | Alibaba Cloud Wuying service that runs Qwen-driven agents (MobileUseAgent with OpenClaw) in cloud Android containers to carry out natural-language tasks across apps, for process automation and app testing. | [✓ 2026‑10‑19](https://help.aliyun.com/zh/ecp/what-is-cloud-phone-mobile-use-agent.md) |

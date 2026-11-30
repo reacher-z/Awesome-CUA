@@ -201777,5 +201777,26 @@
     "reviewed_at": "2026-11-10T05:24:09Z",
     "read_basis": "Scan-backlog review 2026-11-10: primary source (README) fetched 2026-11-10T05:00:54Z; new scan find decided by a Claude reviewer agent from primary sources; independent verifier agent (claude-reviewer + verifier); deterministic checker on quotes, vocabulary and summary rules.",
     "reviewed_sha256": "92c6b362bb5f14bf1517476b73b0fc329accaa94d27599316c75007cb2ae045d"
+  },
+  {
+    "name": "Droid",
+    "kind": "product",
+    "url": "https://github.com/AlexanderDetkov/droid",
+    "environments": [
+      "android"
+    ],
+    "topics": [
+      "mobile-navigation",
+      "cross-app",
+      "automation"
+    ],
+    "summary": "Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone.",
+    "verify_terms": [
+      "Droid"
+    ],
+    "scope": "core",
+    "editorial_reviewed": true,
+    "reviewed_sha256": "103fe57a2ee0f162f2535a2910f3a6c69b9868ff442bc1921b4f7525f2b9a1e4",
+    "reviewed_at": "2026-11-30T04:40:00Z"
   }
 ]

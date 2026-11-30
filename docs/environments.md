@@ -11,7 +11,7 @@ Environment facets come from the editorial review and overlap: a resource tagged
 | [Windows](environments/windows.md) | 587 | 14 | 13 | 22 | 491 | 3 | 44 |
 | [macOS](environments/macos.md) | 597 | 11 | 16 | 18 | 529 | 5 | 18 |
 | [Linux](environments/linux.md) | 550 | 25 | 26 | 21 | 449 | 4 | 25 |
-| [Android](environments/android.md) | 745 | 44 | 74 | 100 | 292 | 4 | 231 |
+| [Android](environments/android.md) | 746 | 44 | 74 | 100 | 293 | 4 | 231 |
 | [iOS](environments/ios.md) | 120 | 2 | 7 | 7 | 90 | 1 | 13 |
 | [HarmonyOS](environments/harmonyos.md) | 10 | · | · | · | 6 | · | 4 |
 | [Cross-platform](environments/cross-platform.md) | 758 | 28 | 34 | 144 | 408 | 19 | 125 |

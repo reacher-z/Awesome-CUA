@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-745 source-reviewed resources tagged `android`. Curated metadata; unknown facts are shown as —.
+746 source-reviewed resources tagged `android`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (44)](#benchmarks) · [Datasets (74)](#datasets) · [Models (100)](#models) · [Agents (88)](#agents) · [Frameworks (102)](#frameworks) · [Tools (74)](#tools) · [Infrastructure (22)](#infrastructure) · [Products (6)](#products) · [Learning resources (4)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (229)](#papers)
+**Contents:** [Benchmarks (44)](#benchmarks) · [Datasets (74)](#datasets) · [Models (100)](#models) · [Agents (88)](#agents) · [Frameworks (102)](#frameworks) · [Tools (74)](#tools) · [Infrastructure (22)](#infrastructure) · [Products (7)](#products) · [Learning resources (4)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (229)](#papers)
 
 ## Benchmarks
 
@@ -552,6 +552,7 @@
 | [agent-qa](https://vostride.com) | — | cross-platform, web, android, ios | A QA agent that runs plain-language tests against web, Android, and iOS apps. It navigates user flows, verifies outcomes, and stores validated run evidence for reuse. | [✓ 2026‑11‑09](https://vostride.com) |
 | [AskUI](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) | — | android | AskUI runs plain-language Android app tests through visual screen interaction on devices and emulators, with screenshot traces and CI integrations. | [✓ 2026‑11‑09](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) |
 | [Case Flow](https://github.com/dongxinsuperman/case-flow-ai) | — | cross-platform, web, android, ios, harmonyos | Case Flow is a visual test workbench that sends cases to phone and web executors, then gathers run status, reports, and evidence for review. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/dongxinsuperman/case-flow-ai/HEAD/README.md) |
+| [Droid](https://github.com/AlexanderDetkov/droid) | — | android | Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone. | [✓ 2026‑11‑30](https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/README.md) |
 | [FluidGPT](https://fluiz.ai/benchmark) | — | android | Android agent product presented through recorded AndroidWorld runs. Fluiz reports completion of 116 tasks across 20 apps through screen interaction. | [✓ 2026‑11‑09](https://fluiz.ai/benchmark) |
 | [Wuying Agentic Mobile](https://help.aliyun.com/zh/ecp/what-is-cloud-phone-mobile-use-agent) | — | android | Alibaba Cloud Wuying service that runs Qwen-driven agents (MobileUseAgent with OpenClaw) in cloud Android containers to carry out natural-language tasks across apps, for process automation and app testing. | [✓ 2026‑10‑19](https://help.aliyun.com/zh/ecp/what-is-cloud-phone-mobile-use-agent.md) |
 | [Wuying Cloud Phone](https://www.aliyun.com/product/cloud-phone) | — | android | Alibaba Cloud service of virtual Android phones run on ARM servers and streamed to users' devices, sold with a built-in Mobile Use Agent and an Agentic Mobile option that runs Qwen-driven agents in the phones. | [✓ 2026‑10‑20](https://www.aliyun.com/product/cloud-phone) |

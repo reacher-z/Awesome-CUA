@@ -2,17 +2,17 @@
 
 [Home](../README.md) · [Full arXiv bibliography](papers.md) · [Methodology](methodology.md)
 
-5,347 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
+5,348 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
 
 | Topic | All | Benchmarks | Datasets | Models | Systems | Learning resources | Papers | Newest reviewed paper |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Web navigation](topics/web-navigation.md) | 1,767 | 127 | 64 | 83 | 1,118 | 19 | 356 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
-| [Automation](topics/automation.md) | 1,636 | 11 | 1 | 15 | 1,454 | 17 | 138 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
+| [Automation](topics/automation.md) | 1,637 | 11 | 1 | 15 | 1,455 | 17 | 138 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
 | [Evaluation](topics/evaluation.md) | 1,541 | 307 | 101 | 29 | 257 | 12 | 835 | [GUI Grounding for Computer-Use Agents: A Survey](https://doi.org/10.20944/preprints202611.0431.v1) · 2026-11-04 |
 | [Tool integration](topics/tool-integration.md) | 1,402 | 32 | 5 | 55 | 1,157 | 8 | 145 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Screen understanding](topics/screen-understanding.md) | 1,018 | 26 | 67 | 165 | 520 | 5 | 235 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [GUI grounding](topics/grounding.md) | 1,014 | 34 | 81 | 255 | 339 | 3 | 302 | [GUI Grounding for Computer-Use Agents: A Survey](https://doi.org/10.20944/preprints202611.0431.v1) · 2026-11-04 |
-| [Mobile navigation](topics/mobile-navigation.md) | 662 | 31 | 38 | 85 | 239 | 5 | 264 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
+| [Mobile navigation](topics/mobile-navigation.md) | 663 | 31 | 38 | 85 | 240 | 5 | 264 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
 | [Data generation](topics/data-generation.md) | 641 | 5 | 154 | 16 | 110 | 1 | 355 | [MKD2World: A Typed Spatial MarkDown World Model For Web Agents](https://arxiv.org/abs/2611.06544) · 2026-11-04 |
 | [Planning](topics/planning.md) | 564 | 11 | 12 | 60 | 172 | 4 | 305 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Workflows](topics/workflow.md) | 563 | 30 | 9 | 3 | 369 | 10 | 142 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
@@ -33,7 +33,7 @@
 | [UI design](topics/ui-design.md) | 141 | 13 | 6 | 9 | 56 | 1 | 56 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
 | [Interaction history](topics/interaction-history.md) | 121 | 2 | 7 | 6 | 12 | · | 94 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [Reward models](topics/reward-models.md) | 114 | 7 | 7 | 17 | 12 | · | 71 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) · 2026-10-29 |
-| [Cross-app](topics/cross-app.md) | 100 | 21 | 4 | 6 | 20 | 1 | 48 | [From Interaction to Capability: Task Advancement as State and Supervision for GUI Agents](https://arxiv.org/abs/2610.37482) · 2026-10-27 |
+| [Cross-app](topics/cross-app.md) | 101 | 21 | 4 | 6 | 21 | 1 | 48 | [From Interaction to Capability: Task Advancement as State and Supervision for GUI Agents](https://arxiv.org/abs/2610.37482) · 2026-10-27 |
 | [World models](topics/world-models.md) | 91 | 1 | 9 | 16 | 13 | · | 52 | [MKD2World: A Typed Spatial MarkDown World Model For Web Agents](https://arxiv.org/abs/2611.06544) · 2026-11-04 |
 | [Video](topics/video.md) | 86 | 5 | 17 | 10 | 14 | 1 | 39 | [CUA-Master: Scaling Computer-use Agents through Open-World Recursive Improvements](https://arxiv.org/abs/2611.03126) · 2026-11-02 |
 | [Industry](topics/industry.md) | 67 | 1 | · | 2 | 38 | · | 26 | [Build or Adopt? Custom-Built vs. General-Purpose LLM Agent Harnesses for Automotive GUI Testing](https://arxiv.org/abs/2610.33636) · 2026-10-24 |

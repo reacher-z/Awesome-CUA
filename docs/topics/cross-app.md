@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-100 source-reviewed resources tagged `cross-app`. Curated metadata; unknown facts are shown as —.
+101 source-reviewed resources tagged `cross-app`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (21)](#benchmarks) · [Datasets (4)](#datasets) · [Models (6)](#models) · [Agents (11)](#agents) · [Frameworks (3)](#frameworks) · [Tools (4)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (1)](#products) · [Learning resources (1)](#learning-resources) · [Papers (48)](#papers)
+**Contents:** [Benchmarks (21)](#benchmarks) · [Datasets (4)](#datasets) · [Models (6)](#models) · [Agents (11)](#agents) · [Frameworks (3)](#frameworks) · [Tools (4)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (2)](#products) · [Learning resources (1)](#learning-resources) · [Papers (48)](#papers)
 
 ## Benchmarks
 
@@ -95,11 +95,10 @@ All entries in this section: cross-platform, desktop, web.
 
 ## Products
 
-All entries in this section: web.
-
-| Resource | Publisher | Description | Evidence |
-| --- | --- | --- | --- |
-| [Narada Code and OperatorMini](https://narada.ai/blog/introducing-narada-code-operatormini) | — | Narada Code develops and tests computer-use workflows, then revises them after failures. OperatorMini executes the instructions for repeatable web and enterprise tasks. | [✓ 2026‑11‑09](https://narada.ai/blog/introducing-narada-code-operatormini) |
+| Resource | Publisher | Environments | Description | Evidence |
+| --- | --- | --- | --- | --- |
+| [Droid](https://github.com/AlexanderDetkov/droid) | — | android | Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone. | [✓ 2026‑11‑30](https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/README.md) |
+| [Narada Code and OperatorMini](https://narada.ai/blog/introducing-narada-code-operatormini) | — | web | Narada Code develops and tests computer-use workflows, then revises them after failures. OperatorMini executes the instructions for repeatable web and enterprise tasks. | [✓ 2026‑11‑09](https://narada.ai/blog/introducing-narada-code-operatormini) |
 
 ## Learning resources
 

@@ -6,7 +6,7 @@ Curated metadata. Each entry links its first-party evidence. Unknown facts are s
 
 *Publisher* is a reviewed `published_by` relation. *Evidence* links the reviewed first-party snapshot and its retrieval date.
 
-**75 resources:** [Web (46)](#web) · [Desktop (6)](#desktop) · [Mobile (4)](#mobile) · [Cross-platform (19)](#cross-platform)
+**76 resources:** [Web (46)](#web) · [Desktop (6)](#desktop) · [Mobile (5)](#mobile) · [Cross-platform (19)](#cross-platform)
 
 Resources tagged with environments from more than one family are listed under *Cross-platform*; their exact environments stay in the table.
 
@@ -85,6 +85,7 @@ All entries in this section: android.
 | Resource | Publisher | Description | Evidence |
 | --- | --- | --- | --- |
 | [AskUI](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) | — | AskUI runs plain-language Android app tests through visual screen interaction on devices and emulators, with screenshot traces and CI integrations. | [✓ 2026‑11‑09](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) |
+| [Droid](https://github.com/AlexanderDetkov/droid) | — | Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone. | [✓ 2026‑11‑30](https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/README.md) |
 | [FluidGPT](https://fluiz.ai/benchmark) | — | Android agent product presented through recorded AndroidWorld runs. Fluiz reports completion of 116 tasks across 20 apps through screen interaction. | [✓ 2026‑11‑09](https://fluiz.ai/benchmark) |
 | [Wuying Agentic Mobile](https://help.aliyun.com/zh/ecp/what-is-cloud-phone-mobile-use-agent) | — | Alibaba Cloud Wuying service that runs Qwen-driven agents (MobileUseAgent with OpenClaw) in cloud Android containers to carry out natural-language tasks across apps, for process automation and app testing. | [✓ 2026‑10‑19](https://help.aliyun.com/zh/ecp/what-is-cloud-phone-mobile-use-agent.md) |
 | [Wuying Cloud Phone](https://www.aliyun.com/product/cloud-phone) | — | Alibaba Cloud service of virtual Android phones run on ARM servers and streamed to users' devices, sold with a built-in Mobile Use Agent and an Agentic Mobile option that runs Qwen-driven agents in the phones. | [✓ 2026‑10‑20](https://www.aliyun.com/product/cloud-phone) |

@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,636 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
+1,637 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (293)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (44)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
+**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (293)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (45)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
 
 ## Benchmarks
 
@@ -1503,6 +1503,7 @@ All entries in this section: cross-platform, desktop, windows, macos, linux, ios
 | [Copilot Studio computer use](https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use) | [Microsoft](https://www.microsoft.com/) | windows, desktop, web | Copilot Studio agent tool that operates websites and Windows desktop apps on a configured machine through a computer-using model, with stored credentials, site and app allow lists and human supervision. | [✓ 2026‑10‑18](https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use) |
 | [dassi](https://www.dassi.ai) | — | web | Side-panel extension for Chrome, Edge and Brave whose agent reads pages, takes screenshots, clicks, types, fills forms and manages tabs in the user's signed-in browser, with saved skills, schedules and a choice of model. | [✓ 2026‑10‑20](https://www.dassi.ai) |
 | [Dex](https://www.joindex.com) | — | web | ThirdLayer's Chrome extension that keeps an operational memory of a user's work tools and runs agents that navigate tabs and fill forms in the browser, alongside Gmail, Slack and CRM integrations. | [✓ 2026‑10‑19](https://www.joindex.com) |
+| [Droid](https://github.com/AlexanderDetkov/droid) | — | android | Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone. | [✓ 2026‑11‑30](https://raw.githubusercontent.com/AlexanderDetkov/droid/HEAD/README.md) |
 | [ego(lite)](https://lite.ego.app) | — | web, desktop | A Chromium browser that lets AI agents automate signed-in websites through an agent skill, with separate workspaces for agent tasks and page snapshots for navigation. | [✓ 2026‑11‑09](https://lite.ego.app) |
 | [Fellou](https://fellou.ai/) | — | web, desktop, macos | Fellou's agentic browser, which drafts a step-by-step plan for review and then browses, fills forms and runs scheduled or parallel tasks; a Computer Use mode extends it to local apps and files. | [✓ 2026‑10‑19](https://fellou.ai/) |
 | [Firecrawl](https://www.firecrawl.dev) | — | web | Hosted web data API for AI agents that searches and scrapes pages into Markdown or JSON, with an Interact endpoint and browser sandbox in which prompts or Playwright code click, type and fill forms. | [✓ 2026‑10‑20](https://docs.firecrawl.dev/introduction.md) |

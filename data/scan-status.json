@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-01T00:45:22Z",
+  "id": "scan:2026-12-01T00:55:57Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-01T00:45:22Z",
-  "finished_at": "2026-12-01T00:49:19Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46547746153",
+  "started_at": "2026-12-01T00:55:57Z",
+  "finished_at": "2026-12-01T01:00:54Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46548254951",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,13 +14,13 @@
     ]
   },
   "before": {
-    "resources": 6631,
-    "bibliographic_records": 2949,
-    "arxiv_archive_records": 4257,
+    "resources": 6633,
+    "bibliographic_records": 2951,
+    "arxiv_archive_records": 4259,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9932
+    "candidates": 9934
   },
   "after": {
     "resources": 6633,
@@ -31,21 +31,8 @@
     "curated_resources": 3629,
     "candidates": 9934
   },
-  "new_papers": [
-    {
-      "id": "arxiv:2611.35506",
-      "name": "Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing",
-      "url": "https://arxiv.org/abs/2611.35506",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2611.35800",
-      "name": "Specializing LLM Agents for Natural Language GUI Test Execution",
-      "url": "https://arxiv.org/abs/2611.35800",
-      "review_status": "metadata_verified"
-    }
-  ],
-  "new_candidate_count": 2,
+  "new_papers": [],
+  "new_candidate_count": 0,
   "pending_metadata_changes": 18,
   "source_fetches": {
     "successful": 103,
@@ -59,15 +46,15 @@
     "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-01T00:46:37Z",
-    "finished_at": "2026-12-01T00:48:50Z",
+    "started_at": "2026-12-01T00:57:04Z",
+    "finished_at": "2026-12-01T01:00:26Z",
     "ok": false,
     "exit_code": 1,
     "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-01T00:49:18Z",
+      "checked_at": "2026-12-01T01:00:53Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -81,53 +68,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-01T00:45:23Z",
-      "finished_at": "2026-12-01T00:45:52Z",
+      "started_at": "2026-12-01T00:55:58Z",
+      "finished_at": "2026-12-01T00:56:21Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-01T00:45:52Z",
-      "finished_at": "2026-12-01T00:46:28Z",
+      "started_at": "2026-12-01T00:56:21Z",
+      "finished_at": "2026-12-01T00:56:57Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-01T00:46:28Z",
-      "finished_at": "2026-12-01T00:46:30Z",
+      "started_at": "2026-12-01T00:56:57Z",
+      "finished_at": "2026-12-01T00:56:57Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 2,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-01T00:46:29Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-01T00:46:30Z",
-      "finished_at": "2026-12-01T00:46:30Z",
+      "started_at": "2026-12-01T00:56:57Z",
+      "finished_at": "2026-12-01T00:56:57Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-01T00:46:37Z",
-      "finished_at": "2026-12-01T00:48:50Z",
+      "started_at": "2026-12-01T00:57:04Z",
+      "finished_at": "2026-12-01T01:00:26Z",
       "ok": false,
       "exit_code": 1,
       "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-01T00:49:18Z",
+        "checked_at": "2026-12-01T01:00:53Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -140,16 +126,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-01T00:48:50Z",
-      "finished_at": "2026-12-01T00:48:56Z",
+      "started_at": "2026-12-01T01:00:26Z",
+      "finished_at": "2026-12-01T01:00:32Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-01T00:48:56Z",
-      "finished_at": "2026-12-01T00:49:11Z",
+      "started_at": "2026-12-01T01:00:32Z",
+      "finished_at": "2026-12-01T01:00:46Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -162,17 +148,16 @@
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "fb8bc19d43124737b2ba1ec90c276435",
+    "round_id": "a6866c74552647868d3333e6286c9ff3",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 156,
-    "responses_received": 156,
+    "requests_reserved": 165,
+    "responses_received": 165,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
-      "github_candidates": 14
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -185,17 +170,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 3,
+      "export.arxiv.org": 2,
       "arxiv.org": 2,
-      "api.github.com": 14
+      "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-01T00:49:33.629510+00:00"
+      "api.github.com": "2026-12-01T01:01:10.025223+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "ca3f2850d3a6cd564285e7a36a21ffbb060caf534016e68747d3b156cfd104a5",
+    "ledger_sha256": "50d221359ee74d10123e92b68a7189d6d9e523e924c09c062fb483b036473622",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

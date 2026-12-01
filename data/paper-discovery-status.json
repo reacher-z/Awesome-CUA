@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "started_at": "2026-11-30T16:16:35Z",
-  "finished_at": "2026-11-30T16:17:05Z",
+  "started_at": "2026-12-01T00:45:53Z",
+  "finished_at": "2026-12-01T00:46:28Z",
   "provider": "huggingface_papers_search",
   "requested_refresh": true,
   "status": "success",
@@ -21,14 +21,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=computer+use+agents&limit=80",
-        "retrieved_at": "2026-11-30T16:16:35Z",
+        "retrieved_at": "2026-12-01T00:45:53Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=computer+use+agents&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "07eef0c6b77538e8dd63b2eb36746c201e0032062cb8b17ef8d8c8d2275f496d",
-        "bytes": 608906,
+        "sha256": "886d3a1ef06b87c7e3b272b0b4ff1d99daacf0528e4fadc6a40b57867cabb195",
+        "bytes": 608907,
         "request_attempted": true
       },
       "identifiers": [
@@ -130,14 +130,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+grounding+benchmark&limit=80",
-        "retrieved_at": "2026-11-30T16:16:36Z",
+        "retrieved_at": "2026-12-01T00:45:54Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+grounding+benchmark&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "386f78dffad8c349144017846c49dade7f0aa0f7886aaaa1ed933e6734a6232a",
-        "bytes": 573150,
+        "sha256": "46de3d9dfd74fe5dddc1473e4ab685551b3edcd6876e87ba65b49b839212d9af",
+        "bytes": 573151,
         "request_attempted": true
       },
       "identifiers": [
@@ -239,13 +239,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=mobile+GUI+agent+reinforcement+learning&limit=80",
-        "retrieved_at": "2026-11-30T16:16:37Z",
+        "retrieved_at": "2026-12-01T00:45:55Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=mobile+GUI+agent+reinforcement+learning&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "a4374e1e2f1ab5067f84c304e47573af250d5cc265f77692eea259ffa2464de8",
+        "sha256": "f9a015aead7a3cf9cc23d518afa933308267c57047eb043bdd852d30a585d2a1",
         "bytes": 588140,
         "request_attempted": true
       },
@@ -348,13 +348,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=web+agent+dataset+benchmark&limit=80",
-        "retrieved_at": "2026-11-30T16:16:38Z",
+        "retrieved_at": "2026-12-01T00:45:57Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=web+agent+dataset+benchmark&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "88baa4c14a1d3b06ec5bbcc360437af72cc172e02d4b3e42faab49159358cc39",
+        "sha256": "468e58828336ef4dc3ecbf14034d17159d8d076520beb8406800e27b5e93ed6b",
         "bytes": 579559,
         "request_attempted": true
       },
@@ -457,13 +457,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=computer+use+agent+safety&limit=80",
-        "retrieved_at": "2026-11-30T16:16:39Z",
+        "retrieved_at": "2026-12-01T00:45:58Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=computer+use+agent+safety&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "bb186c2388e329549687a959f8580d5e92baca14450eb5de88ac6e09a01cfeb9",
+        "sha256": "7db1bb1beb7ee5f445bf4c2e3c1b34fddfe308eac6120a2794b47b9eb820ee4f",
         "bytes": 547526,
         "request_attempted": true
       },
@@ -566,14 +566,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+memory+planning&limit=80",
-        "retrieved_at": "2026-11-30T16:16:40Z",
+        "retrieved_at": "2026-12-01T00:45:59Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+memory+planning&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "e639843a882b5e80e60ca5787f47b794092aeabc8b2dc6f6ddac2c24d0611923",
-        "bytes": 566938,
+        "sha256": "71a61b451347f206ba9ec69a386d9889f14235040e0b25a198acd6853d424a4d",
+        "bytes": 566937,
         "request_attempted": true
       },
       "identifiers": [
@@ -675,14 +675,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=desktop+computer+use+agent+Windows+macOS+Linux&limit=80",
-        "retrieved_at": "2026-11-30T16:16:41Z",
+        "retrieved_at": "2026-12-01T00:46:00Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=desktop+computer+use+agent+Windows+macOS+Linux&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "5b14467af2d6c4ea9500bd83c39fa77f11e4296785b792a8c69e447e555b02c5",
-        "bytes": 588465,
+        "sha256": "1f7e404f7aebece229e1b29a0d3dbf6d616a6bc90c224a2b983296988bf9c9cf",
+        "bytes": 588773,
         "request_attempted": true
       },
       "identifiers": [
@@ -784,13 +784,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=Android+smartphone+GUI+agent+automation&limit=80",
-        "retrieved_at": "2026-11-30T16:16:41Z",
+        "retrieved_at": "2026-12-01T00:46:01Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=Android+smartphone+GUI+agent+automation&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "f3bce00345b38b43767c2790300962683a5b864048da0e380724e2189db348e9",
+        "sha256": "3886b4e5d305c9e538541d0cfb2bdbc8a683e9fbbcc420414d9f3ab63cea7d4c",
         "bytes": 583627,
         "request_attempted": true
       },
@@ -893,14 +893,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=iOS+iPhone+GUI+agent+benchmark&limit=80",
-        "retrieved_at": "2026-11-30T16:16:42Z",
+        "retrieved_at": "2026-12-01T00:46:02Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=iOS+iPhone+GUI+agent+benchmark&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "4cdb84b159eadedee51cd76e559a0f8e3cad543a70debb56b2561c3ab1045391",
-        "bytes": 591941,
+        "sha256": "290130ab4aa2269871787e7962a96e37ac0e2ac3183f361331c67c469f40c6c2",
+        "bytes": 592249,
         "request_attempted": true
       },
       "identifiers": [
@@ -1002,13 +1002,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=HarmonyOS+mobile+GUI+agent&limit=80",
-        "retrieved_at": "2026-11-30T16:16:43Z",
+        "retrieved_at": "2026-12-01T00:46:03Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=HarmonyOS+mobile+GUI+agent&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "2a6a6a7db9fabceb5c1134a63595d6e0d0714fab3bbe6fdc93b982dd016b0a1d",
+        "sha256": "dd06b56dc13da499aebfe69be14bd53d98e73c224561dab2548a1f2393bcdf5a",
         "bytes": 589082,
         "request_attempted": true
       },
@@ -1111,14 +1111,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+screen+understanding+interface+element+detection&limit=80",
-        "retrieved_at": "2026-11-30T16:16:44Z",
+        "retrieved_at": "2026-12-01T00:46:04Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+screen+understanding+interface+element+detection&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "73991101f44c887a800107f883282510e5d0f76c54e8bcf705c594299b40a870",
-        "bytes": 538982,
+        "sha256": "3758de913b634ee4a575742bba63d25f35cdf56d63110d1fe15d355f27066e9a",
+        "bytes": 538983,
         "request_attempted": true
       },
       "identifiers": [
@@ -1220,13 +1220,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=screenshot+visual+grounding+click+localization+agent&limit=80",
-        "retrieved_at": "2026-11-30T16:16:45Z",
+        "retrieved_at": "2026-12-01T00:46:05Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=screenshot+visual+grounding+click+localization+agent&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "f677ea24b38973a9750a940537844ac432fbe386a051fc66ffa378e3b03d88ae",
+        "sha256": "f640e5f1d0ee3e7fb48b7655095766fbb283d5e851b20716d9c04fe557c3596b",
         "bytes": 537057,
         "request_attempted": true
       },
@@ -1329,13 +1329,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=visual+web+navigation+browser+agent&limit=80",
-        "retrieved_at": "2026-11-30T16:16:46Z",
+        "retrieved_at": "2026-12-01T00:46:06Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=visual+web+navigation+browser+agent&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "b7f574e0f848ef0d99b2cc7e7e6a8a74da658d5754079c824a478292c184ab13",
+        "sha256": "326b1775090c7e9dba5942a15453537da789178e64f191c23bebaf3ab2ed65a7",
         "bytes": 553331,
         "request_attempted": true
       },
@@ -1438,14 +1438,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=cross+application+multi+app+GUI+agents&limit=80",
-        "retrieved_at": "2026-11-30T16:16:47Z",
+        "retrieved_at": "2026-12-01T00:46:07Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=cross+application+multi+app+GUI+agents&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "1e5027ceff1bd82987a993ee20777859fc2a3cd2b29f8e0861691393ab481fcc",
-        "bytes": 613793,
+        "sha256": "f1ff8ef3899f4aac0b26cb3a3ceb8bcde85fef64ee745cf59e37ac8a62af21ee",
+        "bytes": 614101,
         "request_attempted": true
       },
       "identifiers": [
@@ -1547,13 +1547,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=long+horizon+computer+use+agent+workflow+planning&limit=80",
-        "retrieved_at": "2026-11-30T16:16:48Z",
+        "retrieved_at": "2026-12-01T00:46:08Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=long+horizon+computer+use+agent+workflow+planning&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "7f4b075d19f1b609417618f4cb21fcc419bca2b13ca5cc352b543b82642f3238",
+        "sha256": "48569d51170d24b2f63923a92802eeb466436cdf28d88117240cc140f05ca691",
         "bytes": 594117,
         "request_attempted": true
       },
@@ -1656,13 +1656,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+episodic+memory+self+reflection&limit=80",
-        "retrieved_at": "2026-11-30T16:16:49Z",
+        "retrieved_at": "2026-12-01T00:46:09Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+episodic+memory+self+reflection&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "7b82a69545249eda0f47f7c3c499999fc543cb79c1c03de574344d5170b42b43",
+        "sha256": "2f65aa5351d90c078328248574a29a8dfee5342c7424373737578a7daeb143b9",
         "bytes": 551426,
         "request_attempted": true
       },
@@ -1765,14 +1765,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=computer+use+agent+online+reinforcement+learning+rewards&limit=80",
-        "retrieved_at": "2026-11-30T16:16:49Z",
+        "retrieved_at": "2026-12-01T00:46:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=computer+use+agent+online+reinforcement+learning+rewards&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "35dc561674c45c8ca05660fe962a3e72b5a5d0107a9e5101a455aa67b70776db",
-        "bytes": 529080,
+        "sha256": "5e9df0f782f971a23415a87e8085ca700a72b138cb21a6ba3695e25306e1e30a",
+        "bytes": 529082,
         "request_attempted": true
       },
       "identifiers": [
@@ -1874,13 +1874,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+imitation+learning+human+demonstration+trajectories&limit=80",
-        "retrieved_at": "2026-11-30T16:16:50Z",
+        "retrieved_at": "2026-12-01T00:46:12Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+imitation+learning+human+demonstration+trajectories&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "80275bcc889e052354723836d0afedeb205d1a7e6359a9902ed798c1c92df8d9",
+        "sha256": "df653ece817228954ad8cb9c0d6be734048ca014855d91f8ecf2801e0b0d9f91",
         "bytes": 506530,
         "request_attempted": true
       },
@@ -1983,13 +1983,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=synthetic+GUI+agent+training+data+generation&limit=80",
-        "retrieved_at": "2026-11-30T16:16:51Z",
+        "retrieved_at": "2026-12-01T00:46:13Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=synthetic+GUI+agent+training+data+generation&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "9498feff5993b9af41611d6d7fa66d715cf9ac171a44a6d728d86d2db4fbc788",
+        "sha256": "125c775710892166712361f9e8d43b3c5968cd0a2eae7e4cd1fa02fe86edd1a1",
         "bytes": 620086,
         "request_attempted": true
       },
@@ -2092,13 +2092,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=computer+use+benchmark+task+evaluation+state+verification&limit=80",
-        "retrieved_at": "2026-11-30T16:16:52Z",
+        "retrieved_at": "2026-12-01T00:46:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=computer+use+benchmark+task+evaluation+state+verification&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "fb387d8747b89a155c316647b8162e25cf8049b70fe6d56e0094cbcb9820c247",
+        "sha256": "3f2bec0e9a1a334e5e6d1ac0cd5df0d0450ee039a02e975fbcc38942d79bd8e6",
         "bytes": 558854,
         "request_attempted": true
       },
@@ -2201,14 +2201,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=professional+software+GUI+agent+CAD+Blender+3D&limit=80",
-        "retrieved_at": "2026-11-30T16:16:53Z",
+        "retrieved_at": "2026-12-01T00:46:15Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=professional+software+GUI+agent+CAD+Blender+3D&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "c87dbc9b01e40c263bdbff8ea9e4891e4d4d18c9847698e095cc5dea70efc497",
-        "bytes": 530725,
+        "sha256": "cf3ad2e8a38ec48529f18a0bdcac99d4e7be0f727405c37c4b7be40348424ead",
+        "bytes": 530727,
         "request_attempted": true
       },
       "identifiers": [
@@ -2310,14 +2310,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=spreadsheets+presentations+documents+computer+use+agents&limit=80",
-        "retrieved_at": "2026-11-30T16:16:54Z",
+        "retrieved_at": "2026-12-01T00:46:16Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=spreadsheets+presentations+documents+computer+use+agents&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "b7cd110765426d758c656b401506e23e640ee513daa984bd792e589088011df6",
-        "bytes": 531933,
+        "sha256": "98864bc01c1344df990952f2a67693cd51440f35cccd732783bbd5fe163aee1f",
+        "bytes": 531934,
         "request_attempted": true
       },
       "identifiers": [
@@ -2419,13 +2419,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=accessibility+assistive+multimodal+GUI+agents&limit=80",
-        "retrieved_at": "2026-11-30T16:16:55Z",
+        "retrieved_at": "2026-12-01T00:46:17Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=accessibility+assistive+multimodal+GUI+agents&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "0ba11581e4654662a8896fa3110d2e001913fb46ce21c3b93b3a718132ecb096",
+        "sha256": "9fbeddb06dd895f7a77b0ad49a417d4f56dc2009d5cde82bee44b165d0f2d344",
         "bytes": 546709,
         "request_attempted": true
       },
@@ -2528,14 +2528,14 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+robustness+dynamic+interfaces+distribution+shift&limit=80",
-        "retrieved_at": "2026-11-30T16:16:56Z",
+        "retrieved_at": "2026-12-01T00:46:18Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+robustness+dynamic+interfaces+distribution+shift&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "28f40eb9187d3cd72a4e0fc9e765574ae319f64d37b3b5e527a68d4e89516c23",
-        "bytes": 557872,
+        "sha256": "a3f2deae883e4f4c929ff4d5cba8fcc35b9fb88a71024464d3ae14f46fce99d8",
+        "bytes": 557873,
         "request_attempted": true
       },
       "identifiers": [
@@ -2637,13 +2637,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=browser+GUI+agent+prompt+injection+adversarial+security&limit=80",
-        "retrieved_at": "2026-11-30T16:16:57Z",
+        "retrieved_at": "2026-12-01T00:46:19Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=browser+GUI+agent+prompt+injection+adversarial+security&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "35bdf7fc2c9ffb5e0c870bb0e59c0addb5c97ccf69b8b2a05befbd65e2b60b14",
+        "sha256": "8abf2983af657365c2deecc3490862c2188f01b64cc119c30154393a275388e2",
         "bytes": 510060,
         "request_attempted": true
       },
@@ -2746,13 +2746,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+human+collaboration+clarification+intervention&limit=80",
-        "retrieved_at": "2026-11-30T16:16:57Z",
+        "retrieved_at": "2026-12-01T00:46:20Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+human+collaboration+clarification+intervention&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "13a7fb240867a82e2e8688f4150f6ddf878c24dddf443b38dbc229e5fac7c1b7",
+        "sha256": "316e7c5bad5ba2155cd685b8faae595a72ee7d3c1d40fcd19cff6d8346631df4",
         "bytes": 517048,
         "request_attempted": true
       },
@@ -2855,13 +2855,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+efficiency+latency+visual+token+compression&limit=80",
-        "retrieved_at": "2026-11-30T16:16:58Z",
+        "retrieved_at": "2026-12-01T00:46:21Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+efficiency+latency+visual+token+compression&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "a2c6fff3a16ee57298af1eec49e33fddf99eb6af0e74ce76d0ca8060572624d3",
+        "sha256": "aae1b2e5c4485f68856d968d171bc6c0f4a08eb2371c949911a8d76b7a851262",
         "bytes": 528911,
         "request_attempted": true
       },
@@ -2964,13 +2964,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=open+source+GUI+model+computer+use+checkpoint&limit=80",
-        "retrieved_at": "2026-11-30T16:16:59Z",
+        "retrieved_at": "2026-12-01T00:46:22Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=open+source+GUI+model+computer+use+checkpoint&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "b47ed1847e2642d463a14c9c7b2f70a73801305ca32b060bd295301024c78133",
+        "sha256": "22f47cbf10e6e7c6779b0816e69af80288738b31635f6f105aa0a4d98b6a8460",
         "bytes": 559169,
         "request_attempted": true
       },
@@ -3073,13 +3073,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=visual+workflow+automation+robotic+process+automation+agents&limit=80",
-        "retrieved_at": "2026-11-30T16:17:00Z",
+        "retrieved_at": "2026-12-01T00:46:23Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=visual+workflow+automation+robotic+process+automation+agents&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "580367c4632a806e37393bc67943475b0c5375f08381ccdbfad5d06f851b74d6",
+        "sha256": "a59389fb36b723d552ff1b29f6a2a16de7745b1bd16154cfabac55cc48e98391",
         "bytes": 548703,
         "request_attempted": true
       },
@@ -3182,13 +3182,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=multilingual+GUI+agent+interface+grounding&limit=80",
-        "retrieved_at": "2026-11-30T16:17:01Z",
+        "retrieved_at": "2026-12-01T00:46:24Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=multilingual+GUI+agent+interface+grounding&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "501dc2aa70fb9f2bd91dc606fb787d429fa7b2cf0f15a91e4cf86babc0b09b23",
+        "sha256": "e2d2267bd5d6ebc363ff9500668be490076cd023545a9be2c4f8ac015e627f32",
         "bytes": 588371,
         "request_attempted": true
       },
@@ -3291,13 +3291,13 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=GUI+agent+software+testing+interface+exploration&limit=80",
-        "retrieved_at": "2026-11-30T16:17:02Z",
+        "retrieved_at": "2026-12-01T00:46:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+software+testing+interface+exploration&limit=80",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "efe0cfdfc9abd28d03c33c71ab91606706a07d1d6624febb93c416ed21bf4616",
+        "sha256": "29e3c82506a0d034e7aa6ffb15426662b9873aaffb66bafbe905f94819102164",
         "bytes": 575503,
         "request_attempted": true
       },
@@ -3400,7 +3400,7 @@
       "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
       "evidence": {
         "url": "https://huggingface.co/api/papers/search?q=%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2+%E6%99%BA%E8%83%BD%E4%BD%93+%E6%89%8B%E6%9C%BA+%E7%94%B5%E8%84%91%E6%93%8D%E4%BD%9C&limit=80",
-        "retrieved_at": "2026-11-30T16:17:03Z",
+        "retrieved_at": "2026-12-01T00:46:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,

@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-02T08:24:43Z",
+  "id": "scan:2026-12-02T16:21:01Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-02T08:24:43Z",
-  "finished_at": "2026-12-02T08:30:08Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46840975955",
+  "started_at": "2026-12-02T16:21:01Z",
+  "finished_at": "2026-12-02T16:26:38Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/46924675027",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -20,22 +20,107 @@
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9948
+    "candidates": 9956
   },
   "after": {
-    "resources": 6647,
-    "bibliographic_records": 2965,
-    "arxiv_archive_records": 4273,
+    "resources": 6661,
+    "bibliographic_records": 2979,
+    "arxiv_archive_records": 4287,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9956
+    "candidates": 9964
   },
-  "new_papers": [],
+  "new_papers": [
+    {
+      "id": "arxiv:2611.39550",
+      "name": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
+      "url": "https://arxiv.org/abs/2611.39550",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.40425",
+      "name": "High-Fidelity $CZ$ gate via Measurement-Based Quantum Computation Using Spin-1 $XXZ$ Chains",
+      "url": "https://arxiv.org/abs/2611.40425",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.41383",
+      "name": "PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks",
+      "url": "https://arxiv.org/abs/2611.41383",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.41393",
+      "name": "From Suspicious Signals to Crashes: Guiding Bug-Driven GUI Testing via Code-Inspired Tracing",
+      "url": "https://arxiv.org/abs/2611.41393",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.41434",
+      "name": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "url": "https://arxiv.org/abs/2611.41434",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.41444",
+      "name": "Beyond Static GUI Agent: Evolving LLM-based GUI Testing via Dynamic Memory",
+      "url": "https://arxiv.org/abs/2611.41444",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.00491",
+      "name": "ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift",
+      "url": "https://arxiv.org/abs/2612.00491",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.00870",
+      "name": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+      "url": "https://arxiv.org/abs/2612.00870",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.00985",
+      "name": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "url": "https://arxiv.org/abs/2612.00985",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.01122",
+      "name": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "url": "https://arxiv.org/abs/2612.01122",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.01720",
+      "name": "PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding",
+      "url": "https://arxiv.org/abs/2612.01720",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.02298",
+      "name": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "url": "https://arxiv.org/abs/2612.02298",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.02439",
+      "name": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+      "url": "https://arxiv.org/abs/2612.02439",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.02456",
+      "name": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456",
+      "review_status": "metadata_verified"
+    }
+  ],
   "new_candidate_count": 8,
-  "pending_metadata_changes": 18,
+  "pending_metadata_changes": 21,
   "source_fetches": {
-    "successful": 101,
+    "successful": 103,
     "total": 103,
     "retired": 1
   },
@@ -43,18 +128,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1518,
-    "new_candidates": 6
+    "new_candidates": 2
   },
   "candidate_observations": {
-    "started_at": "2026-12-02T08:25:50Z",
-    "finished_at": "2026-12-02T08:29:30Z",
+    "started_at": "2026-12-02T16:22:23Z",
+    "finished_at": "2026-12-02T16:26:03Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-02T08:30:07Z",
+      "checked_at": "2026-12-02T16:26:37Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -68,55 +153,53 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-02T08:24:44Z",
-      "finished_at": "2026-12-02T08:25:01Z",
+      "started_at": "2026-12-02T16:21:02Z",
+      "finished_at": "2026-12-02T16:21:34Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-02T08:25:01Z",
-      "finished_at": "2026-12-02T08:25:36Z",
+      "started_at": "2026-12-02T16:21:34Z",
+      "finished_at": "2026-12-02T16:22:10Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-02T08:25:36Z",
-      "finished_at": "2026-12-02T08:25:37Z",
-      "ok": false,
+      "started_at": "2026-12-02T16:22:10Z",
+      "finished_at": "2026-12-02T16:22:12Z",
+      "ok": true,
       "exit_code": 0,
       "error": null,
-      "complete": false,
-      "new_count": 0,
-      "warnings": [
-        "HTTP Error 403: Forbidden"
-      ],
+      "complete": true,
+      "new_count": 9,
+      "warnings": [],
       "cache_used": false,
       "rate_limited": false,
       "deferred": false
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-02T08:25:37Z",
-      "finished_at": "2026-12-02T08:25:40Z",
+      "started_at": "2026-12-02T16:22:12Z",
+      "finished_at": "2026-12-02T16:22:14Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-02T08:25:50Z",
-      "finished_at": "2026-12-02T08:29:30Z",
+      "started_at": "2026-12-02T16:22:23Z",
+      "finished_at": "2026-12-02T16:26:03Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-02T08:30:07Z",
+        "checked_at": "2026-12-02T16:26:37Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -129,44 +212,40 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-02T08:29:30Z",
-      "finished_at": "2026-12-02T08:29:38Z",
+      "started_at": "2026-12-02T16:26:04Z",
+      "finished_at": "2026-12-02T16:26:10Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-02T08:29:38Z",
-      "finished_at": "2026-12-02T08:29:57Z",
+      "started_at": "2026-12-02T16:26:10Z",
+      "finished_at": "2026-12-02T16:26:28Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "recent_arxiv: failed",
-    "HTTP Error 403: Forbidden",
-    "github_candidates: Stage exceeded 220 seconds; last verified records retained.",
-    "Discovery sources failed: arxiv-abstract-phrases, survey-bibliography-backfill",
-    "6 arXiv identifiers remain unresolved in the retained harvest ledger."
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
-  "network_deferred_only": false,
+  "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "90aa43b3284e4088a34ae18546cd3e4c",
+    "round_id": "8a29810c474842ba9d989ecbb9e5c2b6",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 166,
-    "responses_received": 166,
+    "requests_reserved": 167,
+    "responses_received": 167,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
       "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 23
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -181,11 +260,15 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 4,
       "arxiv.org": 2,
-      "api.github.com": 23
+      "api.github.com": 24
     },
-    "provider_cooldowns": {},
-    "blocked_providers": [],
-    "ledger_sha256": "6f8fcf855c9b687bac41d3bffb299a2d558ee3a08057441e320f5ab358aa6009",
+    "provider_cooldowns": {
+      "api.github.com": "2026-12-02T16:27:02.157653+00:00"
+    },
+    "blocked_providers": [
+      "api.github.com"
+    ],
+    "ledger_sha256": "2f575fed16e79c9f4e61166d40af49fb8faa7930dd090a19b363a33666a2953f",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

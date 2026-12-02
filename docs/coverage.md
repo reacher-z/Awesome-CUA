@@ -5,7 +5,7 @@ Evidence snapshot through **2026-12-01T16:23:22Z**. Generated from committed sou
 - 5,347 curated resources. Another 1,300 records await review with bibliographic metadata only; the active catalog file holds 6,647 records in all.
 - 3,018 paper and survey records, including 2,965 arXiv identities and 53 publisher-only identities.
 - 4,273 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 9,948 discovery identifiers; 198 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 9,956 discovery identifiers; 206 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -105,7 +105,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [LLM-Brained GUI Agents survey tables — data/virtual-assistant.json](https://github.com/vyokky/LLM-Brained-GUI-Agents-Survey) | 19 | 10 | 10 | 0 | 4 | 5 | 0 | OK · 2026-12-02 |
 | [OSWorld-Verified leaderboard results](https://os-world.github.io) | 50 | 33 | 33 | 0 | 10 | 7 | 0 | OK · 2026-12-02 |
 | [OSWorld self-reported leaderboard results](https://os-world.github.io) | 91 | 23 | 22 | 5 | 55 | 7 | 1 | OK · 2026-12-02 |
-| [ScreenSpot-Pro grounding leaderboard results](https://gui-agent.github.io/grounding-leaderboard) | 45 | 32 | 32 | 2 | 9 | 2 | 0 | OK · 2026-12-02 |
+| [ScreenSpot-Pro grounding leaderboard results](https://gui-agent.github.io/grounding-leaderboard) | 47 | 32 | 32 | 2 | 9 | 2 | 2 | OK · 2026-12-02 |
 | [AndroidWorld leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo) | 69 | 43 | 43 | 0 | 22 | 0 | 4 | OK · 2026-12-02 |
 | [WebArena and VisualWebArena leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ) | 83 | 46 | 43 | 4 | 26 | 6 | 1 | OK · 2026-12-02 |
 | [AndroidLab leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw) | 6 | 5 | 5 | 0 | 1 | 0 | 0 | OK · 2026-12-02 |
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-02T00:44:32Z; **32/32** query windows succeeded. 1,517 distinct identifiers; 0 new to the candidate queue.
+Latest pass: 2026-12-02T08:25:36Z; **32/32** query windows succeeded. 1,518 distinct identifiers; 6 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

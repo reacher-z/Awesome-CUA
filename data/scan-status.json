@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-03T00:45:24Z",
+  "id": "scan:2026-12-03T00:57:02Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-03T00:45:24Z",
-  "finished_at": "2026-12-03T00:50:45Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47005830351",
+  "started_at": "2026-12-03T00:57:02Z",
+  "finished_at": "2026-12-03T01:02:08Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47005935019",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,13 +14,13 @@
     ]
   },
   "before": {
-    "resources": 6661,
-    "bibliographic_records": 2979,
-    "arxiv_archive_records": 4287,
+    "resources": 6663,
+    "bibliographic_records": 2981,
+    "arxiv_archive_records": 4289,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9964
+    "candidates": 9966
   },
   "after": {
     "resources": 6663,
@@ -31,21 +31,8 @@
     "curated_resources": 3629,
     "candidates": 9966
   },
-  "new_papers": [
-    {
-      "id": "arxiv:2611.40408",
-      "name": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
-      "url": "https://arxiv.org/abs/2611.40408",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2611.41879",
-      "name": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2611.41879",
-      "review_status": "metadata_verified"
-    }
-  ],
-  "new_candidate_count": 2,
+  "new_papers": [],
+  "new_candidate_count": 0,
   "pending_metadata_changes": 21,
   "source_fetches": {
     "successful": 103,
@@ -59,15 +46,15 @@
     "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-03T00:46:44Z",
-    "finished_at": "2026-12-03T00:50:17Z",
+    "started_at": "2026-12-03T00:58:08Z",
+    "finished_at": "2026-12-03T01:01:36Z",
     "ok": false,
     "exit_code": 1,
     "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-03T00:50:44Z",
+      "checked_at": "2026-12-03T01:02:07Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -81,53 +68,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-03T00:45:25Z",
-      "finished_at": "2026-12-03T00:45:55Z",
+      "started_at": "2026-12-03T00:57:03Z",
+      "finished_at": "2026-12-03T00:57:22Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-03T00:45:55Z",
-      "finished_at": "2026-12-03T00:46:32Z",
+      "started_at": "2026-12-03T00:57:22Z",
+      "finished_at": "2026-12-03T00:58:00Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-03T00:46:32Z",
-      "finished_at": "2026-12-03T00:46:35Z",
+      "started_at": "2026-12-03T00:58:00Z",
+      "finished_at": "2026-12-03T00:58:00Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-03T00:46:32Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-03T00:46:35Z",
-      "finished_at": "2026-12-03T00:46:36Z",
+      "started_at": "2026-12-03T00:58:00Z",
+      "finished_at": "2026-12-03T00:58:00Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-03T00:46:44Z",
-      "finished_at": "2026-12-03T00:50:17Z",
+      "started_at": "2026-12-03T00:58:08Z",
+      "finished_at": "2026-12-03T01:01:36Z",
       "ok": false,
       "exit_code": 1,
       "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-03T00:50:44Z",
+        "checked_at": "2026-12-03T01:02:07Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -140,16 +126,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-03T00:50:17Z",
-      "finished_at": "2026-12-03T00:50:22Z",
+      "started_at": "2026-12-03T01:01:36Z",
+      "finished_at": "2026-12-03T01:01:42Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-03T00:50:22Z",
-      "finished_at": "2026-12-03T00:50:37Z",
+      "started_at": "2026-12-03T01:01:42Z",
+      "finished_at": "2026-12-03T01:01:59Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -162,17 +148,15 @@
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "23c44ab6cf5240069438a31d4e01c136",
+    "round_id": "407acb19969a4139915a0ede5bda66d7",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 167,
-    "responses_received": 167,
+    "requests_reserved": 165,
+    "responses_received": 165,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
-      "harvest": 1,
       "github_candidates": 24
     },
     "by_provider": {
@@ -186,17 +170,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 2,
       "arxiv.org": 2,
       "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-03T00:51:02.205298+00:00"
+      "api.github.com": "2026-12-03T01:02:17.081854+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "f4e291504ee0790caf732fda4b0c36db79d05ce3a273dd6ca03a113b8f703f1f",
+    "ledger_sha256": "3b3945ef16d72323fe2dfbbf5781581a6eead9f9aa3c323929d493434d3b076e",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

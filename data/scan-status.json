@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-03T08:24:42Z",
+  "id": "scan:2026-12-03T16:21:31Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-03T08:24:42Z",
-  "finished_at": "2026-12-03T08:29:59Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47066223293",
+  "started_at": "2026-12-03T16:21:31Z",
+  "finished_at": "2026-12-03T16:27:35Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47149534361",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6663,
-    "bibliographic_records": 2981,
-    "arxiv_archive_records": 4289,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3629,
-    "candidates": 9966
-  },
-  "after": {
     "resources": 6667,
     "bibliographic_records": 2985,
     "arxiv_archive_records": 4293,
@@ -31,33 +22,30 @@
     "curated_resources": 3629,
     "candidates": 9970
   },
+  "after": {
+    "resources": 6669,
+    "bibliographic_records": 2987,
+    "arxiv_archive_records": 4295,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3629,
+    "candidates": 9972
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.02480",
-      "name": "Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents",
-      "url": "https://arxiv.org/abs/2612.02480",
+      "id": "arxiv:2602.11416",
+      "name": "Optimizing Agent Planning for Security and Autonomy",
+      "url": "https://arxiv.org/abs/2602.11416",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.02758",
-      "name": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-      "url": "https://arxiv.org/abs/2612.02758",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.02762",
-      "name": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
-      "url": "https://arxiv.org/abs/2612.02762",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.04357",
-      "name": "Grounded Policy Learning for Computer Use Agents",
-      "url": "https://arxiv.org/abs/2612.04357",
+      "id": "arxiv:2612.02599",
+      "name": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "url": "https://arxiv.org/abs/2612.02599",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 4,
+  "new_candidate_count": 2,
   "pending_metadata_changes": 21,
   "source_fetches": {
     "successful": 103,
@@ -67,19 +55,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1519,
-    "new_candidates": 0
+    "unique_identifiers": 1516,
+    "new_candidates": 2
   },
   "candidate_observations": {
-    "started_at": "2026-12-03T08:25:54Z",
-    "finished_at": "2026-12-03T08:29:28Z",
+    "started_at": "2026-12-03T16:23:21Z",
+    "finished_at": "2026-12-03T16:27:01Z",
     "ok": false,
-    "exit_code": 1,
-    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+    "deferred": true,
+    "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-03T08:29:58Z",
+      "checked_at": "2026-12-03T16:27:34Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -93,24 +81,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-03T08:24:43Z",
-      "finished_at": "2026-12-03T08:25:08Z",
+      "started_at": "2026-12-03T16:21:32Z",
+      "finished_at": "2026-12-03T16:22:37Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-03T08:25:08Z",
-      "finished_at": "2026-12-03T08:25:45Z",
+      "started_at": "2026-12-03T16:22:37Z",
+      "finished_at": "2026-12-03T16:23:11Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-03T08:25:45Z",
-      "finished_at": "2026-12-03T08:25:45Z",
+      "started_at": "2026-12-03T16:23:11Z",
+      "finished_at": "2026-12-03T16:23:11Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -122,23 +110,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-03T08:25:45Z",
-      "finished_at": "2026-12-03T08:25:46Z",
+      "started_at": "2026-12-03T16:23:11Z",
+      "finished_at": "2026-12-03T16:23:13Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-03T08:25:54Z",
-      "finished_at": "2026-12-03T08:29:28Z",
+      "started_at": "2026-12-03T16:23:21Z",
+      "finished_at": "2026-12-03T16:27:01Z",
       "ok": false,
-      "exit_code": 1,
-      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+      "deferred": true,
+      "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-03T08:29:58Z",
+        "checked_at": "2026-12-03T16:27:34Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -151,39 +139,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-03T08:29:28Z",
-      "finished_at": "2026-12-03T08:29:35Z",
+      "started_at": "2026-12-03T16:27:01Z",
+      "finished_at": "2026-12-03T16:27:08Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-03T08:29:35Z",
-      "finished_at": "2026-12-03T08:29:50Z",
+      "started_at": "2026-12-03T16:27:08Z",
+      "finished_at": "2026-12-03T16:27:25Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
-  "network_deferred_only": false,
+  "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "a7cbe63209904ffb93d4e2bfc39da253",
+    "round_id": "db1212d1fa8346acbd1ba6a1973668f0",
     "max_requests": 180,
     "max_seconds": 360,
     "requests_reserved": 165,
-    "responses_received": 165,
-    "unknown_attempts": 0,
+    "responses_received": 164,
+    "unknown_attempts": 1,
     "by_phase": {
-      "discovery": 109,
+      "discovery": 110,
       "huggingface": 32,
       "harvest": 1,
-      "github_candidates": 23
+      "github_candidates": 22
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -196,17 +184,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 3,
+      "export.arxiv.org": 4,
       "arxiv.org": 2,
-      "api.github.com": 23
+      "api.github.com": 22
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-03T08:30:10.794911+00:00"
+      "api.github.com": "2026-12-03T16:27:53.176995+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "cdb4ce47acab2b985fe594b95aaa1d61cfdd49ee8d5c4c1cc2f4b87742a676d3",
+    "ledger_sha256": "fbf9b94f41e28085ae2c63b520a445f5115a0a52c2bd883b77a7a97ae7283429",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

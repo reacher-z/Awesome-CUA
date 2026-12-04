@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,527; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (447; 214 ⭐) · [2023](#2023) (201; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,531; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (447; 214 ⭐) · [2023](#2023) (201; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -15,6 +15,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | --- | --- | --- | --- |
 | 2026-12-03 | [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://arxiv.org/abs/2612.05190) | metadata |  |
 | 2026-12-03 | [See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning](https://arxiv.org/abs/2612.05569) | metadata |  |
+| 2026-12-03 | [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](https://arxiv.org/abs/2612.05164) | metadata |  |
 | 2026-12-03 | [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://arxiv.org/abs/2612.05094) | metadata |  |
 | 2026-12-03 | [FireAnt: Efficient on-device agentic phone control](https://arxiv.org/abs/2612.06285) | metadata |  |
 | 2026-12-02 | [Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation](https://arxiv.org/abs/2612.04126) | metadata |  |
@@ -24,6 +25,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-01 | [SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention](https://arxiv.org/abs/2612.02762) | metadata |  |
 | 2026-12-01 | [PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding](https://arxiv.org/abs/2612.01720) | metadata |  |
 | 2026-12-01 | [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://arxiv.org/abs/2612.00985) | metadata |  |
+| 2026-12-01 | [Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://arxiv.org/abs/2612.02332) | metadata |  |
 | 2026-12-01 | [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456) | metadata |  |
 | 2026-12-01 | [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) | metadata |  |
 | 2026-12-01 | [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) | metadata |  |
@@ -758,6 +760,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-08-05 | [Robust Context-Aware Detection of Malicious Instructions in Text](https://arxiv.org/abs/2608.05430) | metadata |  |
 | 2026-08-05 | [LoginTrap: Uncovering Task-Agnostic Phishing-Style Indirect Prompt Injection Attacks against LLM-based Web Agents](https://arxiv.org/abs/2608.04741) | ⭐ reviewed | [evaluation](topics/evaluation.md), [robustness](topics/robustness.md), [safety-security](topics/safety-security.md) |
 | 2026-08-05 | [LLM Agents: A Survey](https://www.preprints.org/manuscript/202608.0265/v1) | ⭐ reviewed | [planning](topics/planning.md), [safety-security](topics/safety-security.md), [survey](topics/survey.md) |
+| 2026-08-05 | [GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates](https://arxiv.org/abs/2608.04891) | metadata |  |
 | 2026-08-05 | [FocusMem: Factorizing Content, Readout, and Trust in Latent GUI Memory](https://arxiv.org/abs/2608.04530) | ⭐ reviewed | [interaction-history](topics/interaction-history.md), [memory](topics/memory.md), [state-tracking](topics/state-tracking.md) |
 | 2026-08-05 | ["Allow" to Achieve, Over-Privileged Inadvertently: The Unintended Cost of Task-Completion-Driven Pop-up Decisions in Mobile GUI Agents](https://arxiv.org/abs/2608.04755) | ⭐ reviewed | [evaluation](topics/evaluation.md), [robustness](topics/robustness.md), [safety-security](topics/safety-security.md) |
 | 2026-08-04 | [WeClawArena: An Auditable Sandbox and Benchmark for Cross-User Agents Collaboration and Security in Human-Centered Agent Networks](https://arxiv.org/abs/2608.03499) | metadata |  |
@@ -777,6 +780,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-08-03 | [GISAgentBench: A Practitioner-Sourced Benchmark for Evaluating LLM Agents on GIS Tasks](https://arxiv.org/abs/2608.01645) | metadata |  |
 | 2026-08-03 | [From Simple QA to Deep Research: A Verifiable Benchmark Constructed through Iterative Task Evolution](https://arxiv.org/abs/2608.02163) | metadata |  |
 | 2026-08-01 | [DrawAI: Agentic Benchmark and Workflow for Making Raster Images Editable](https://arxiv.org/abs/2608.00548) | metadata |  |
+| 2026-08-01 | [Auditable Release Control for Pedagogical Leakage in LLM Tutors](https://arxiv.org/abs/2608.00515) | metadata |  |
 | 2026-07-31 | [SPECTRA: On-Device Cognitive Perturbation and Trajectory Analysis for Autonomous Edge-Cloud GUI Grounding](https://arxiv.org/abs/2609.35775) | ⭐ reviewed | [efficiency](topics/efficiency.md), [grounding](topics/grounding.md), [robustness](topics/robustness.md) |
 | 2026-07-31 | [RMSWeb: Reflection, Failure-Mode Mining, and Salvage-DS for Web Agent Reinforcement Learning](https://arxiv.org/abs/2608.00335) | ⭐ reviewed | [data-generation](topics/data-generation.md), [efficiency](topics/efficiency.md), [reinforcement-learning](topics/reinforcement-learning.md) |
 | 2026-07-31 | [MAGA: Multi-Platform Self-Fusion of GUI Agents via Structured Action Distillation](https://arxiv.org/abs/2607.29320) | ⭐ reviewed | [automation](topics/automation.md), [grounding](topics/grounding.md), [imitation-learning](topics/imitation-learning.md) |

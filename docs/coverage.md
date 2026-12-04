@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-04T08:19:06Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-04T16:17:36Z**. Generated from committed source receipts.
 
-- 5,347 curated resources. Another 1,328 records await review with bibliographic metadata only; the active catalog file holds 6,675 records in all.
-- 3,046 paper and survey records, including 2,993 arXiv identities and 53 publisher-only identities.
-- 4,301 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 9,980 discovery identifiers; 202 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,347 curated resources. Another 1,332 records await review with bibliographic metadata only; the active catalog file holds 6,679 records in all.
+- 3,050 paper and survey records, including 2,997 arXiv identities and 53 publisher-only identities.
+- 4,305 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 9,988 discovery identifiers; 206 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -49,7 +49,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [Yearly GUI Agents](https://github.com/qy0720/awesome-yearly-gui-agents) | 193 | 152 | 152 | 2 | 37 | 1 | 1 | OK · 2026-12-04 |
 | [OSU-NLP-Group/GUI-Agents-Paper-List / README.md](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) | 545 | 493 | 444 | 0 | 52 | 0 | 0 | OK · 2026-12-04 |
 | [opendilab/awesome-ui-agents / README.md](https://github.com/opendilab/awesome-ui-agents) | 144 | 97 | 95 | 6 | 32 | 9 | 0 | OK · 2026-12-04 |
-| [jin-s13/awesome-gui-agent-hub / AWESOME.md](https://github.com/jin-s13/awesome-gui-agent-hub) | 299 | 296 | 236 | 0 | 2 | 0 | 1 | OK · 2026-12-04 |
+| [jin-s13/awesome-gui-agent-hub / AWESOME.md](https://github.com/jin-s13/awesome-gui-agent-hub) | 304 | 301 | 236 | 0 | 2 | 0 | 1 | OK · 2026-12-04 |
 | [ZJU-REAL/Awesome-GUI-Agents / ICLR2026/Paperlist.md](https://github.com/ZJU-REAL/Awesome-GUI-Agents) | 7 | 0 | 0 | 0 | 7 | 0 | 0 | OK · 2026-12-04 |
 | [dqtz5vpvj9-create/awesome-mobile-gui-agents / README.md](https://github.com/dqtz5vpvj9-create/awesome-mobile-gui-agents) | 40 | 32 | 32 | 0 | 8 | 0 | 0 | OK · 2026-12-04 |
 | [PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents](https://github.com/PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents) | 247 | 212 | 211 | 9 | 26 | 0 | 0 | OK · 2026-12-04 |
@@ -110,7 +110,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [WebArena and VisualWebArena leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ) | 83 | 46 | 43 | 4 | 26 | 6 | 1 | OK · 2026-12-04 |
 | [AndroidLab leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw) | 6 | 5 | 5 | 0 | 1 | 0 | 0 | OK · 2026-12-04 |
 | [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1189 | 1176 | 1045 | 13 | 0 | 0 | 0 | OK · 2026-12-04 |
-| [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 28 | 27 | 27 | 0 | 0 | 1 | 0 | OK · 2026-12-04 |
+| [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 28 | 26 | 26 | 0 | 0 | 1 | 1 | OK · 2026-12-04 |
 | [Hub model search "computer-use" (by likes)](https://huggingface.co/models?search=computer-use) | 2 | 2 | 2 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [Hub dataset search "gui" (by likes)](https://huggingface.co/datasets?search=gui) | 18 | 15 | 15 | 0 | 0 | 3 | 0 | OK · 2026-12-04 |
 | [Hub dataset search "computer-use" (by likes)](https://huggingface.co/datasets?search=computer-use) | 4 | 3 | 3 | 0 | 1 | 0 | 0 | OK · 2026-12-04 |
@@ -130,19 +130,19 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [ByteDance Seed UI-TARS — official Hub model index](https://huggingface.co/ByteDance-Seed) | 6 | 6 | 6 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [mPLUG GUI-Owl — official Hub model index](https://huggingface.co/mPLUG) | 9 | 9 | 9 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [Salesforce GTA1 — official Hub model index](https://huggingface.co/Salesforce) | 3 | 3 | 3 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
-| [Microsoft GUI models — official Hub model index](https://huggingface.co/microsoft) | 6 | 5 | 5 | 0 | 0 | 1 | 0 | OK · 2026-12-04 |
+| [Microsoft GUI models — official Hub model index](https://huggingface.co/microsoft) | 10 | 5 | 5 | 0 | 0 | 1 | 4 | OK · 2026-12-04 |
 | [Microsoft OmniParser — official Hub model index](https://huggingface.co/microsoft) | 2 | 2 | 2 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [OpenGVLab GUI datasets — official Hub dataset index](https://huggingface.co/OpenGVLab) | 2 | 2 | 2 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [OSU NLP Mind2Web datasets — official Hub dataset index](https://huggingface.co/osunlp) | 4 | 4 | 4 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [StepFun Android datasets — official Hub dataset index](https://huggingface.co/stepfun-ai) | 1 | 1 | 1 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
 | [Survey bibliography references with no other registered listing (arXiv identifier query)](https://arxiv.org) | 4 | 4 | 3 | 0 | 0 | 0 | 0 | OK · 2026-12-04 |
-| [Efficient GUI Agents survey (arXiv 2609.02309) — HTML bibliography](https://arxiv.org/abs/2609.02309) | 118 | 75 | 74 | 2 | 37 | 1 | 3 | OK · 2026-12-04 |
+| [Efficient GUI Agents survey (arXiv 2609.02309) — HTML bibliography](https://arxiv.org/abs/2609.02309) | 122 | 75 | 74 | 2 | 42 | 0 | 3 | OK · 2026-12-04 |
 | [GUI Agents: A Survey (arXiv 2412.13501) — HTML bibliography](https://arxiv.org/abs/2412.13501) | 117 | 62 | 56 | 13 | 35 | 6 | 1 | OK · 2026-12-04 |
 | [Computer-use benchmark leads](https://github.com/reacher-z/Awesome-CUA/blob/main/docs/discovery-leads/benchmark-leads.md) | 161 | 105 | 3 | 4 | 0 | 52 | 0 | OK · 2026-12-04 |
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-04T08:19:04Z; **32/32** query windows succeeded. 1,516 distinct identifiers; 0 new to the candidate queue.
+Latest pass: 2026-12-04T16:17:35Z; **32/32** query windows succeeded. 1,516 distinct identifiers; 2 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

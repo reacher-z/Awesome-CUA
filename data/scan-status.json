@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-04T08:18:03Z",
+  "id": "scan:2026-12-04T16:16:40Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-04T08:18:03Z",
-  "finished_at": "2026-12-04T08:23:47Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47296276864",
+  "started_at": "2026-12-04T16:16:40Z",
+  "finished_at": "2026-12-04T16:21:59Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47374061143",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6669,
-    "bibliographic_records": 2987,
-    "arxiv_archive_records": 4295,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3629,
-    "candidates": 9972
-  },
-  "after": {
     "resources": 6675,
     "bibliographic_records": 2993,
     "arxiv_archive_records": 4301,
@@ -31,41 +22,38 @@
     "curated_resources": 3629,
     "candidates": 9980
   },
+  "after": {
+    "resources": 6679,
+    "bibliographic_records": 2997,
+    "arxiv_archive_records": 4305,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3629,
+    "candidates": 9988
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.02927",
-      "name": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
-      "url": "https://arxiv.org/abs/2612.02927",
+      "id": "arxiv:2608.00515",
+      "name": "Auditable Release Control for Pedagogical Leakage in LLM Tutors",
+      "url": "https://arxiv.org/abs/2608.00515",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.04126",
-      "name": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
-      "url": "https://arxiv.org/abs/2612.04126",
+      "id": "arxiv:2608.04891",
+      "name": "GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates",
+      "url": "https://arxiv.org/abs/2608.04891",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.05094",
-      "name": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
-      "url": "https://arxiv.org/abs/2612.05094",
+      "id": "arxiv:2612.02332",
+      "name": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.05190",
-      "name": "Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence",
-      "url": "https://arxiv.org/abs/2612.05190",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.05569",
-      "name": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.05569",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.06285",
-      "name": "FireAnt: Efficient on-device agentic phone control",
-      "url": "https://arxiv.org/abs/2612.06285",
+      "id": "arxiv:2612.05164",
+      "name": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "url": "https://arxiv.org/abs/2612.05164",
       "review_status": "metadata_verified"
     }
   ],
@@ -80,18 +68,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1516,
-    "new_candidates": 0
+    "new_candidates": 2
   },
   "candidate_observations": {
-    "started_at": "2026-12-04T08:19:20Z",
-    "finished_at": "2026-12-04T08:23:01Z",
+    "started_at": "2026-12-04T16:17:45Z",
+    "finished_at": "2026-12-04T16:21:25Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-04T08:23:46Z",
+      "checked_at": "2026-12-04T16:21:58Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -105,53 +93,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-04T08:18:05Z",
-      "finished_at": "2026-12-04T08:18:29Z",
+      "started_at": "2026-12-04T16:16:41Z",
+      "finished_at": "2026-12-04T16:17:01Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-04T08:18:29Z",
-      "finished_at": "2026-12-04T08:19:04Z",
+      "started_at": "2026-12-04T16:17:01Z",
+      "finished_at": "2026-12-04T16:17:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-04T08:19:04Z",
-      "finished_at": "2026-12-04T08:19:05Z",
+      "started_at": "2026-12-04T16:17:35Z",
+      "finished_at": "2026-12-04T16:17:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 5,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-04T08:19:05Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-04T08:19:05Z",
-      "finished_at": "2026-12-04T08:19:08Z",
+      "started_at": "2026-12-04T16:17:35Z",
+      "finished_at": "2026-12-04T16:17:36Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-04T08:19:20Z",
-      "finished_at": "2026-12-04T08:23:01Z",
+      "started_at": "2026-12-04T16:17:45Z",
+      "finished_at": "2026-12-04T16:21:25Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-04T08:23:46Z",
+        "checked_at": "2026-12-04T16:21:58Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -164,16 +151,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-04T08:23:01Z",
-      "finished_at": "2026-12-04T08:23:09Z",
+      "started_at": "2026-12-04T16:21:25Z",
+      "finished_at": "2026-12-04T16:21:32Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-04T08:23:09Z",
-      "finished_at": "2026-12-04T08:23:33Z",
+      "started_at": "2026-12-04T16:21:32Z",
+      "finished_at": "2026-12-04T16:21:49Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -186,18 +173,17 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "a492f758fc72461aa1662474aee5ee37",
+    "round_id": "87881ce235c942c889691291876bf64a",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 163,
-    "responses_received": 163,
+    "requests_reserved": 166,
+    "responses_received": 166,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 20
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -210,17 +196,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 20
+      "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-04T08:23:35.306801+00:00"
+      "api.github.com": "2026-12-04T16:22:14.128781+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "ea57608ccb29675e2d784644de6c3652343114cb83d1669a0cd3c38c236b70e9",
+    "ledger_sha256": "cca2ad38d2726864ce35ff6688581cc0e3e70f62fcf12b6ffd7f1d4a0da5c817",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

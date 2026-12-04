@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-2,746 source-reviewed resources tagged `web`. Curated metadata; unknown facts are shown as —.
+2,747 source-reviewed resources tagged `web`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (210)](#benchmarks) · [Datasets (122)](#datasets) · [Models (190)](#models) · [Agents (247)](#agents) · [Frameworks (469)](#frameworks) · [Tools (681)](#tools) · [Infrastructure (65)](#infrastructure) · [Products (64)](#products) · [Learning resources (30)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (661)](#papers)
+**Contents:** [Benchmarks (210)](#benchmarks) · [Datasets (122)](#datasets) · [Models (190)](#models) · [Agents (247)](#agents) · [Frameworks (469)](#frameworks) · [Tools (681)](#tools) · [Infrastructure (65)](#infrastructure) · [Products (65)](#products) · [Learning resources (30)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (661)](#papers)
 
 ## Benchmarks
 
@@ -2052,6 +2052,7 @@
 | [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) | [OpenAI](https://openai.com/index/computer-using-agent/) | web | OpenAI browser product integrating ChatGPT and agent capabilities. | [✓ 2026‑10‑16](https://openai.com/index/introducing-chatgpt-atlas/) |
 | [Claude Fable 5.1](https://www.anthropic.com/claude/fable) | — | web | Claude Fable 5.1 is a hosted model offering whose agent uses include operating a browser; its product page also discusses evaluation on OSWorld 2.0. | [✓ 2026‑11‑09](https://www.anthropic.com/claude/fable) |
 | [Claude for Chrome](https://claude.com/chrome) | [Anthropic](https://www.anthropic.com/) | web | Claude browser extension for interacting with websites. | [✓ 2026‑10‑16](https://claude.com/chrome) |
+| [Cloudbrowser](https://cloudbrowser.tv/) | — | web | Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view. | [✓ 2026‑12‑06](https://cloudbrowser.tv/) |
 | [CloudCruise](https://www.cloudcruise.com) | — | web | Managed browser-automation platform for healthcare portals and EHRs in which a builder agent turns a chat description into a reusable workflow graph that runs in cloud VMs and a maintenance agent repairs. | [✓ 2026‑10‑20](https://www.cloudcruise.com) |
 | [Computer Agents](https://computer-agents.com) | — | cross-platform, web, desktop | A cloud agent platform that gives agents persistent computers with browser, GUI, terminal, and file access, alongside project workspaces and workflow triggers. | [✓ 2026‑11‑09](https://computer-agents.com) |
 | [Copilot Studio computer use](https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use) | [Microsoft](https://www.microsoft.com/) | windows, desktop, web | Copilot Studio agent tool that operates websites and Windows desktop apps on a configured machine through a computer-using model, with stored credentials, site and app allow lists and human supervision. | [✓ 2026‑10‑18](https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use) |

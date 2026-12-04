@@ -1,7 +1,7 @@
 {
   "as_of_utc": "2026-12-07T08:22:07Z",
-  "total_records": 6693,
-  "curated_records": 5347,
+  "total_records": 6694,
+  "curated_records": 5348,
   "bibliographic_records": 3064,
   "arxiv_active_records": 3011,
   "non_arxiv_bibliographic_records": 53,
@@ -2843,7 +2843,7 @@
     "learning": 38,
     "model": 475,
     "paper": 3027,
-    "product": 75,
+    "product": 76,
     "survey": 37,
     "tool": 1162
   },
@@ -2856,7 +2856,7 @@
     "linux": 550,
     "macos": 597,
     "unspecified": 825,
-    "web": 2746,
+    "web": 2747,
     "windows": 587
   },
   "curated_by_kind_and_environment": {
@@ -2964,7 +2964,7 @@
       "ios": 2,
       "linux": 4,
       "macos": 9,
-      "web": 64,
+      "web": 65,
       "windows": 9
     },
     "survey": {

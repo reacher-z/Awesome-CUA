@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-381 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
+382 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (62)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (101)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (62)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (101)](#infrastructure) · [Products (15)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
 
 ## Benchmarks
 
@@ -340,6 +340,7 @@ All entries in this section: cross-platform, web.
 | [Beam](https://www.beam.cloud) | — | desktop, linux | Serverless cloud for AI workloads whose persistent microVMs for agents can include a Linux desktop with a browser that the SDKs, CLI and an MCP server operate through screenshots, clicks, key presses and typing. | [✓ 2026‑10‑20](https://www.beam.cloud) |
 | [Browserbase Cloud](https://www.browserbase.com/) | [Browserbase](https://www.browserbase.com/) | web | Managed browser infrastructure for agent applications. | [✓ 2026‑10‑16](https://www.browserbase.com/) |
 | [Browserless](https://www.browserless.io/) | [Browserless](https://www.browserless.io/) | web | Hosted browser infrastructure for automation applications. | [✓ 2026‑10‑16](https://www.browserless.io/) |
+| [Cloudbrowser](https://cloudbrowser.tv/) | — | web | Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view. | [✓ 2026‑12‑06](https://cloudbrowser.tv/) |
 | [Computer Agents](https://computer-agents.com) | — | cross-platform, web, desktop | A cloud agent platform that gives agents persistent computers with browser, GUI, terminal, and file access, alongside project workspaces and workflow triggers. | [✓ 2026‑11‑09](https://computer-agents.com) |
 | [E2B](https://e2b.dev/) | [E2B](https://e2b.dev/) | desktop | Sandbox infrastructure for executing agent workloads. | [✓ 2026‑10‑16](https://e2b.dev/) |
 | [ego(lite)](https://lite.ego.app) | — | web, desktop | A Chromium browser that lets AI agents automate signed-in websites through an agent skill, with separate workspaces for agent tasks and page snapshots for navigation. | [✓ 2026‑11‑09](https://lite.ego.app) |

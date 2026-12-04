@@ -1,17 +1,17 @@
 {
-  "as_of_utc": "2026-12-03T16:23:12Z",
-  "total_records": 6669,
+  "as_of_utc": "2026-12-04T08:19:06Z",
+  "total_records": 6675,
   "curated_records": 5347,
-  "bibliographic_records": 3040,
-  "arxiv_active_records": 2987,
+  "bibliographic_records": 3046,
+  "arxiv_active_records": 2993,
   "non_arxiv_bibliographic_records": 53,
   "publication_metadata_records": 127,
-  "arxiv_archive_records": 4295,
+  "arxiv_archive_records": 4301,
   "excluded_records": 1308,
   "exclusion_revalidation_pending": 0,
-  "metadata_only_records": 1322,
-  "discovery_identifiers": 9972,
-  "unindexed_candidates": 200,
+  "metadata_only_records": 1328,
+  "discovery_identifiers": 9980,
+  "unindexed_candidates": 202,
   "non_resource_candidates": 505,
   "alias_candidates": 748,
   "out_of_scope_candidates": 2052,
@@ -2842,7 +2842,7 @@
     "infrastructure": 122,
     "learning": 38,
     "model": 475,
-    "paper": 3003,
+    "paper": 3009,
     "product": 75,
     "survey": 37,
     "tool": 1162
@@ -3003,7 +3003,7 @@
       "snapshot": {
         "id": "showlab-gui",
         "url": "https://raw.githubusercontent.com/showlab/Awesome-GUI-Agent/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:26Z",
+        "retrieved_at": "2026-12-04T08:18:05Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3013,7 +3013,7 @@
         "bytes": 61336,
         "request_attempted": true,
         "unique_resources": 338,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3034,7 +3034,7 @@
       "snapshot": {
         "id": "zju-gui",
         "url": "https://raw.githubusercontent.com/ZJU-REAL/Awesome-GUI-Agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:26Z",
+        "retrieved_at": "2026-12-04T08:18:05Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3044,7 +3044,7 @@
         "bytes": 54171,
         "request_attempted": true,
         "unique_resources": 221,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3065,7 +3065,7 @@
       "snapshot": {
         "id": "os-agent-survey",
         "url": "https://raw.githubusercontent.com/OS-Agent-Survey/OS-Agent-Survey/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:27Z",
+        "retrieved_at": "2026-12-04T08:18:05Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3075,7 +3075,7 @@
         "bytes": 69065,
         "request_attempted": true,
         "unique_resources": 224,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3096,7 +3096,7 @@
       "snapshot": {
         "id": "wjhou-cua",
         "url": "https://raw.githubusercontent.com/wjhou/awesome-computer-use-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:27Z",
+        "retrieved_at": "2026-12-04T08:18:06Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3106,7 +3106,7 @@
         "bytes": 39694,
         "request_attempted": true,
         "unique_resources": 132,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3127,7 +3127,7 @@
       "snapshot": {
         "id": "steel-web",
         "url": "https://raw.githubusercontent.com/steel-dev/awesome-web-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:27Z",
+        "retrieved_at": "2026-12-04T08:18:06Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3137,7 +3137,7 @@
         "bytes": 30408,
         "request_attempted": true,
         "unique_resources": 124,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3158,7 +3158,7 @@
       "snapshot": {
         "id": "steel-web-archive",
         "url": "https://raw.githubusercontent.com/steel-dev/awesome-web-agents/main/ARCHIVE.md",
-        "retrieved_at": "2026-12-04T00:58:27Z",
+        "retrieved_at": "2026-12-04T08:18:06Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3168,7 +3168,7 @@
         "bytes": 1138,
         "request_attempted": true,
         "unique_resources": 7,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3189,7 +3189,7 @@
       "snapshot": {
         "id": "gui-datasets",
         "url": "https://raw.githubusercontent.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:27Z",
+        "retrieved_at": "2026-12-04T08:18:06Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3199,7 +3199,7 @@
         "bytes": 48882,
         "request_attempted": true,
         "unique_resources": 170,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3226,7 +3226,7 @@
         "error": "Retired source: The upstream repository behind this list returns HTTP 404 from raw.githubusercontent.com on every scan since 2026-10-26T21:01Z and from the GitHub repository API (checked 2026-11-05), so the document was deleted or made private. Identifiers it contributed keep their evidence from its last fetched snapshot of 2026-10-26.",
         "request_attempted": false,
         "unique_resources": 0,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com"
       },
       "discovered": 588,
@@ -3246,7 +3246,7 @@
       "snapshot": {
         "id": "tianyuan-cua",
         "url": "https://raw.githubusercontent.com/TianyuanYang/awesome-computer-use/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:28Z",
+        "retrieved_at": "2026-12-04T08:18:06Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3256,7 +3256,7 @@
         "bytes": 21565,
         "request_attempted": true,
         "unique_resources": 94,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3277,7 +3277,7 @@
       "snapshot": {
         "id": "cdxeve-cua",
         "url": "https://raw.githubusercontent.com/cdxeve/awesome-computer-use-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:28Z",
+        "retrieved_at": "2026-12-04T08:18:07Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3287,7 +3287,7 @@
         "bytes": 9976,
         "request_attempted": true,
         "unique_resources": 78,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3308,7 +3308,7 @@
       "snapshot": {
         "id": "supernal-gui",
         "url": "https://raw.githubusercontent.com/supernalintelligence/Awesome-Gui-Agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:28Z",
+        "retrieved_at": "2026-12-04T08:18:07Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3318,7 +3318,7 @@
         "bytes": 18498,
         "request_attempted": true,
         "unique_resources": 63,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3339,7 +3339,7 @@
       "snapshot": {
         "id": "yearly-gui",
         "url": "https://raw.githubusercontent.com/qy0720/awesome-yearly-gui-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:28Z",
+        "retrieved_at": "2026-12-04T08:18:07Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3349,7 +3349,7 @@
         "bytes": 20691,
         "request_attempted": true,
         "unique_resources": 193,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3370,7 +3370,7 @@
       "snapshot": {
         "id": "osu-gui",
         "url": "https://raw.githubusercontent.com/OSU-NLP-Group/GUI-Agents-Paper-List/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:28Z",
+        "retrieved_at": "2026-12-04T08:18:07Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3380,7 +3380,7 @@
         "bytes": 411504,
         "request_attempted": true,
         "unique_resources": 545,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3401,7 +3401,7 @@
       "snapshot": {
         "id": "opendilab-ui",
         "url": "https://raw.githubusercontent.com/opendilab/awesome-ui-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:29Z",
+        "retrieved_at": "2026-12-04T08:18:07Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3411,7 +3411,7 @@
         "bytes": 35980,
         "request_attempted": true,
         "unique_resources": 144,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3432,7 +3432,7 @@
       "snapshot": {
         "id": "jin-gui-hub",
         "url": "https://raw.githubusercontent.com/jin-s13/awesome-gui-agent-hub/main/AWESOME.md",
-        "retrieved_at": "2026-12-04T00:58:29Z",
+        "retrieved_at": "2026-12-04T08:18:08Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3442,7 +3442,7 @@
         "bytes": 101142,
         "request_attempted": true,
         "unique_resources": 299,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3463,7 +3463,7 @@
       "snapshot": {
         "id": "zju-iclr26",
         "url": "https://raw.githubusercontent.com/ZJU-REAL/Awesome-GUI-Agents/main/ICLR2026/Paperlist.md",
-        "retrieved_at": "2026-12-04T00:58:29Z",
+        "retrieved_at": "2026-12-04T08:18:08Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3473,7 +3473,7 @@
         "bytes": 140177,
         "request_attempted": true,
         "unique_resources": 7,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3494,7 +3494,7 @@
       "snapshot": {
         "id": "mobile-gui",
         "url": "https://raw.githubusercontent.com/dqtz5vpvj9-create/awesome-mobile-gui-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:30Z",
+        "retrieved_at": "2026-12-04T08:18:08Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3504,7 +3504,7 @@
         "bytes": 31646,
         "request_attempted": true,
         "unique_resources": 40,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3525,7 +3525,7 @@
       "snapshot": {
         "id": "phone-gui",
         "url": "https://raw.githubusercontent.com/PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents/master/README.md",
-        "retrieved_at": "2026-12-04T00:58:30Z",
+        "retrieved_at": "2026-12-04T08:18:08Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3535,7 +3535,7 @@
         "bytes": 48015,
         "request_attempted": true,
         "unique_resources": 247,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3556,7 +3556,7 @@
       "snapshot": {
         "id": "mobile-agents",
         "url": "https://raw.githubusercontent.com/aialt/awesome-mobile-agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:30Z",
+        "retrieved_at": "2026-12-04T08:18:09Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3566,7 +3566,7 @@
         "bytes": 23445,
         "request_attempted": true,
         "unique_resources": 91,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3587,7 +3587,7 @@
       "snapshot": {
         "id": "web-research",
         "url": "https://raw.githubusercontent.com/albzni/Awesome-LLM-based-Web-Agent-and-Tools/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:30Z",
+        "retrieved_at": "2026-12-04T08:18:09Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3597,7 +3597,7 @@
         "bytes": 4224,
         "request_attempted": true,
         "unique_resources": 10,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3618,7 +3618,7 @@
       "snapshot": {
         "id": "ranpox-cua",
         "url": "https://raw.githubusercontent.com/ranpox/awesome-computer-use/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:30Z",
+        "retrieved_at": "2026-12-04T08:18:09Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3628,7 +3628,7 @@
         "bytes": 11601,
         "request_attempted": true,
         "unique_resources": 96,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3649,7 +3649,7 @@
       "snapshot": {
         "id": "gui-agent-security",
         "url": "https://raw.githubusercontent.com/Yuxuan2003/Awesome-GUI-Agent-Security/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:31Z",
+        "retrieved_at": "2026-12-04T08:18:09Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3659,7 +3659,7 @@
         "bytes": 38514,
         "request_attempted": true,
         "unique_resources": 196,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3680,7 +3680,7 @@
       "snapshot": {
         "id": "gui-agent-safety",
         "url": "https://raw.githubusercontent.com/Autonomous-Agent-Team/Awesome-GUI-Agent-Safety/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:31Z",
+        "retrieved_at": "2026-12-04T08:18:09Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3690,7 +3690,7 @@
         "bytes": 50132,
         "request_attempted": true,
         "unique_resources": 72,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3711,7 +3711,7 @@
       "snapshot": {
         "id": "gui-agent-memory",
         "url": "https://raw.githubusercontent.com/kqcoxn/Awesome-GUI-Agent-Memory/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:31Z",
+        "retrieved_at": "2026-12-04T08:18:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3721,7 +3721,7 @@
         "bytes": 27701,
         "request_attempted": true,
         "unique_resources": 57,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3742,7 +3742,7 @@
       "snapshot": {
         "id": "chenvoid-gui",
         "url": "https://raw.githubusercontent.com/ChenVoid/Awesome-GUI-Agent/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:31Z",
+        "retrieved_at": "2026-12-04T08:18:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3752,7 +3752,7 @@
         "bytes": 31725,
         "request_attempted": true,
         "unique_resources": 215,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3773,7 +3773,7 @@
       "snapshot": {
         "id": "philfung-cua",
         "url": "https://raw.githubusercontent.com/philfung/awesome-computer-use/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:32Z",
+        "retrieved_at": "2026-12-04T08:18:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3783,7 +3783,7 @@
         "bytes": 5790,
         "request_attempted": true,
         "unique_resources": 37,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3804,7 +3804,7 @@
       "snapshot": {
         "id": "release-fara",
         "url": "https://raw.githubusercontent.com/microsoft/fara/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:32Z",
+        "retrieved_at": "2026-12-04T08:18:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3814,7 +3814,7 @@
         "bytes": 19152,
         "request_attempted": true,
         "unique_resources": 18,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3835,7 +3835,7 @@
       "snapshot": {
         "id": "release-ui-venus",
         "url": "https://raw.githubusercontent.com/inclusionAI/UI-Venus/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:32Z",
+        "retrieved_at": "2026-12-04T08:18:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3845,7 +3845,7 @@
         "bytes": 35558,
         "request_attempted": true,
         "unique_resources": 9,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3866,7 +3866,7 @@
       "snapshot": {
         "id": "release-opengvlab-scalecua",
         "url": "https://raw.githubusercontent.com/OpenGVLab/ScaleCUA/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:32Z",
+        "retrieved_at": "2026-12-04T08:18:10Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3876,7 +3876,7 @@
         "bytes": 7910,
         "request_attempted": true,
         "unique_resources": 15,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3897,7 +3897,7 @@
       "snapshot": {
         "id": "release-thudm-scalecua",
         "url": "https://raw.githubusercontent.com/THUDM/SCALE-CUA/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:32Z",
+        "retrieved_at": "2026-12-04T08:18:11Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3907,7 +3907,7 @@
         "bytes": 13479,
         "request_attempted": true,
         "unique_resources": 28,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3928,7 +3928,7 @@
       "snapshot": {
         "id": "release-showui-pi",
         "url": "https://raw.githubusercontent.com/showlab/showui-pi/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:33Z",
+        "retrieved_at": "2026-12-04T08:18:11Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3938,7 +3938,7 @@
         "bytes": 2784,
         "request_attempted": true,
         "unique_resources": 11,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3959,7 +3959,7 @@
       "snapshot": {
         "id": "release-opencua",
         "url": "https://raw.githubusercontent.com/xlang-ai/OpenCUA/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:33Z",
+        "retrieved_at": "2026-12-04T08:18:11Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -3969,7 +3969,7 @@
         "bytes": 17894,
         "request_attempted": true,
         "unique_resources": 18,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -3990,7 +3990,7 @@
       "snapshot": {
         "id": "release-webdreamer",
         "url": "https://raw.githubusercontent.com/OSU-NLP-Group/WebDreamer/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:33Z",
+        "retrieved_at": "2026-12-04T08:18:11Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4000,7 +4000,7 @@
         "bytes": 6779,
         "request_attempted": true,
         "unique_resources": 5,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4021,7 +4021,7 @@
       "snapshot": {
         "id": "release-nnetnav",
         "url": "https://raw.githubusercontent.com/MurtyShikhar/NNetnav/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:34Z",
+        "retrieved_at": "2026-12-04T08:18:11Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4031,7 +4031,7 @@
         "bytes": 10548,
         "request_attempted": true,
         "unique_resources": 6,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4052,7 +4052,7 @@
       "snapshot": {
         "id": "release-groundgui",
         "url": "https://raw.githubusercontent.com/PrentisAI/GroundGUI/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:34Z",
+        "retrieved_at": "2026-12-04T08:18:11Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4062,7 +4062,7 @@
         "bytes": 14195,
         "request_attempted": true,
         "unique_resources": 11,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4083,7 +4083,7 @@
       "snapshot": {
         "id": "release-seg2click",
         "url": "https://raw.githubusercontent.com/jcwang0602/Seg2Click/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:34Z",
+        "retrieved_at": "2026-12-04T08:18:12Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4093,7 +4093,7 @@
         "bytes": 12553,
         "request_attempted": true,
         "unique_resources": 12,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4114,7 +4114,7 @@
       "snapshot": {
         "id": "release-switchmem",
         "url": "https://raw.githubusercontent.com/dmis-lab/SwitchMem/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:34Z",
+        "retrieved_at": "2026-12-04T08:18:12Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4124,7 +4124,7 @@
         "bytes": 9710,
         "request_attempted": true,
         "unique_resources": 1,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4145,7 +4145,7 @@
       "snapshot": {
         "id": "release-openmobile2",
         "url": "https://raw.githubusercontent.com/OpenMobile2/OpenMobile2-Code/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:35Z",
+        "retrieved_at": "2026-12-04T08:18:12Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4155,7 +4155,7 @@
         "bytes": 15272,
         "request_attempted": true,
         "unique_resources": 13,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4176,7 +4176,7 @@
       "snapshot": {
         "id": "release-mobilegympp",
         "url": "https://raw.githubusercontent.com/OpenMobile2/MobileGym-plusplus/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:35Z",
+        "retrieved_at": "2026-12-04T08:18:12Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4186,7 +4186,7 @@
         "bytes": 14567,
         "request_attempted": true,
         "unique_resources": 8,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4207,7 +4207,7 @@
       "snapshot": {
         "id": "release-carryon",
         "url": "https://raw.githubusercontent.com/Ethannju/carryon/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:35Z",
+        "retrieved_at": "2026-12-04T08:18:12Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4217,7 +4217,7 @@
         "bytes": 2342,
         "request_attempted": true,
         "unique_resources": 2,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4238,7 +4238,7 @@
       "snapshot": {
         "id": "release-gracebench",
         "url": "https://iaie-physicalai.github.io/GraceBench",
-        "retrieved_at": "2026-12-04T00:58:35Z",
+        "retrieved_at": "2026-12-04T08:18:13Z",
         "ok": true,
         "request_attempts": 2,
         "status": 200,
@@ -4248,7 +4248,7 @@
         "bytes": 12407,
         "request_attempted": true,
         "unique_resources": 3,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "iaie-physicalai.github.io",
         "state": "success"
       },
@@ -4269,7 +4269,7 @@
       "snapshot": {
         "id": "release-aguvis",
         "url": "https://raw.githubusercontent.com/xlang-ai/aguvis/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:36Z",
+        "retrieved_at": "2026-12-04T08:18:13Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4279,7 +4279,7 @@
         "bytes": 4575,
         "request_attempted": true,
         "unique_resources": 6,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4300,7 +4300,7 @@
       "snapshot": {
         "id": "release-os-atlas",
         "url": "https://raw.githubusercontent.com/OS-Copilot/OS-Atlas/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:36Z",
+        "retrieved_at": "2026-12-04T08:18:13Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4310,7 +4310,7 @@
         "bytes": 8354,
         "request_attempted": true,
         "unique_resources": 10,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4331,7 +4331,7 @@
       "snapshot": {
         "id": "release-mobileagent",
         "url": "https://raw.githubusercontent.com/X-PLUG/MobileAgent/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:36Z",
+        "retrieved_at": "2026-12-04T08:18:13Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4341,7 +4341,7 @@
         "bytes": 15336,
         "request_attempted": true,
         "unique_resources": 33,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4362,7 +4362,7 @@
       "snapshot": {
         "id": "release-guicourse",
         "url": "https://raw.githubusercontent.com/yiye3/GUICourse/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:36Z",
+        "retrieved_at": "2026-12-04T08:18:13Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4372,7 +4372,7 @@
         "bytes": 6658,
         "request_attempted": true,
         "unique_resources": 7,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4393,7 +4393,7 @@
       "snapshot": {
         "id": "release-os-genesis",
         "url": "https://raw.githubusercontent.com/OS-Copilot/OS-Genesis/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:36Z",
+        "retrieved_at": "2026-12-04T08:18:13Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4403,7 +4403,7 @@
         "bytes": 9262,
         "request_attempted": true,
         "unique_resources": 29,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4424,7 +4424,7 @@
       "snapshot": {
         "id": "release-multiui",
         "url": "https://raw.githubusercontent.com/neulab/multiui/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:36Z",
+        "retrieved_at": "2026-12-04T08:18:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4434,7 +4434,7 @@
         "bytes": 3697,
         "request_attempted": true,
         "unique_resources": 8,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4455,7 +4455,7 @@
       "snapshot": {
         "id": "release-ui-genie",
         "url": "https://raw.githubusercontent.com/Euphoria16/UI-Genie/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:37Z",
+        "retrieved_at": "2026-12-04T08:18:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4465,7 +4465,7 @@
         "bytes": 5703,
         "request_attempted": true,
         "unique_resources": 12,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4486,7 +4486,7 @@
       "snapshot": {
         "id": "release-scienceboard",
         "url": "https://raw.githubusercontent.com/OS-Copilot/ScienceBoard/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:37Z",
+        "retrieved_at": "2026-12-04T08:18:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4496,7 +4496,7 @@
         "bytes": 13878,
         "request_attempted": true,
         "unique_resources": 16,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4517,7 +4517,7 @@
       "snapshot": {
         "id": "release-mai-ui",
         "url": "https://raw.githubusercontent.com/Tongyi-MAI/MAI-UI/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:37Z",
+        "retrieved_at": "2026-12-04T08:18:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4527,7 +4527,7 @@
         "bytes": 13854,
         "request_attempted": true,
         "unique_resources": 17,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4548,7 +4548,7 @@
       "snapshot": {
         "id": "release-hcompany-model-index",
         "url": "https://huggingface.co/api/models?author=Hcompany&limit=100&sort=lastModified&direction=-1",
-        "retrieved_at": "2026-12-04T00:58:37Z",
+        "retrieved_at": "2026-12-04T08:18:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4558,7 +4558,7 @@
         "bytes": 23077,
         "request_attempted": true,
         "unique_resources": 39,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -4579,7 +4579,7 @@
       "snapshot": {
         "id": "maxiw-gui",
         "url": "https://raw.githubusercontent.com/maxi-w/awesome-ai-for-gui-agents/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:37Z",
+        "retrieved_at": "2026-12-04T08:18:14Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4589,7 +4589,7 @@
         "bytes": 9378,
         "request_attempted": true,
         "unique_resources": 50,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4610,7 +4610,7 @@
       "snapshot": {
         "id": "on-device-agents",
         "url": "https://raw.githubusercontent.com/Adam-THU/awesome-on-device-agents/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:38Z",
+        "retrieved_at": "2026-12-04T08:18:15Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4620,7 +4620,7 @@
         "bytes": 11821,
         "request_attempted": true,
         "unique_resources": 32,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4641,7 +4641,7 @@
       "snapshot": {
         "id": "awesome-everything-gui",
         "url": "https://raw.githubusercontent.com/WeijianQ/AwesomeEverything_GUI-Agents-Paper-List/HEAD/README.md",
-        "retrieved_at": "2026-12-04T00:58:38Z",
+        "retrieved_at": "2026-12-04T08:18:15Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4651,7 +4651,7 @@
         "bytes": 441781,
         "request_attempted": true,
         "unique_resources": 496,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4672,7 +4672,7 @@
       "snapshot": {
         "id": "trycua-acu",
         "url": "https://raw.githubusercontent.com/trycua/acu/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:38Z",
+        "retrieved_at": "2026-12-04T08:18:15Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4682,7 +4682,7 @@
         "bytes": 26363,
         "request_attempted": true,
         "unique_resources": 156,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4703,7 +4703,7 @@
       "snapshot": {
         "id": "gui-grounding-survey",
         "url": "https://raw.githubusercontent.com/OmniAI-Lab-CUHKSZ/Awesome-GUI-Grounding/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:38Z",
+        "retrieved_at": "2026-12-04T08:18:15Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4713,7 +4713,7 @@
         "bytes": 125535,
         "request_attempted": true,
         "unique_resources": 334,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4734,17 +4734,17 @@
       "snapshot": {
         "id": "showlab-mm-embodied",
         "url": "https://raw.githubusercontent.com/showlab/Awesome-Multimodal-Embodied-Agent/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:39Z",
+        "retrieved_at": "2026-12-04T08:18:16Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://raw.githubusercontent.com/showlab/Awesome-Multimodal-Embodied-Agent/main/README.md",
         "content_type": "text/plain; charset=utf-8",
-        "sha256": "74fe504d983475776fbb02080430d79f2a76e0f3927da044821d7de5053b91b6",
-        "bytes": 166624,
+        "sha256": "9a7cabb4687c642b242887417b389468f04d2819c813101b18e8c5c208721ab8",
+        "bytes": 167229,
         "request_attempted": true,
         "unique_resources": 223,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4765,7 +4765,7 @@
       "snapshot": {
         "id": "rl-gui-agents",
         "url": "https://raw.githubusercontent.com/Steve2457/Awesome-RL-GUI-Agents/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:39Z",
+        "retrieved_at": "2026-12-04T08:18:16Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4775,7 +4775,7 @@
         "bytes": 35743,
         "request_attempted": true,
         "unique_resources": 205,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4796,7 +4796,7 @@
       "snapshot": {
         "id": "12britz-cua",
         "url": "https://raw.githubusercontent.com/12britz/awesome-computer-use/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:39Z",
+        "retrieved_at": "2026-12-04T08:18:16Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4806,7 +4806,7 @@
         "bytes": 20876,
         "request_attempted": true,
         "unique_resources": 120,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4827,7 +4827,7 @@
       "snapshot": {
         "id": "autonomous-web",
         "url": "https://raw.githubusercontent.com/Agent-Tools/awesome-autonomous-web/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:39Z",
+        "retrieved_at": "2026-12-04T08:18:16Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4837,7 +4837,7 @@
         "bytes": 9789,
         "request_attempted": true,
         "unique_resources": 45,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4858,17 +4858,17 @@
       "snapshot": {
         "id": "agent-native-browsers",
         "url": "https://raw.githubusercontent.com/haoruilee/awesome-agent-native-services/main/README.md",
-        "retrieved_at": "2026-12-04T00:58:40Z",
+        "retrieved_at": "2026-12-04T08:18:17Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://raw.githubusercontent.com/haoruilee/awesome-agent-native-services/main/README.md",
         "content_type": "text/plain; charset=utf-8",
-        "sha256": "d505b5cd9907d33e68c23fa55fc517f24819f585cea476e4fc5eab91f6a383bc",
-        "bytes": 158699,
+        "sha256": "9367585b8bf9c9e47a4a2824a9309c9c8bdbece5518bd7c3fb87e8d6ffad0c31",
+        "bytes": 159865,
         "request_attempted": true,
         "unique_resources": 44,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4889,7 +4889,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-benchmark",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/benchmark.json",
-        "retrieved_at": "2026-12-04T00:58:40Z",
+        "retrieved_at": "2026-12-04T08:18:17Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4899,7 +4899,7 @@
         "bytes": 28993,
         "request_attempted": true,
         "unique_resources": 121,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4920,7 +4920,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-dataset",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/dataset.json",
-        "retrieved_at": "2026-12-04T00:58:40Z",
+        "retrieved_at": "2026-12-04T08:18:17Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4930,7 +4930,7 @@
         "bytes": 16208,
         "request_attempted": true,
         "unique_resources": 74,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4951,7 +4951,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-framework",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/framework.json",
-        "retrieved_at": "2026-12-04T00:58:40Z",
+        "retrieved_at": "2026-12-04T08:18:17Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4961,7 +4961,7 @@
         "bytes": 36039,
         "request_attempted": true,
         "unique_resources": 139,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -4982,7 +4982,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-gui-testing",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/gui-testing.json",
-        "retrieved_at": "2026-12-04T00:58:40Z",
+        "retrieved_at": "2026-12-04T08:18:17Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -4992,7 +4992,7 @@
         "bytes": 9340,
         "request_attempted": true,
         "unique_resources": 32,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -5013,7 +5013,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-models",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/models.json",
-        "retrieved_at": "2026-12-04T00:58:41Z",
+        "retrieved_at": "2026-12-04T08:18:18Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5023,7 +5023,7 @@
         "bytes": 24557,
         "request_attempted": true,
         "unique_resources": 97,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -5044,7 +5044,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-survey",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/survey.json",
-        "retrieved_at": "2026-12-04T00:58:41Z",
+        "retrieved_at": "2026-12-04T08:18:18Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5054,7 +5054,7 @@
         "bytes": 11105,
         "request_attempted": true,
         "unique_resources": 40,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -5075,7 +5075,7 @@
       "snapshot": {
         "id": "llm-brained-gui-survey-virtual-assistant",
         "url": "https://raw.githubusercontent.com/vyokky/LLM-Brained-GUI-Agents-Survey/main/data/virtual-assistant.json",
-        "retrieved_at": "2026-12-04T00:58:41Z",
+        "retrieved_at": "2026-12-04T08:18:18Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5085,7 +5085,7 @@
         "bytes": 5754,
         "request_attempted": true,
         "unique_resources": 19,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -5106,7 +5106,7 @@
       "snapshot": {
         "id": "osworld-verified-leaderboard",
         "url": "https://os-world.github.io/static/data/osworld_verified_results.xlsx",
-        "retrieved_at": "2026-12-04T00:58:41Z",
+        "retrieved_at": "2026-12-04T08:18:18Z",
         "ok": true,
         "request_attempts": 2,
         "status": 200,
@@ -5116,7 +5116,7 @@
         "bytes": 113066,
         "request_attempted": true,
         "unique_resources": 50,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "os-world.github.io",
         "state": "success"
       },
@@ -5137,7 +5137,7 @@
       "snapshot": {
         "id": "osworld-self-reported-leaderboard",
         "url": "https://os-world.github.io/static/data/self_reported_results.xlsx",
-        "retrieved_at": "2026-12-04T00:58:41Z",
+        "retrieved_at": "2026-12-04T08:18:19Z",
         "ok": true,
         "request_attempts": 2,
         "status": 200,
@@ -5147,7 +5147,7 @@
         "bytes": 25349,
         "request_attempted": true,
         "unique_resources": 91,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "os-world.github.io",
         "state": "success"
       },
@@ -5168,21 +5168,21 @@
       "snapshot": {
         "id": "screenspot-pro-leaderboard",
         "url": "https://gui-agent.github.io/grounding-leaderboard/results/screenspot_pro.json",
-        "retrieved_at": "2026-12-04T00:58:42Z",
+        "retrieved_at": "2026-12-04T08:18:19Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://gui-agent.github.io/grounding-leaderboard/results/screenspot_pro.json",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "50412f45c3f81d84a673e0c46b88540d59586ea1664683f7b79710a75d96ca00",
-        "bytes": 454432,
+        "sha256": "2b0453fe6e4274bbc85590d933ec50a956fe1a90b22006322e10cbeac96a55c6",
+        "bytes": 459540,
         "request_attempted": true,
-        "unique_resources": 47,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "unique_resources": 48,
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "gui-agent.github.io",
         "state": "success"
       },
-      "discovered": 47,
+      "discovered": 48,
       "indexed": 32,
       "indexed_resources": 32,
       "resolved_aliases": 0,
@@ -5190,7 +5190,7 @@
       "excluded": 2,
       "set_aside": 9,
       "out_of_scope": 2,
-      "unindexed": 2
+      "unindexed": 3
     },
     {
       "id": "androidworld-leaderboard",
@@ -5199,17 +5199,17 @@
       "snapshot": {
         "id": "androidworld-leaderboard",
         "url": "https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo/export?format=xlsx",
-        "retrieved_at": "2026-12-04T00:58:42Z",
+        "retrieved_at": "2026-12-04T08:18:19Z",
         "ok": true,
         "request_attempts": 2,
         "status": 200,
-        "final_url": "https://doc-04-10-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/pou6dhpefrun4pk6rpimdods48/1796345920000/106503711661754615063/*/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo?format=xlsx",
+        "final_url": "https://doc-04-10-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/fuba66heif1ogljvhechhtls1s/1796372295000/106503711661754615063/*/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo?format=xlsx",
         "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        "sha256": "e8380486e81d1de32f362debee964919c2ce44e4d8de4cd6b156e211b816a34b",
-        "bytes": 94160,
+        "sha256": "710cf812c4876aeee1751c410dd87051091a6081db4899cab3f4f33295e8f372",
+        "bytes": 94185,
         "request_attempted": true,
         "unique_resources": 69,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "docs.google.com",
         "state": "success"
       },
@@ -5230,17 +5230,17 @@
       "snapshot": {
         "id": "webarena-leaderboard",
         "url": "https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ/export?format=xlsx",
-        "retrieved_at": "2026-12-04T00:58:43Z",
+        "retrieved_at": "2026-12-04T08:18:20Z",
         "ok": true,
         "request_attempts": 2,
         "status": 200,
-        "final_url": "https://doc-0s-8k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/a5hat33htcfg7vpone5l5q0r74/1796345920000/107749188441013449624/*/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ?format=xlsx",
+        "final_url": "https://doc-0s-8k-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/7nf11175nf6hvbsmiisari9174/1796372300000/107749188441013449624/*/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ?format=xlsx",
         "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        "sha256": "00a1712e25d03c599c94ad77c95a85ae3e5f32c2013050176c39921a2a3784ee",
-        "bytes": 19426,
+        "sha256": "95f1160b69e87e8b9d82dffecd03065816d531d7fe524478c30591baf39dba42",
+        "bytes": 19353,
         "request_attempted": true,
         "unique_resources": 83,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "docs.google.com",
         "state": "success"
       },
@@ -5261,17 +5261,17 @@
       "snapshot": {
         "id": "androidlab-leaderboard",
         "url": "https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw/export?format=xlsx",
-        "retrieved_at": "2026-12-04T00:58:44Z",
+        "retrieved_at": "2026-12-04T08:18:20Z",
         "ok": true,
         "request_attempts": 2,
         "status": 200,
-        "final_url": "https://doc-04-0o-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/u3jc4m6k0fbn1dq2pic3ceeg1o/1796345920000/112055537674953956298/*/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw?format=xlsx",
+        "final_url": "https://doc-04-0o-sheets.googleusercontent.com/export/3ropqptqom1b57lc45egbob1oo/0ii6emg8h4rk2u9g8ghnu1u6f4/1796372300000/112055537674953956298/*/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw?format=xlsx",
         "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        "sha256": "09debedf193abe656d9a39cc7faffb21b17c4a1394fee7cd46ad270ba359c336",
+        "sha256": "15be0c796f24a3dec963827ae25ad0b8b9c53c87ead7fdca0fc12a786827ccc9",
         "bytes": 6978,
         "request_attempted": true,
         "unique_resources": 6,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "docs.google.com",
         "state": "success"
       },
@@ -5292,24 +5292,23 @@
       "snapshot": {
         "id": "arxiv-abstract-phrases",
         "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22GUI+agent%22+OR+abs%3A%22GUI+agents%22+OR+abs%3A%22computer-use+agent%22+OR+abs%3A%22computer-use+agents%22+OR+abs%3A%22computer+use+agent%22+OR+abs%3A%22computer+use+agents%22+OR+abs%3A%22GUI+grounding%22+OR+abs%3A%22web+agent%22+OR+abs%3A%22web+agents%22&start=0&max_results=2000&sortBy=submittedDate&sortOrder=descending",
-        "retrieved_at": "2026-12-04T00:58:44Z",
-        "ok": false,
+        "retrieved_at": "2026-12-04T08:18:21Z",
+        "ok": true,
         "request_attempts": 1,
-        "error": "HTTP Error 429: Too Many Requests",
-        "status": 429,
+        "status": 200,
         "final_url": "https://export.arxiv.org/api/query?search_query=abs%3A%22GUI+agent%22+OR+abs%3A%22GUI+agents%22+OR+abs%3A%22computer-use+agent%22+OR+abs%3A%22computer-use+agents%22+OR+abs%3A%22computer+use+agent%22+OR+abs%3A%22computer+use+agents%22+OR+abs%3A%22GUI+grounding%22+OR+abs%3A%22web+agent%22+OR+abs%3A%22web+agents%22&start=0&max_results=2000&sortBy=submittedDate&sortOrder=descending",
-        "deferred": true,
-        "deferred_reason": "provider_cooldown",
-        "deferred_provider": "export.arxiv.org",
+        "content_type": "application/atom+xml; charset=utf-8",
+        "sha256": "bf8d5c5bc2fd166711384689c60eb12205550ae0bf0d0fce73689885fa615721",
+        "bytes": 3133474,
         "request_attempted": true,
-        "unique_resources": 0,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "unique_resources": 1189,
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "export.arxiv.org",
-        "state": "deferred"
+        "state": "success"
       },
-      "discovered": 1185,
-      "indexed": 1172,
-      "indexed_resources": 1172,
+      "discovered": 1189,
+      "indexed": 1176,
+      "indexed_resources": 1176,
       "resolved_aliases": 0,
       "curated": 1045,
       "excluded": 13,
@@ -5324,17 +5323,17 @@
       "snapshot": {
         "id": "hf-models-search-gui",
         "url": "https://huggingface.co/api/models?search=gui&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:10Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/models?search=gui&sort=likes&direction=-1&limit=100",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "174192edc6617da1d91a7d692f0584eb66ac120138b2e472321a9b4810a3069a",
+        "sha256": "7f8f7a328869c26e368ff61951fdbfc6a452f55495deef409f4127e3f7f7cb5f",
         "bytes": 45264,
         "request_attempted": true,
         "unique_resources": 28,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5355,7 +5354,7 @@
       "snapshot": {
         "id": "hf-models-search-computer-use",
         "url": "https://huggingface.co/api/models?search=computer-use&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:10Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5365,7 +5364,7 @@
         "bytes": 7479,
         "request_attempted": true,
         "unique_resources": 2,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5386,7 +5385,7 @@
       "snapshot": {
         "id": "hf-datasets-search-gui",
         "url": "https://huggingface.co/api/datasets?search=gui&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:10Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5396,7 +5395,7 @@
         "bytes": 90673,
         "request_attempted": true,
         "unique_resources": 18,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5417,17 +5416,17 @@
       "snapshot": {
         "id": "hf-datasets-search-computer-use",
         "url": "https://huggingface.co/api/datasets?search=computer-use&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:11Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/datasets?search=computer-use&sort=likes&direction=-1&limit=100",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "38baa5fe057df14beb406fca8ef303424668942d08ff612ee7e8c09baef20959",
-        "bytes": 44428,
+        "sha256": "3dab623c08e3d7c4d3d2f2a18033f5bdbbc8caa95dee7457e85876726bff04cb",
+        "bytes": 44445,
         "request_attempted": true,
         "unique_resources": 4,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5448,17 +5447,17 @@
       "snapshot": {
         "id": "hf-datasets-search-web-agent",
         "url": "https://huggingface.co/api/datasets?search=web-agent&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:11Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/datasets?search=web-agent&sort=likes&direction=-1&limit=100",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "d81fa094a221e68a07644b994810fa9b3603127557b74f842a9dabcbbdf6cf2c",
+        "sha256": "507ab89f925c865a940888fa3e573dcb302582af1132691a8978a918bcfff880",
         "bytes": 49666,
         "request_attempted": true,
         "unique_resources": 5,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5479,7 +5478,7 @@
       "snapshot": {
         "id": "hf-datasets-search-mind2web",
         "url": "https://huggingface.co/api/datasets?search=mind2web&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:11Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5489,7 +5488,7 @@
         "bytes": 63609,
         "request_attempted": true,
         "unique_resources": 10,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5510,17 +5509,17 @@
       "snapshot": {
         "id": "hf-datasets-search-android",
         "url": "https://huggingface.co/api/datasets?search=android&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:11Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/datasets?search=android&sort=likes&direction=-1&limit=100",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "8ec2d0b02a60cb29d721fdd6a6209abcce39bc1f105c9b7fbe41cc9f5c5f348a",
+        "sha256": "52351bccce60ae8dbeb2bdd6d3e4ea0907c824ffa3ad6bfc9f805439299081d7",
         "bytes": 68714,
         "request_attempted": true,
         "unique_resources": 9,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5541,21 +5540,21 @@
       "snapshot": {
         "id": "hf-datasets-search-screenspot",
         "url": "https://huggingface.co/api/datasets?search=screenspot&sort=likes&direction=-1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:11Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/datasets?search=screenspot&sort=likes&direction=-1&limit=100",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "00d773a65d461adb70630dd134c6ebe27ac63b0060d48a9d5d2ba2a888b86cc2",
-        "bytes": 43392,
+        "sha256": "d8d04d86915b869698130020902d45077242c121f149d28ee902b8ad8a95e184",
+        "bytes": 43468,
         "request_attempted": true,
-        "unique_resources": 6,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "unique_resources": 7,
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
-      "discovered": 6,
+      "discovered": 7,
       "indexed": 4,
       "indexed_resources": 4,
       "resolved_aliases": 1,
@@ -5563,7 +5562,7 @@
       "excluded": 0,
       "set_aside": 1,
       "out_of_scope": 0,
-      "unindexed": 1
+      "unindexed": 2
     },
     {
       "id": "hf-collection-maxiw-gui-datasets",
@@ -5572,7 +5571,7 @@
       "snapshot": {
         "id": "hf-collection-maxiw-gui-datasets",
         "url": "https://huggingface.co/api/collections/maxiw/gui-datasets-66c512aef77e8e56f38a670b",
-        "retrieved_at": "2026-12-04T00:59:11Z",
+        "retrieved_at": "2026-12-04T08:18:25Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5582,7 +5581,7 @@
         "bytes": 9668,
         "request_attempted": true,
         "unique_resources": 20,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5603,7 +5602,7 @@
       "snapshot": {
         "id": "hf-collection-maxiw-research-on-gui-models",
         "url": "https://huggingface.co/api/collections/maxiw/research-on-gui-models-66b907281caaa1d77cfc536d",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5613,7 +5612,7 @@
         "bytes": 6660,
         "request_attempted": true,
         "unique_resources": 18,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5634,17 +5633,17 @@
       "snapshot": {
         "id": "hf-collection-m-ric-gui-agents",
         "url": "https://huggingface.co/api/collections/m-ric/gui-agents-67cc9f6ea029f09af73caff8",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/collections/m-ric/gui-agents-67cc9f6ea029f09af73caff8",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "e7fa839894c0d0c4fca5679f89ab65f5296e6a3a4a6727db402fa747fed71a1e",
+        "sha256": "aec6780686735c72a327f0c2364e9ad3d0911d3ee97fab8baef88888907b8f9a",
         "bytes": 3289,
         "request_attempted": true,
         "unique_resources": 8,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5665,17 +5664,17 @@
       "snapshot": {
         "id": "hf-collection-thomwolf-gui-agents",
         "url": "https://huggingface.co/api/collections/thomwolf/gui-agents-675d54f9e907322a10f1cfae",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/collections/thomwolf/gui-agents-675d54f9e907322a10f1cfae",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "938d204a2af2800fcbdaa3e1db63699ecdceb696f0001ce2408c47dd096774d0",
+        "sha256": "812004566e64a6e5a6677f39ae898cc70d080fe0d0cb0547a068846304a836de",
         "bytes": 1652,
         "request_attempted": true,
         "unique_resources": 3,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5696,17 +5695,17 @@
       "snapshot": {
         "id": "hf-collection-johannhartmann-computer-use-models",
         "url": "https://huggingface.co/api/collections/johannhartmann/computer-use-models-679792c9addd59e1129d990f",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://huggingface.co/api/collections/johannhartmann/computer-use-models-679792c9addd59e1129d990f",
         "content_type": "application/json; charset=utf-8",
-        "sha256": "85f5ae06796cb870324e12899756aaee16332ae0dc7a9070fb17e9c596a6ef37",
+        "sha256": "ad52c204b9dad2e266d38fc37e7cc07ebc123c536dc442f83e59bac8bfbbf0e9",
         "bytes": 16049,
         "request_attempted": true,
         "unique_resources": 22,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5727,7 +5726,7 @@
       "snapshot": {
         "id": "hf-collection-sergiopaniego-gui-grounding-datasets",
         "url": "https://huggingface.co/api/collections/sergiopaniego/gui-grounding-datasets-6867faa9ecb5032865458705",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5737,7 +5736,7 @@
         "bytes": 1456,
         "request_attempted": true,
         "unique_resources": 2,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5758,7 +5757,7 @@
       "snapshot": {
         "id": "hf-collection-xlbqc-gui-agent",
         "url": "https://huggingface.co/api/collections/xlbqc/gui-agent-67bc272a55edf2ef92ae1076",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5768,7 +5767,7 @@
         "bytes": 17331,
         "request_attempted": true,
         "unique_resources": 27,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5789,7 +5788,7 @@
       "snapshot": {
         "id": "hf-collection-yuxiang007-gui-agent",
         "url": "https://huggingface.co/api/collections/Yuxiang007/gui-agent-689d9f3701de4072f3d60dcd",
-        "retrieved_at": "2026-12-04T00:59:12Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5799,7 +5798,7 @@
         "bytes": 2918,
         "request_attempted": true,
         "unique_resources": 7,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5820,7 +5819,7 @@
       "snapshot": {
         "id": "release-xlangai-model-index",
         "url": "https://huggingface.co/api/models?author=xlangai&limit=100&sort=lastModified&direction=-1",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5830,7 +5829,7 @@
         "bytes": 6428,
         "request_attempted": true,
         "unique_resources": 13,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5851,7 +5850,7 @@
       "snapshot": {
         "id": "release-ui-tars-model-index",
         "url": "https://huggingface.co/api/models?author=ByteDance-Seed&search=UI-TARS&limit=100",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5861,7 +5860,7 @@
         "bytes": 3189,
         "request_attempted": true,
         "unique_resources": 6,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5882,7 +5881,7 @@
       "snapshot": {
         "id": "release-gui-owl-model-index",
         "url": "https://huggingface.co/api/models?author=mPLUG&search=GUI&limit=100",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:26Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5892,7 +5891,7 @@
         "bytes": 2907,
         "request_attempted": true,
         "unique_resources": 9,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5913,7 +5912,7 @@
       "snapshot": {
         "id": "release-gta1-model-index",
         "url": "https://huggingface.co/api/models?author=Salesforce&search=GTA1&limit=100",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5923,7 +5922,7 @@
         "bytes": 1561,
         "request_attempted": true,
         "unique_resources": 3,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5944,7 +5943,7 @@
       "snapshot": {
         "id": "release-microsoft-gui-model-index",
         "url": "https://huggingface.co/api/models?author=microsoft&search=GUI&limit=100",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5954,7 +5953,7 @@
         "bytes": 3575,
         "request_attempted": true,
         "unique_resources": 6,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -5975,7 +5974,7 @@
       "snapshot": {
         "id": "release-omniparser-model-index",
         "url": "https://huggingface.co/api/models?author=microsoft&search=OmniParser&limit=100",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -5985,7 +5984,7 @@
         "bytes": 824,
         "request_attempted": true,
         "unique_resources": 2,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -6006,7 +6005,7 @@
       "snapshot": {
         "id": "release-opengvlab-gui-dataset-index",
         "url": "https://huggingface.co/api/datasets?author=OpenGVLab&search=GUI&limit=100",
-        "retrieved_at": "2026-12-04T00:59:13Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -6016,7 +6015,7 @@
         "bytes": 2275,
         "request_attempted": true,
         "unique_resources": 2,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -6037,7 +6036,7 @@
       "snapshot": {
         "id": "release-osunlp-mind2web-dataset-index",
         "url": "https://huggingface.co/api/datasets?author=osunlp&search=Mind2Web&limit=100",
-        "retrieved_at": "2026-12-04T00:59:14Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -6047,7 +6046,7 @@
         "bytes": 4638,
         "request_attempted": true,
         "unique_resources": 4,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -6068,7 +6067,7 @@
       "snapshot": {
         "id": "release-stepfun-android-dataset-index",
         "url": "https://huggingface.co/api/datasets?author=stepfun-ai&search=Android&limit=100",
-        "retrieved_at": "2026-12-04T00:59:14Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -6078,7 +6077,7 @@
         "bytes": 1291,
         "request_attempted": true,
         "unique_resources": 1,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "huggingface.co",
         "state": "success"
       },
@@ -6099,14 +6098,19 @@
       "snapshot": {
         "id": "survey-bibliography-backfill",
         "url": "https://export.arxiv.org/api/query?id_list=1812.09195,1902.07257,2106.00133,2602.06485&max_results=4",
-        "retrieved_at": "2026-12-04T00:59:14Z",
-        "ok": false,
-        "error": "Deferred after an HTTP 429 from this host; no request made.",
-        "unique_resources": 0,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
+        "ok": true,
+        "request_attempts": 1,
+        "status": 200,
+        "final_url": "https://export.arxiv.org/api/query?id_list=1812.09195,1902.07257,2106.00133,2602.06485&max_results=4",
+        "content_type": "application/atom+xml; charset=utf-8",
+        "sha256": "1e3dc2a5155ee9450ffae84bacf8c7129c59a6323d112d8551503dd815645501",
+        "bytes": 10946,
+        "request_attempted": true,
+        "unique_resources": 4,
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "export.arxiv.org",
-        "request_attempted": false,
-        "state": "deferred"
+        "state": "success"
       },
       "discovered": 4,
       "indexed": 4,
@@ -6125,28 +6129,28 @@
       "snapshot": {
         "id": "efficient-gui-survey-references",
         "url": "https://arxiv.org/html/2609.02309",
-        "retrieved_at": "2026-12-04T00:59:14Z",
+        "retrieved_at": "2026-12-04T08:18:27Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
         "final_url": "https://arxiv.org/html/2609.02309",
         "content_type": "text/html; charset=utf-8",
-        "sha256": "9d0de5794aa7c75dab0347d73e0fea6d154af0dbb8a9848430100dc6a067181b",
-        "bytes": 527355,
+        "sha256": "09857589286579b14aeeee4a41653aa9e3b0f5b70f70e14f35cb2c1df4398a0a",
+        "bytes": 527500,
         "request_attempted": true,
-        "unique_resources": 122,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "unique_resources": 118,
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "arxiv.org",
         "state": "success"
       },
-      "discovered": 122,
+      "discovered": 118,
       "indexed": 75,
       "indexed_resources": 73,
       "resolved_aliases": 8,
       "curated": 74,
       "excluded": 2,
-      "set_aside": 42,
-      "out_of_scope": 0,
+      "set_aside": 37,
+      "out_of_scope": 1,
       "unindexed": 3
     },
     {
@@ -6156,7 +6160,7 @@
       "snapshot": {
         "id": "gui-agents-survey-references",
         "url": "https://arxiv.org/html/2412.13501",
-        "retrieved_at": "2026-12-04T00:59:14Z",
+        "retrieved_at": "2026-12-04T08:18:28Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -6166,7 +6170,7 @@
         "bytes": 210483,
         "request_attempted": true,
         "unique_resources": 117,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "arxiv.org",
         "state": "success"
       },
@@ -6187,7 +6191,7 @@
       "snapshot": {
         "id": "benchmark-leads",
         "url": "https://raw.githubusercontent.com/reacher-z/Awesome-CUA/main/docs/discovery-leads/benchmark-leads.md",
-        "retrieved_at": "2026-12-04T00:59:14Z",
+        "retrieved_at": "2026-12-04T08:18:28Z",
         "ok": true,
         "request_attempts": 1,
         "status": 200,
@@ -6197,7 +6201,7 @@
         "bytes": 9233,
         "request_attempted": true,
         "unique_resources": 161,
-        "run_started_at": "2026-12-04T00:58:26Z",
+        "run_started_at": "2026-12-04T08:18:05Z",
         "provider_host": "raw.githubusercontent.com",
         "state": "success"
       },
@@ -6381,8 +6385,8 @@
   },
   "paper_discovery": {
     "schema_version": 1,
-    "started_at": "2026-12-04T00:59:15Z",
-    "finished_at": "2026-12-04T00:59:54Z",
+    "started_at": "2026-12-04T08:18:29Z",
+    "finished_at": "2026-12-04T08:19:04Z",
     "provider": "huggingface_papers_search",
     "requested_refresh": true,
     "status": "success",
@@ -6402,14 +6406,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=computer+use+agents&limit=80",
-          "retrieved_at": "2026-12-04T00:59:16Z",
+          "retrieved_at": "2026-12-04T08:18:29Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=computer+use+agents&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "639b3cbdbbf409588e975cae3458439b673a8403d28039cf4cdb283a440f6159",
-          "bytes": 604321,
+          "sha256": "c71301a6f47592a5458781be2085e2f09130b087e2a3be36c666eaf434b0f325",
+          "bytes": 604874,
           "request_attempted": true
         },
         "identifiers": [
@@ -6511,14 +6515,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+grounding+benchmark&limit=80",
-          "retrieved_at": "2026-12-04T00:59:17Z",
+          "retrieved_at": "2026-12-04T08:18:30Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+grounding+benchmark&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "ecb71af06f8603f873327da60a5561dd18b675869e73320aa5435de29568a845",
-          "bytes": 569869,
+          "sha256": "d2e2b9393dce781cc330e439545342a7ecbf63d91d9a93c1ba0322d6dc786874",
+          "bytes": 570298,
           "request_attempted": true
         },
         "identifiers": [
@@ -6620,13 +6624,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=mobile+GUI+agent+reinforcement+learning&limit=80",
-          "retrieved_at": "2026-12-04T00:59:18Z",
+          "retrieved_at": "2026-12-04T08:18:31Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=mobile+GUI+agent+reinforcement+learning&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "d278a7ca785d975f8b4bf164d0610273d784b4619f1604749da7cb26ec9d4e98",
+          "sha256": "40aedce80442fb33946ce18b6b354a5ae23f4791c21894ee6a3417bf9ed0a63a",
           "bytes": 585657,
           "request_attempted": true
         },
@@ -6729,13 +6733,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=web+agent+dataset+benchmark&limit=80",
-          "retrieved_at": "2026-12-04T00:59:19Z",
+          "retrieved_at": "2026-12-04T08:18:33Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=web+agent+dataset+benchmark&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "394615523580ed5df42a6faab9fbae4aca228239245f278dd199b643f1df9a14",
+          "sha256": "ceed9516041db3038bbf1f5a081acf86447cdcabd7a23706bc5fe77bb6d3d133",
           "bytes": 573864,
           "request_attempted": true
         },
@@ -6838,13 +6842,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=computer+use+agent+safety&limit=80",
-          "retrieved_at": "2026-12-04T00:59:20Z",
+          "retrieved_at": "2026-12-04T08:18:34Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=computer+use+agent+safety&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "0306406e44a351fa6380603718d94a3aa4c2a046ac701eb1d4c11518e386d36b",
+          "sha256": "f21913198f8a77bcb3bd91cffa590b5475aa447e62f60cfa8dd2c436d9588b0d",
           "bytes": 547963,
           "request_attempted": true
         },
@@ -6947,13 +6951,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+memory+planning&limit=80",
-          "retrieved_at": "2026-12-04T00:59:22Z",
+          "retrieved_at": "2026-12-04T08:18:35Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+memory+planning&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "292de1ba6f3daddc1d6fd80252663fcc0e9136648d0fe470ddf64a45990522a0",
+          "sha256": "811dbd4a234aa0695cbd4af8d6967f773abf46788ea1bfe9bd5aa62587fded94",
           "bytes": 566937,
           "request_attempted": true
         },
@@ -7056,13 +7060,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=desktop+computer+use+agent+Windows+macOS+Linux&limit=80",
-          "retrieved_at": "2026-12-04T00:59:23Z",
+          "retrieved_at": "2026-12-04T08:18:36Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=desktop+computer+use+agent+Windows+macOS+Linux&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "8ffd709af5f7957439dac594c3e882c0284cc931755e1546c9cc2710bdd55eeb",
+          "sha256": "b13497152ea0e3862c579310bc078bfa958c117d8a7d27db3fa2f9801443a281",
           "bytes": 588534,
           "request_attempted": true
         },
@@ -7165,13 +7169,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=Android+smartphone+GUI+agent+automation&limit=80",
-          "retrieved_at": "2026-12-04T00:59:24Z",
+          "retrieved_at": "2026-12-04T08:18:37Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=Android+smartphone+GUI+agent+automation&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "e38604eba48696ed34b94d6196ee9762856a5240f0cd1ede1520d700b48f3914",
+          "sha256": "d51e4b64bd1c8556817e6114a50e854bdaa5ea22401373f8148dcea555e26c1e",
           "bytes": 582346,
           "request_attempted": true
         },
@@ -7274,14 +7278,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=iOS+iPhone+GUI+agent+benchmark&limit=80",
-          "retrieved_at": "2026-12-04T00:59:25Z",
+          "retrieved_at": "2026-12-04T08:18:38Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=iOS+iPhone+GUI+agent+benchmark&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "eabf499deb575fdd11fb2bd94e7edcb99b1fd14f21c8a619c8898871a9b1b80d",
-          "bytes": 595862,
+          "sha256": "39e8b9f509663680a4f8179d6bf1e4b991932499ec43c22002923d9aea824265",
+          "bytes": 596291,
           "request_attempted": true
         },
         "identifiers": [
@@ -7383,13 +7387,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=HarmonyOS+mobile+GUI+agent&limit=80",
-          "retrieved_at": "2026-12-04T00:59:26Z",
+          "retrieved_at": "2026-12-04T08:18:39Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=HarmonyOS+mobile+GUI+agent&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "def7e716c7507daa0bf6cfd0ae35faeba93e2832288cb12b3c8b6d029da16e7b",
+          "sha256": "8a38e596668f2a49671f382e9e9d0b97b48a637614a483f9cbf4da339988ae67",
           "bytes": 587857,
           "request_attempted": true
         },
@@ -7492,14 +7496,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+screen+understanding+interface+element+detection&limit=80",
-          "retrieved_at": "2026-12-04T00:59:27Z",
+          "retrieved_at": "2026-12-04T08:18:40Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+screen+understanding+interface+element+detection&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "76fe512725c0263a6bf773945911e5dfcc63571331051dad9e08552304367a1f",
-          "bytes": 539950,
+          "sha256": "289753005a1649e7bc8133aaacb1047cb0d4c5647b79b64e75865dfa77531cd9",
+          "bytes": 540379,
           "request_attempted": true
         },
         "identifiers": [
@@ -7601,14 +7605,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=screenshot+visual+grounding+click+localization+agent&limit=80",
-          "retrieved_at": "2026-12-04T00:59:28Z",
+          "retrieved_at": "2026-12-04T08:18:41Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=screenshot+visual+grounding+click+localization+agent&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "9eb973a617d6965024e059fe346fed37426d56fc7f32abd569122b79324b6864",
-          "bytes": 536474,
+          "sha256": "2270e6acdc722fe1b811e188a273c88af3f3d6fa4577313ba95b3f1376a390b3",
+          "bytes": 536903,
           "request_attempted": true
         },
         "identifiers": [
@@ -7710,14 +7714,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=visual+web+navigation+browser+agent&limit=80",
-          "retrieved_at": "2026-12-04T00:59:30Z",
+          "retrieved_at": "2026-12-04T08:18:42Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=visual+web+navigation+browser+agent&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "c359e08c97b60ec2ce08fcd0f304a3f7444be173553b8a2269f85912f2807382",
-          "bytes": 553416,
+          "sha256": "496e35e6a348bdcbbce944445c1fba11512620c4b6210e714b6c63a7143bf8a3",
+          "bytes": 553479,
           "request_attempted": true
         },
         "identifiers": [
@@ -7819,13 +7823,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=cross+application+multi+app+GUI+agents&limit=80",
-          "retrieved_at": "2026-12-04T00:59:31Z",
+          "retrieved_at": "2026-12-04T08:18:43Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=cross+application+multi+app+GUI+agents&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "321115a772699a7ba7d4e50fce8fb1f6992a2c1db7a3da36903b7c5c22087f4c",
+          "sha256": "2f3c1166930178bbafa70d2d00773fbb85e706b3fb163470da7c8af0371787e0",
           "bytes": 615408,
           "request_attempted": true
         },
@@ -7928,13 +7932,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=long+horizon+computer+use+agent+workflow+planning&limit=80",
-          "retrieved_at": "2026-12-04T00:59:32Z",
+          "retrieved_at": "2026-12-04T08:18:44Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=long+horizon+computer+use+agent+workflow+planning&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "fcdf1349b3d5421181021be39ed3c028df2d00d89a2918dfd8f8bbb9f0285481",
+          "sha256": "87cf0e4f2f5be60c38c6a7f246c9a137d9d8218b9402eb3e368fb6d4b5d2ffd8",
           "bytes": 595597,
           "request_attempted": true
         },
@@ -8037,13 +8041,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+episodic+memory+self+reflection&limit=80",
-          "retrieved_at": "2026-12-04T00:59:33Z",
+          "retrieved_at": "2026-12-04T08:18:45Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+episodic+memory+self+reflection&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "d391212da9ca5a92dfd6aada71f153e98d63a17b275d79af3de32144958727ca",
+          "sha256": "ffc36946727ac9e5e3fbedb5ca0da6d50ea6b9e89b7a2e0724d77f9e1bafcdbb",
           "bytes": 551425,
           "request_attempted": true
         },
@@ -8146,7 +8150,7 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=computer+use+agent+online+reinforcement+learning+rewards&limit=80",
-          "retrieved_at": "2026-12-04T00:59:35Z",
+          "retrieved_at": "2026-12-04T08:18:46Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
@@ -8255,14 +8259,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+imitation+learning+human+demonstration+trajectories&limit=80",
-          "retrieved_at": "2026-12-04T00:59:36Z",
+          "retrieved_at": "2026-12-04T08:18:47Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+imitation+learning+human+demonstration+trajectories&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "2019e788d2d780c878cf0e83c8e87014e073a8521421672dedb2b78b2b588c88",
-          "bytes": 506947,
+          "sha256": "33f8054508e5218e9810f7257c6a2d17be60819514fdca41501e74fc0337515b",
+          "bytes": 507500,
           "request_attempted": true
         },
         "identifiers": [
@@ -8364,13 +8368,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=synthetic+GUI+agent+training+data+generation&limit=80",
-          "retrieved_at": "2026-12-04T00:59:37Z",
+          "retrieved_at": "2026-12-04T08:18:48Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=synthetic+GUI+agent+training+data+generation&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "61d87cc9b41a56534248e68b68925f4f20eab21b9b3fadd22baef09a3a82dcb6",
+          "sha256": "915a959805804d2d0af10281e1167aab9c2dd2152583cd9e4a1fa346aabb7c8a",
           "bytes": 620387,
           "request_attempted": true
         },
@@ -8473,13 +8477,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=computer+use+benchmark+task+evaluation+state+verification&limit=80",
-          "retrieved_at": "2026-12-04T00:59:38Z",
+          "retrieved_at": "2026-12-04T08:18:50Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=computer+use+benchmark+task+evaluation+state+verification&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "ef4fa415e770f79f5473f7682471f52fb8f6e3adc126e5021e63a3122748dd48",
+          "sha256": "eb235bd36135698ea430cfb4ed9f215f95a7a906123f0d2b0fb1f39dba7a174f",
           "bytes": 565312,
           "request_attempted": true
         },
@@ -8582,14 +8586,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=professional+software+GUI+agent+CAD+Blender+3D&limit=80",
-          "retrieved_at": "2026-12-04T00:59:39Z",
+          "retrieved_at": "2026-12-04T08:18:51Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=professional+software+GUI+agent+CAD+Blender+3D&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "05b60166855e79001c0de9a36e5abb3ac777d34872e95c45b553e609a1be0699",
-          "bytes": 530248,
+          "sha256": "8a52ee5fa8fc80c00d9f8a95e4d6cf7e4ba8fadc15c32153ced8c870e781aca2",
+          "bytes": 530250,
           "request_attempted": true
         },
         "identifiers": [
@@ -8691,13 +8695,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=spreadsheets+presentations+documents+computer+use+agents&limit=80",
-          "retrieved_at": "2026-12-04T00:59:40Z",
+          "retrieved_at": "2026-12-04T08:18:52Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=spreadsheets+presentations+documents+computer+use+agents&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "3738bd7a94aabfd966d64b5e29017ec899cf4182a77b33c24db1081ceb685341",
+          "sha256": "f43f7366e9dba416b9b216f58084c7492cbb36764c7c040c7347c15556a41f3a",
           "bytes": 531934,
           "request_attempted": true
         },
@@ -8800,13 +8804,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=accessibility+assistive+multimodal+GUI+agents&limit=80",
-          "retrieved_at": "2026-12-04T00:59:41Z",
+          "retrieved_at": "2026-12-04T08:18:53Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=accessibility+assistive+multimodal+GUI+agents&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "22a6dae7a116d3ffa80c2128ca6fb7eaa015e863d862ce19b2984ffb77d9b1ea",
+          "sha256": "21e278cab9e1045921f4fb8ffefd373e8f70a0a7f15c9dab6930134d65526cc3",
           "bytes": 546709,
           "request_attempted": true
         },
@@ -8909,13 +8913,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+robustness+dynamic+interfaces+distribution+shift&limit=80",
-          "retrieved_at": "2026-12-04T00:59:43Z",
+          "retrieved_at": "2026-12-04T08:18:54Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+robustness+dynamic+interfaces+distribution+shift&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "9400dd08acfd999b89d1d229ee83f66a89ec04ef5ebdaf843639772b068f3ccf",
+          "sha256": "17db015cc03795fa9f6b7a310e3d426435589ff3e72cd495d292eb4a8460db1b",
           "bytes": 559260,
           "request_attempted": true
         },
@@ -9018,13 +9022,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=browser+GUI+agent+prompt+injection+adversarial+security&limit=80",
-          "retrieved_at": "2026-12-04T00:59:44Z",
+          "retrieved_at": "2026-12-04T08:18:55Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=browser+GUI+agent+prompt+injection+adversarial+security&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "bb82e89600ab9e1e80140e1af132e2a8c9239c6849c2017d33722253f217e724",
+          "sha256": "289646ccd5ae23f1cdb916051fef78e907180969a1bb4abf832f75ee6fabd16d",
           "bytes": 507736,
           "request_attempted": true
         },
@@ -9127,13 +9131,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+human+collaboration+clarification+intervention&limit=80",
-          "retrieved_at": "2026-12-04T00:59:45Z",
+          "retrieved_at": "2026-12-04T08:18:56Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+human+collaboration+clarification+intervention&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "f673dc6dbcd306d2ec89d2feed58eb5da40dc442fa26c4443e5df23d7797d1b4",
+          "sha256": "99159a2cbaac0d2be5216103cac08a27bf5f24fd4dcce4e01c83472d5b6ef6b8",
           "bytes": 517048,
           "request_attempted": true
         },
@@ -9236,14 +9240,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+efficiency+latency+visual+token+compression&limit=80",
-          "retrieved_at": "2026-12-04T00:59:46Z",
+          "retrieved_at": "2026-12-04T08:18:57Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+efficiency+latency+visual+token+compression&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "776b95f9381852543965951da3b28bba72c84151844b99e0b46038558feefc03",
-          "bytes": 530828,
+          "sha256": "0303c3dea91d879f679299fe1a32ef502136a69d6e91b0aed6a06dec6a18256d",
+          "bytes": 532838,
           "request_attempted": true
         },
         "identifiers": [
@@ -9267,7 +9271,6 @@
           "arxiv:2503.11579",
           "arxiv:2503.16036",
           "arxiv:2504.01328",
-          "arxiv:2505.00019",
           "arxiv:2505.12053",
           "arxiv:2505.12728",
           "arxiv:2505.14454",
@@ -9326,7 +9329,8 @@
           "arxiv:2611.06500",
           "arxiv:2611.06854",
           "arxiv:2611.36290",
-          "arxiv:2611.41659"
+          "arxiv:2611.41659",
+          "arxiv:2612.02762"
         ],
         "returned_count": 80,
         "request_attempted": true,
@@ -9345,13 +9349,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=open+source+GUI+model+computer+use+checkpoint&limit=80",
-          "retrieved_at": "2026-12-04T00:59:47Z",
+          "retrieved_at": "2026-12-04T08:18:58Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=open+source+GUI+model+computer+use+checkpoint&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "61f682f32b7e9a9c7f9a76546cefc588bfb5106aba0789b269397e4f71e4d98c",
+          "sha256": "289243fcde5314aec1ce2adaac0e572f5fb0d135dbc31fe335cc24426f35235d",
           "bytes": 559282,
           "request_attempted": true
         },
@@ -9454,13 +9458,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=visual+workflow+automation+robotic+process+automation+agents&limit=80",
-          "retrieved_at": "2026-12-04T00:59:48Z",
+          "retrieved_at": "2026-12-04T08:18:59Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=visual+workflow+automation+robotic+process+automation+agents&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "a6f2596eae9f85ff9af6b5de9385bb6ac8659f0aebfc2eac533a95109d01a510",
+          "sha256": "1e3617b1b4f3453fcaf0a53e731f072d72b42970a2302cf795743dfcaf7c5422",
           "bytes": 550947,
           "request_attempted": true
         },
@@ -9563,14 +9567,14 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=multilingual+GUI+agent+interface+grounding&limit=80",
-          "retrieved_at": "2026-12-04T00:59:49Z",
+          "retrieved_at": "2026-12-04T08:19:00Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=multilingual+GUI+agent+interface+grounding&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "abf69391fc7578b3471f5ebd98d7cc1c26df2524c3cb2059703c11b59c6d421b",
-          "bytes": 586899,
+          "sha256": "79195e458066070fa6964f5f15ac7030205ade514ab08a8ce8454b7b71e2b5d0",
+          "bytes": 587328,
           "request_attempted": true
         },
         "identifiers": [
@@ -9672,13 +9676,13 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=GUI+agent+software+testing+interface+exploration&limit=80",
-          "retrieved_at": "2026-12-04T00:59:51Z",
+          "retrieved_at": "2026-12-04T08:19:01Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,
           "final_url": "https://huggingface.co/api/papers/search?q=GUI+agent+software+testing+interface+exploration&limit=80",
           "content_type": "application/json; charset=utf-8",
-          "sha256": "0b03608208956beb3e1c16722bce91a4335304b301e3a356bab64e2144d3b4e7",
+          "sha256": "197726b21bbec3bd7d17a64b112727841769f7be1979bd56eb46bd13c6f26760",
           "bytes": 575666,
           "request_attempted": true
         },
@@ -9781,7 +9785,7 @@
         "scope": "Ranked search windows for candidate discovery, not exhaustive field coverage or editorial approval.",
         "evidence": {
           "url": "https://huggingface.co/api/papers/search?q=%E5%9B%BE%E5%BD%A2%E7%95%8C%E9%9D%A2+%E6%99%BA%E8%83%BD%E4%BD%93+%E6%89%8B%E6%9C%BA+%E7%94%B5%E8%84%91%E6%93%8D%E4%BD%9C&limit=80",
-          "retrieved_at": "2026-12-04T00:59:52Z",
+          "retrieved_at": "2026-12-04T08:19:02Z",
           "ok": true,
           "request_attempts": 1,
           "status": 200,

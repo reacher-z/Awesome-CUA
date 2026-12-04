@@ -201809,5 +201809,34 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "id": "url:a3fde46d355d17fa678e",
+    "name": "Cloudbrowser",
+    "kind": "product",
+    "url": "https://cloudbrowser.tv/",
+    "environments": [
+      "web"
+    ],
+    "topics": [
+      "automation",
+      "sandbox",
+      "observability",
+      "state-tracking"
+    ],
+    "summary": "Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view.",
+    "scope": "core",
+    "verify_terms": [
+      "Cloudbrowser"
+    ],
+    "notes": "The hosted service provides each browser with a persistent Chrome profile, browser-scoped CDP and Live View access, and pause, resume and fork lifecycle operations.",
+    "details": {
+      "access": "publisher-managed",
+      "pricing_url": "https://cloudbrowser.tv/pricing"
+    },
+    "editorial_reviewed": true,
+    "reviewed_sha256": "cc169bbef524de15d19836a9dd92d61c2f5050df3b511563426f921f8ca0c69d",
+    "reviewed_at": "2026-12-19T13:07:04Z",
+    "read_basis": "Reviewed the first-party homepage on 2026-12-19. The product description identifies separate persistent profiles, CDP automation and a live desktop. The FAQ describes preserving the saved profile across pause and resume and forking a paused browser into an independent copy."
   }
 ]

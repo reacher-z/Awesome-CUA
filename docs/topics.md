@@ -2,12 +2,12 @@
 
 [Home](../README.md) · [Full arXiv bibliography](papers.md) · [Methodology](methodology.md)
 
-5,347 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
+5,348 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
 
 | Topic | All | Benchmarks | Datasets | Models | Systems | Learning resources | Papers | Newest reviewed paper |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Web navigation](topics/web-navigation.md) | 1,767 | 127 | 64 | 83 | 1,118 | 19 | 356 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
-| [Automation](topics/automation.md) | 1,636 | 11 | 1 | 15 | 1,454 | 17 | 138 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
+| [Automation](topics/automation.md) | 1,637 | 11 | 1 | 15 | 1,455 | 17 | 138 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
 | [Evaluation](topics/evaluation.md) | 1,541 | 307 | 101 | 29 | 257 | 12 | 835 | [GUI Grounding for Computer-Use Agents: A Survey](https://doi.org/10.20944/preprints202611.0431.v1) · 2026-11-04 |
 | [Tool integration](topics/tool-integration.md) | 1,402 | 32 | 5 | 55 | 1,157 | 8 | 145 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Screen understanding](topics/screen-understanding.md) | 1,018 | 26 | 67 | 165 | 520 | 5 | 235 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
@@ -19,16 +19,16 @@
 | [Safety & security](topics/safety-security.md) | 559 | 48 | 13 | 9 | 210 | 3 | 276 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Efficiency](topics/efficiency.md) | 554 | 16 | 1 | 45 | 274 | 1 | 217 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [Reinforcement learning](topics/reinforcement-learning.md) | 477 | 9 | 10 | 111 | 80 | 1 | 266 | [JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks](https://arxiv.org/abs/2611.05263) · 2026-11-03 |
-| [Sandboxes](topics/sandbox.md) | 381 | 32 | 1 | · | 276 | 3 | 69 | [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) · 2026-11-02 |
+| [Sandboxes](topics/sandbox.md) | 382 | 32 | 1 | · | 277 | 3 | 69 | [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) · 2026-11-02 |
 | [Memory](topics/memory.md) | 356 | 4 | 4 | 6 | 127 | 2 | 213 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
 | [Human in the loop](topics/human-in-the-loop.md) | 355 | 5 | 3 | 2 | 237 | 1 | 107 | [iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents](https://arxiv.org/abs/2610.34735) · 2026-10-26 |
 | [Action prediction](topics/action-prediction.md) | 309 | 9 | 15 | 173 | 53 | · | 59 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [Robustness](topics/robustness.md) | 306 | 39 | 9 | · | 56 | · | 202 | [Voluntary Servitude: Weaponized Safety Warning Mechanisms for Controlling AI Agents](https://arxiv.org/abs/2611.04393) · 2026-11-03 |
-| [Observability](topics/observability.md) | 249 | 14 | 10 | · | 151 | 1 | 73 | [Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining](https://arxiv.org/abs/2611.04142) · 2026-11-03 |
+| [Observability](topics/observability.md) | 250 | 14 | 10 | · | 152 | 1 | 73 | [Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining](https://arxiv.org/abs/2611.04142) · 2026-11-03 |
 | [Long-horizon tasks](topics/long-horizon.md) | 248 | 26 | 9 | 8 | 41 | · | 164 | [JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks](https://arxiv.org/abs/2611.05263) · 2026-11-03 |
 | [Imitation learning](topics/imitation-learning.md) | 203 | 3 | 35 | 37 | 53 | · | 75 | [HiSTEVE 1.0: Harnessing Human-Interface VLA Agents for Open-World Games](https://arxiv.org/abs/2610.31162) · 2026-10-22 |
 | [Recording](topics/recording.md) | 191 | 3 | 9 | · | 154 | 2 | 23 | [InterWebCoder: Learning Interactive Webpage Generation from Executable Tests via Reinforcement Learning](https://arxiv.org/abs/2610.28610) · 2026-10-20 |
-| [State tracking](topics/state-tracking.md) | 160 | 8 | 2 | 7 | 63 | 3 | 77 | [Coati: Host-Grounded Execution for Installable Mobile GUI Agents](https://arxiv.org/abs/2611.02644) · 2026-11-02 |
+| [State tracking](topics/state-tracking.md) | 161 | 8 | 2 | 7 | 64 | 3 | 77 | [Coati: Host-Grounded Execution for Installable Mobile GUI Agents](https://arxiv.org/abs/2611.02644) · 2026-11-02 |
 | [Self-reflection](topics/self-reflection.md) | 156 | 7 | 2 | 8 | 84 | · | 55 | [ScienceCUA: Resource-to-Skill Construction and Execution-Guided Skill Evolution for Scientific Computer Use Agents](https://arxiv.org/abs/2611.03238) · 2026-11-02 |
 | [UI design](topics/ui-design.md) | 141 | 13 | 6 | 9 | 56 | 1 | 56 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
 | [Interaction history](topics/interaction-history.md) | 121 | 2 | 7 | 6 | 12 | · | 94 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |

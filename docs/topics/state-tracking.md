@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-160 source-reviewed resources tagged `state-tracking`. Curated metadata; unknown facts are shown as —.
+161 source-reviewed resources tagged `state-tracking`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (8)](#benchmarks) · [Datasets (2)](#datasets) · [Models (7)](#models) · [Agents (9)](#agents) · [Frameworks (22)](#frameworks) · [Tools (26)](#tools) · [Infrastructure (5)](#infrastructure) · [Products (1)](#products) · [Learning resources (3)](#learning-resources) · [Papers (77)](#papers)
+**Contents:** [Benchmarks (8)](#benchmarks) · [Datasets (2)](#datasets) · [Models (7)](#models) · [Agents (9)](#agents) · [Frameworks (22)](#frameworks) · [Tools (26)](#tools) · [Infrastructure (5)](#infrastructure) · [Products (2)](#products) · [Learning resources (3)](#learning-resources) · [Papers (77)](#papers)
 
 ## Benchmarks
 
@@ -126,6 +126,7 @@ All entries in this section: web.
 
 | Resource | Publisher | Description | Evidence |
 | --- | --- | --- | --- |
+| [Cloudbrowser](https://cloudbrowser.tv/) | — | Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view. | [✓ 2026‑12‑04](https://cloudbrowser.tv/) |
 | [Predicate Systems (formerly SentienceAPI)](https://predicatesystems.ai) | — | Runtime trust layer for browser agents: a sidecar checks each action against local policy before it runs, and SDKs turn pages into compact ranked element snapshots and verify outcomes with DOM assertions. | [✓ 2026‑10‑20](https://predicatesystems.ai) |
 
 ## Learning resources

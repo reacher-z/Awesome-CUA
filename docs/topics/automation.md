@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,636 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
+1,637 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (293)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (44)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
+**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (293)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (45)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
 
 ## Benchmarks
 
@@ -1498,6 +1498,7 @@ All entries in this section: cross-platform, desktop, windows, macos, linux, ios
 | [Browser Operator](https://press.opera.com/2025/03/03/opera-browser-operator-ai-agentics) | — | web | Browser Operator is Opera's preview browser agent for carrying out natural-language browsing tasks while showing its steps and allowing user takeover. | [✓ 2026‑11‑09](https://press.opera.com/2025/03/03/opera-browser-operator-ai-agentics) |
 | [Cekura](https://www.cekura.io) | — | web | Service whose browser agent navigates a customer's SaaS product to check whether its documentation is still accurate, then reports what to fix with summaries, session replays and LLM and browser action traces. | [✓ 2026‑10‑20](https://www.cekura.io) |
 | [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | [Anthropic](https://www.anthropic.com/) | desktop, macos, windows | Anthropic agentic coding tool for terminal, IDE, desktop and web, with an opt-in computer-use preview that screenshots and operates approved apps on macOS (CLI) and on macOS and Windows (Desktop). | [✓ 2026‑10‑19](https://docs.anthropic.com/en/docs/claude-code) |
+| [Cloudbrowser](https://cloudbrowser.tv/) | — | web | Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view. | [✓ 2026‑12‑04](https://cloudbrowser.tv/) |
 | [CloudCruise](https://www.cloudcruise.com) | — | web | Managed browser-automation platform for healthcare portals and EHRs in which a builder agent turns a chat description into a reusable workflow graph that runs in cloud VMs and a maintenance agent repairs. | [✓ 2026‑10‑20](https://www.cloudcruise.com) |
 | [Computer Agents](https://computer-agents.com) | — | cross-platform, web, desktop | A cloud agent platform that gives agents persistent computers with browser, GUI, terminal, and file access, alongside project workspaces and workflow triggers. | [✓ 2026‑11‑09](https://computer-agents.com) |
 | [Copilot Studio computer use](https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use) | [Microsoft](https://www.microsoft.com/) | windows, desktop, web | Copilot Studio agent tool that operates websites and Windows desktop apps on a configured machine through a computer-using model, with stored credentials, site and app allow lists and human supervision. | [✓ 2026‑10‑18](https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use) |

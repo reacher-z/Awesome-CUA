@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-05T08:15:50Z",
+  "id": "scan:2026-12-05T16:13:28Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-05T08:15:50Z",
-  "finished_at": "2026-12-05T08:19:28Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47498167960",
+  "started_at": "2026-12-05T16:13:28Z",
+  "finished_at": "2026-12-05T16:19:00Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47540714909",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -23,16 +23,59 @@
     "candidates": 9988
   },
   "after": {
-    "resources": 6679,
-    "bibliographic_records": 2997,
-    "arxiv_archive_records": 4305,
+    "resources": 6686,
+    "bibliographic_records": 3004,
+    "arxiv_archive_records": 4312,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9988
+    "candidates": 9995
   },
-  "new_papers": [],
-  "new_candidate_count": 0,
+  "new_papers": [
+    {
+      "id": "arxiv:2609.29621",
+      "name": "AgenticCADedit: A Stateful, Tool-Mediated Agentic Approach to Multimodal 3D CAD Editing",
+      "url": "https://arxiv.org/abs/2609.29621",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2610.23098",
+      "name": "InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration",
+      "url": "https://arxiv.org/abs/2610.23098",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.00076",
+      "name": "CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD",
+      "url": "https://arxiv.org/abs/2611.00076",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.02659",
+      "name": "Parametric CAD Bench v3: Evaluating Agentic Parametric CAD Authoring from Text and Engineering Drawings",
+      "url": "https://arxiv.org/abs/2611.02659",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.10602",
+      "name": "Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case",
+      "url": "https://arxiv.org/abs/2611.10602",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.10768",
+      "name": "BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs",
+      "url": "https://arxiv.org/abs/2611.10768",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2611.20535",
+      "name": "VAHBench: A Harness Benchmark for Agentic Long-Video Generation",
+      "url": "https://arxiv.org/abs/2611.20535",
+      "review_status": "metadata_verified"
+    }
+  ],
+  "new_candidate_count": 7,
   "pending_metadata_changes": 23,
   "source_fetches": {
     "successful": 103,
@@ -42,19 +85,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1517,
-    "new_candidates": 0
+    "unique_identifiers": 1526,
+    "new_candidates": 7
   },
   "candidate_observations": {
-    "started_at": "2026-12-05T08:16:59Z",
-    "finished_at": "2026-12-05T08:19:03Z",
+    "started_at": "2026-12-05T16:14:33Z",
+    "finished_at": "2026-12-05T16:18:14Z",
     "ok": false,
-    "exit_code": 1,
-    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+    "deferred": true,
+    "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-05T08:19:27Z",
+      "checked_at": "2026-12-05T16:18:59Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -68,24 +111,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-05T08:15:51Z",
-      "finished_at": "2026-12-05T08:16:10Z",
+      "started_at": "2026-12-05T16:13:29Z",
+      "finished_at": "2026-12-05T16:13:46Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-05T08:16:10Z",
-      "finished_at": "2026-12-05T08:16:52Z",
+      "started_at": "2026-12-05T16:13:46Z",
+      "finished_at": "2026-12-05T16:14:20Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-05T08:16:52Z",
-      "finished_at": "2026-12-05T08:16:52Z",
+      "started_at": "2026-12-05T16:14:20Z",
+      "finished_at": "2026-12-05T16:14:21Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -97,23 +140,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-05T08:16:52Z",
-      "finished_at": "2026-12-05T08:16:52Z",
+      "started_at": "2026-12-05T16:14:21Z",
+      "finished_at": "2026-12-05T16:14:21Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-05T08:16:59Z",
-      "finished_at": "2026-12-05T08:19:03Z",
+      "started_at": "2026-12-05T16:14:33Z",
+      "finished_at": "2026-12-05T16:18:14Z",
       "ok": false,
-      "exit_code": 1,
-      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+      "deferred": true,
+      "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-05T08:19:27Z",
+        "checked_at": "2026-12-05T16:18:59Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -126,38 +169,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-05T08:19:03Z",
-      "finished_at": "2026-12-05T08:19:08Z",
+      "started_at": "2026-12-05T16:18:14Z",
+      "finished_at": "2026-12-05T16:18:22Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-05T08:19:08Z",
-      "finished_at": "2026-12-05T08:19:20Z",
+      "started_at": "2026-12-05T16:18:22Z",
+      "finished_at": "2026-12-05T16:18:46Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
-  "network_deferred_only": false,
+  "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "05308f38cae04abfb058d9ae4292b486",
+    "round_id": "656d1199b72a48bdadc55540581e31c0",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 155,
-    "responses_received": 155,
+    "requests_reserved": 165,
+    "responses_received": 165,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "github_candidates": 14
+      "harvest": 1,
+      "github_candidates": 23
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -170,17 +214,13 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 2,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 14
+      "api.github.com": 23
     },
-    "provider_cooldowns": {
-      "api.github.com": "2026-12-05T08:19:48.065359+00:00"
-    },
-    "blocked_providers": [
-      "api.github.com"
-    ],
-    "ledger_sha256": "82eaf438c01d1b1023c9efeeb88a47db255eb548a326ee592fb09ee4f54f15d2",
+    "provider_cooldowns": {},
+    "blocked_providers": [],
+    "ledger_sha256": "59ccd1761dd87d758b9bee775749bd83c94242361e2ab5ff506911d17f334ac1",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

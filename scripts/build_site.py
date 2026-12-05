@@ -133,6 +133,7 @@ def write_site(destination):
     for name in ('paper-discovery-queries.json','paper-discovery-status.json','conference-discovery.json'):
         if (ROOT/'data'/name).exists():shutil.copy2(ROOT/'data'/name,destination/'downloads'/name)
     shutil.copy2(ROOT/'LICENSE',destination/'LICENSE')
+    if (ROOT/'NOTICE').is_file():shutil.copy2(ROOT/'NOTICE',destination/'NOTICE')
     (destination/'.nojekyll').write_text('',encoding='utf-8')
     # Actions deployments take the custom domain from the Pages settings; the file keeps it with the snapshot and for branch publishing.
     (destination/'CNAME').write_text(HOST+'\n',encoding='utf-8')

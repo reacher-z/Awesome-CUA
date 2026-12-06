@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-06T00:36:19Z",
+  "id": "scan:2026-12-06T08:15:54Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-06T00:36:19Z",
-  "finished_at": "2026-12-06T00:41:19Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47588616748",
+  "started_at": "2026-12-06T08:15:54Z",
+  "finished_at": "2026-12-06T08:20:15Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47626946452",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -23,16 +23,23 @@
     "candidates": 9995
   },
   "after": {
-    "resources": 6686,
-    "bibliographic_records": 3004,
-    "arxiv_archive_records": 4312,
+    "resources": 6687,
+    "bibliographic_records": 3005,
+    "arxiv_archive_records": 4313,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9995
+    "candidates": 9996
   },
-  "new_papers": [],
-  "new_candidate_count": 0,
+  "new_papers": [
+    {
+      "id": "arxiv:2312.07577",
+      "name": "Benchmarking Distribution Shift in Tabular Data with TableShift",
+      "url": "https://arxiv.org/abs/2312.07577",
+      "review_status": "metadata_verified"
+    }
+  ],
+  "new_candidate_count": 1,
   "pending_metadata_changes": 23,
   "source_fetches": {
     "successful": 103,
@@ -43,18 +50,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1526,
-    "new_candidates": 0
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-06T00:37:38Z",
-    "finished_at": "2026-12-06T00:40:34Z",
+    "started_at": "2026-12-06T08:17:01Z",
+    "finished_at": "2026-12-06T08:19:51Z",
     "ok": false,
     "exit_code": 1,
     "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-06T00:41:18Z",
+      "checked_at": "2026-12-06T08:20:14Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -68,53 +75,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-06T00:36:20Z",
-      "finished_at": "2026-12-06T00:36:39Z",
+      "started_at": "2026-12-06T08:15:55Z",
+      "finished_at": "2026-12-06T08:16:19Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-06T00:36:39Z",
-      "finished_at": "2026-12-06T00:37:25Z",
+      "started_at": "2026-12-06T08:16:19Z",
+      "finished_at": "2026-12-06T08:16:54Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-06T00:37:25Z",
-      "finished_at": "2026-12-06T00:37:26Z",
+      "started_at": "2026-12-06T08:16:54Z",
+      "finished_at": "2026-12-06T08:16:54Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-06T00:37:26Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-06T00:37:26Z",
-      "finished_at": "2026-12-06T00:37:27Z",
+      "started_at": "2026-12-06T08:16:54Z",
+      "finished_at": "2026-12-06T08:16:55Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-06T00:37:38Z",
-      "finished_at": "2026-12-06T00:40:34Z",
+      "started_at": "2026-12-06T08:17:01Z",
+      "finished_at": "2026-12-06T08:19:51Z",
       "ok": false,
       "exit_code": 1,
       "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-06T00:41:18Z",
+        "checked_at": "2026-12-06T08:20:14Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -127,16 +133,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-06T00:40:34Z",
-      "finished_at": "2026-12-06T00:40:42Z",
+      "started_at": "2026-12-06T08:19:51Z",
+      "finished_at": "2026-12-06T08:19:56Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-06T00:40:42Z",
-      "finished_at": "2026-12-06T00:41:06Z",
+      "started_at": "2026-12-06T08:19:56Z",
+      "finished_at": "2026-12-06T08:20:08Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -149,17 +155,17 @@
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "ebb86362cfda4f4b8327bbc011e4f00f",
+    "round_id": "f65f34e998844bf2ae0ead79cac7c97a",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 157,
-    "responses_received": 157,
+    "requests_reserved": 163,
+    "responses_received": 163,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
-      "github_candidates": 15
+      "harvest": 1,
+      "github_candidates": 21
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -174,15 +180,15 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 15
+      "api.github.com": 21
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-06T00:41:05.961011+00:00"
+      "api.github.com": "2026-12-06T08:20:37.022765+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "97e48de5cb50a90a3961fba97a03a73dcba8a3b69f0dc2d80853a0f796007298",
+    "ledger_sha256": "745651a85e86c571cd771baae812b60e006c22ecba3a52bcf3a83c1766c5707b",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

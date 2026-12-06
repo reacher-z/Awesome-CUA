@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-05T16:14:21Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-06T08:16:55Z**. Generated from committed source receipts.
 
-- 5,347 curated resources. Another 1,339 records await review with bibliographic metadata only; the active catalog file holds 6,686 records in all.
-- 3,057 paper and survey records, including 3,004 arXiv identities and 53 publisher-only identities.
-- 4,312 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 9,995 discovery identifiers; 206 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,347 curated resources. Another 1,340 records await review with bibliographic metadata only; the active catalog file holds 6,687 records in all.
+- 3,058 paper and survey records, including 3,005 arXiv identities and 53 publisher-only identities.
+- 4,313 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 9,996 discovery identifiers; 206 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-06T00:37:25Z; **32/32** query windows succeeded. 1,526 distinct identifiers; 0 new to the candidate queue.
+Latest pass: 2026-12-06T08:16:54Z; **32/32** query windows succeeded. 1,526 distinct identifiers; 1 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

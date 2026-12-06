@@ -27,7 +27,12 @@ class CitationFileTests(unittest.TestCase):
 
     def test_matches_license_repository_and_website(self):
         self.assertEqual(self.cff["license"], "MIT")
-        self.assertTrue((ROOT / "LICENSE").read_text().startswith("MIT License"))
+        license_text = (ROOT / "LICENSE").read_text().strip()
+        self.assertTrue(license_text.startswith("MIT License"))
+        self.assertTrue(license_text.endswith("OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."))
+        self.assertTrue((ROOT / "NOTICE").is_file())
+        import json
+        self.assertEqual(json.loads((ROOT / "package.json").read_text())["license"], "MIT")
         self.assertEqual(self.cff["repository-code"], CLONE_COMMAND.split()[-1].removesuffix(".git"))
         self.assertEqual(self.cff["url"], SITE + "/")
 

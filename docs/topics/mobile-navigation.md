@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-662 source-reviewed resources tagged `mobile-navigation`. Curated metadata; unknown facts are shown as —.
+663 source-reviewed resources tagged `mobile-navigation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (31)](#benchmarks) · [Datasets (38)](#datasets) · [Models (85)](#models) · [Agents (92)](#agents) · [Frameworks (54)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (19)](#infrastructure) · [Products (6)](#products) · [Learning resources (5)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (260)](#papers)
+**Contents:** [Benchmarks (31)](#benchmarks) · [Datasets (38)](#datasets) · [Models (85)](#models) · [Agents (92)](#agents) · [Frameworks (54)](#frameworks) · [Tools (69)](#tools) · [Infrastructure (19)](#infrastructure) · [Products (6)](#products) · [Learning resources (5)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (260)](#papers)
 
 ## Benchmarks
 
@@ -398,6 +398,7 @@
 | [Susu Phone Agent](https://github.com/2005selene2005-a11y/susu-phone-agent) | android | — | code MIT | Android device bridge for Claude Code over MCP and Shizuku enabling rootless phone UI automation. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/2005selene2005-a11y/susu-phone-agent/main/README.md) |
 | [tail-aside](https://github.com/quino0627/tail-aside) | web, android, ios | — | code MIT | Remote mobile controller for monitoring and steering the Aside browser agent over Tailscale. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/quino0627/tail-aside/main/README.md) |
 | [Termux Browser Pilot](https://github.com/salviz/termux-browser-pilot) | android, web | — | code MIT | Runs unrooted headless/Xvfb Firefox and Chromium browser automation with CDP and an MCP server directly inside Android Termux. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/salviz/termux-browser-pilot/HEAD/README.md) |
+| [Tumaloop](https://github.com/opfrags/tumaloop) | ios | — | code Business Source License 1.1 | Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks. | [✓ 2026‑12‑06](https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md) |
 | [uiautodev](https://github.com/uiautodev/uiautodev) | android, ios, harmonyos | — | code MIT | A mobile device control and UI automation tool for Android, iOS and HarmonyOS with a desktop app and a server; this repository holds the npm CLI that downloads and runs the server binary. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/uiautodev/uiautodev/339fd00e81a3ce9756098a90726562a94c6844a2/README.md) |
 | [uiautomator2](https://github.com/openatx/uiautomator2) | android | — | code MIT | uiautomator2 is a Python library for controlling Android devices through a device-side UiAutomator service, including app launch and UI element actions. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/openatx/uiautomator2/HEAD/README.md) |
 | [WebDriverAgent](https://github.com/appium/WebDriverAgent) | ios | — | — | WebDriverAgent is an iOS WebDriver server for remote app control, including launching apps, tapping, scrolling, and checking views. Development has moved to appium-ios. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/appium/WebDriverAgent/HEAD/README.md) |

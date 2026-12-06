@@ -2,20 +2,20 @@
 
 [Home](../README.md) · [Full arXiv bibliography](papers.md) · [Methodology](methodology.md)
 
-5,347 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
+5,348 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
 
 | Topic | All | Benchmarks | Datasets | Models | Systems | Learning resources | Papers | Newest reviewed paper |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Web navigation](topics/web-navigation.md) | 1,767 | 127 | 64 | 83 | 1,118 | 19 | 356 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Automation](topics/automation.md) | 1,636 | 11 | 1 | 15 | 1,454 | 17 | 138 | [Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI](https://arxiv.org/abs/2611.01891) · 2026-11-01 |
 | [Evaluation](topics/evaluation.md) | 1,541 | 307 | 101 | 29 | 257 | 12 | 835 | [GUI Grounding for Computer-Use Agents: A Survey](https://doi.org/10.20944/preprints202611.0431.v1) · 2026-11-04 |
-| [Tool integration](topics/tool-integration.md) | 1,402 | 32 | 5 | 55 | 1,157 | 8 | 145 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
-| [Screen understanding](topics/screen-understanding.md) | 1,018 | 26 | 67 | 165 | 520 | 5 | 235 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
+| [Tool integration](topics/tool-integration.md) | 1,403 | 32 | 5 | 55 | 1,158 | 8 | 145 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
+| [Screen understanding](topics/screen-understanding.md) | 1,019 | 26 | 67 | 165 | 521 | 5 | 235 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [GUI grounding](topics/grounding.md) | 1,014 | 34 | 81 | 255 | 339 | 3 | 302 | [GUI Grounding for Computer-Use Agents: A Survey](https://doi.org/10.20944/preprints202611.0431.v1) · 2026-11-04 |
-| [Mobile navigation](topics/mobile-navigation.md) | 662 | 31 | 38 | 85 | 239 | 5 | 264 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
+| [Mobile navigation](topics/mobile-navigation.md) | 663 | 31 | 38 | 85 | 240 | 5 | 264 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
 | [Data generation](topics/data-generation.md) | 641 | 5 | 154 | 16 | 110 | 1 | 355 | [MKD2World: A Typed Spatial MarkDown World Model For Web Agents](https://arxiv.org/abs/2611.06544) · 2026-11-04 |
 | [Planning](topics/planning.md) | 564 | 11 | 12 | 60 | 172 | 4 | 305 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
-| [Workflows](topics/workflow.md) | 563 | 30 | 9 | 3 | 369 | 10 | 142 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
+| [Workflows](topics/workflow.md) | 564 | 30 | 9 | 3 | 370 | 10 | 142 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
 | [Safety & security](topics/safety-security.md) | 559 | 48 | 13 | 9 | 210 | 3 | 276 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Efficiency](topics/efficiency.md) | 554 | 16 | 1 | 45 | 274 | 1 | 217 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [Reinforcement learning](topics/reinforcement-learning.md) | 477 | 9 | 10 | 111 | 80 | 1 | 266 | [JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks](https://arxiv.org/abs/2611.05263) · 2026-11-03 |

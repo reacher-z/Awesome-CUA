@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-563 source-reviewed resources tagged `workflow`. Curated metadata; unknown facts are shown as —.
+564 source-reviewed resources tagged `workflow`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (30)](#benchmarks) · [Datasets (9)](#datasets) · [Models (3)](#models) · [Agents (69)](#agents) · [Frameworks (143)](#frameworks) · [Tools (124)](#tools) · [Infrastructure (6)](#infrastructure) · [Products (27)](#products) · [Learning resources (10)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (138)](#papers)
+**Contents:** [Benchmarks (30)](#benchmarks) · [Datasets (9)](#datasets) · [Models (3)](#models) · [Agents (69)](#agents) · [Frameworks (143)](#frameworks) · [Tools (125)](#tools) · [Infrastructure (6)](#infrastructure) · [Products (27)](#products) · [Learning resources (10)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (138)](#papers)
 
 ## Benchmarks
 
@@ -401,6 +401,7 @@
 | [TagUI](https://github.com/aisingapore/TagUI) | cross-platform, web, desktop, windows, macos, linux | — | code Apache-2.0 | TagUI runs scripted flows across websites and desktop applications using web, image, text or coordinate targets. Its MCP server exposes flow creation and execution to AI clients. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/aisingapore/TagUI/HEAD/README.md) |
 | [TeachReplay — OpenMausBot Integration](https://github.com/Ottohere-Mourn/TeachReplay-OpenMausBot) | desktop, linux | — | code Apache-2.0 | This OpenMausBot integration adds a panel for recording computer demonstrations, compiling reusable skills, and replaying them with new inputs. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/Ottohere-Mourn/TeachReplay-OpenMausBot/HEAD/README.md) |
 | [TeleGen](https://github.com/commoluo/TeleGen) | web | — | — | TeleGen runs browser tasks against instrumented web apps, condenses interaction telemetry, and gives the resulting evidence to a code repair agent. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/commoluo/TeleGen/HEAD/README.md) |
+| [Tumaloop](https://github.com/opfrags/tumaloop) | ios | — | code Business Source License 1.1 | Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks. | [✓ 2026‑12‑06](https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md) |
 | [Ultimate Playwright MCP](https://github.com/pm990320/ultimate-playwright-mcp) | web | — | code MIT | Multi-agent Playwright MCP server featuring Chrome tab-group isolation so concurrent AI agents can share one browser safely. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/pm990320/ultimate-playwright-mcp/HEAD/README.md) |
 | [Veeva CRM (Veeva Commercial Cloud) Browser Automation](https://github.com/Browser-Automation-Hub/veeva-crm-browser-automation) | web | — | code MIT | A browser automation scaffold for Veeva CRM that defines actions for call reports, sample inventory, account records, and territory data through Puppeteer or Anchor Browser. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/Browser-Automation-Hub/veeva-crm-browser-automation/HEAD/README.md) |
 | [Veeva Vault Browser Automation](https://github.com/Browser-Automation-Hub/veeva-vault-browser-automation) | web | — | code MIT | A Veeva Vault browser automation scaffold with documented actions for uploading documents, routing reviews, approving records, and exporting audit trails. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/Browser-Automation-Hub/veeva-vault-browser-automation/HEAD/README.md) |

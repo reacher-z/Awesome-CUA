@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-120 source-reviewed resources tagged `ios`. Curated metadata; unknown facts are shown as —.
+121 source-reviewed resources tagged `ios`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (2)](#benchmarks) · [Datasets (7)](#datasets) · [Models (7)](#models) · [Agents (20)](#agents) · [Frameworks (17)](#frameworks) · [Tools (48)](#tools) · [Infrastructure (3)](#infrastructure) · [Products (2)](#products) · [Learning resources (1)](#learning-resources) · [Surveys (1)](#surveys) · [Papers (12)](#papers)
+**Contents:** [Benchmarks (2)](#benchmarks) · [Datasets (7)](#datasets) · [Models (7)](#models) · [Agents (20)](#agents) · [Frameworks (17)](#frameworks) · [Tools (49)](#tools) · [Infrastructure (3)](#infrastructure) · [Products (2)](#products) · [Learning resources (1)](#learning-resources) · [Surveys (1)](#surveys) · [Papers (12)](#papers)
 
 ## Benchmarks
 
@@ -135,6 +135,7 @@ All entries in this section: ios.
 | [simpilot](https://github.com/passerby2049/simpilot) | ios, macos, desktop | — | code MIT | An MCP server that lets an agent inspect and operate iOS Simulator apps through UI trees, taps, text entry, swipes, screenshots, and screen recordings. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/passerby2049/simpilot/HEAD/README.md) |
 | [tail-aside](https://github.com/quino0627/tail-aside) | web, android, ios | — | code MIT | Remote mobile controller for monitoring and steering the Aside browser agent over Tailscale. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/quino0627/tail-aside/main/README.md) |
 | [ToolArks Remote Login Relay](https://github.com/zdayang/remote-login-relay) | web, android, ios | — | — | Self-hosted one-tab mobile handoff relay that lets a human remotely solve login, 2FA, or CAPTCHA walls for an AI browser agent. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/zdayang/remote-login-relay/main/README.md) |
+| [Tumaloop](https://github.com/opfrags/tumaloop) | ios | — | code Business Source License 1.1 | Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks. | [✓ 2026‑12‑06](https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md) |
 | [uiautodev](https://github.com/uiautodev/uiautodev) | android, ios, harmonyos | — | code MIT | A mobile device control and UI automation tool for Android, iOS and HarmonyOS with a desktop app and a server; this repository holds the npm CLI that downloads and runs the server binary. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/uiautodev/uiautodev/339fd00e81a3ce9756098a90726562a94c6844a2/README.md) |
 | [WebDriverAgent](https://github.com/appium/WebDriverAgent) | ios | — | — | WebDriverAgent is an iOS WebDriver server for remote app control, including launching apps, tapping, scrolling, and checking views. Development has moved to appium-ios. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/appium/WebDriverAgent/HEAD/README.md) |
 | [XDeviceBridge](https://github.com/scrctl/XDeviceBridge) | ios | — | — | A C library, server and xdb CLI for iPhone and iPad discovery, pairing, screenshots, video capture and touch, keyboard and text input over USB or Wi-Fi. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/scrctl/XDeviceBridge/e45d5ed438101c6ae893a81a91398f5165e0d48f/README.md) |

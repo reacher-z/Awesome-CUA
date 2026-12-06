@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,402 source-reviewed resources tagged `tool-integration`. Curated metadata; unknown facts are shown as —.
+1,403 source-reviewed resources tagged `tool-integration`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (5)](#datasets) · [Models (55)](#models) · [Agents (128)](#agents) · [Frameworks (212)](#frameworks) · [Tools (779)](#tools) · [Infrastructure (23)](#infrastructure) · [Products (15)](#products) · [Learning resources (8)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (142)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (5)](#datasets) · [Models (55)](#models) · [Agents (128)](#agents) · [Frameworks (212)](#frameworks) · [Tools (780)](#tools) · [Infrastructure (23)](#infrastructure) · [Products (15)](#products) · [Learning resources (8)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (142)](#papers)
 
 ## Benchmarks
 
@@ -1161,6 +1161,7 @@
 | [tine](https://github.com/smythp/tine) | desktop, linux | — | code Apache-2.0 | Command-line interface for AI agents to inspect and drive Linux GNOME Wayland desktops without portal consent dialogs. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/smythp/tine/HEAD/README.md) |
 | [TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server) | web | — | code MIT | Official TinyFish Model Context Protocol server providing web search, page extraction, and cloud browser automation. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/tinyfish-io/tinyfish-mcp-server/HEAD/README.md) |
 | [TODO for AI Edge](https://github.com/todoforai/edge) | cross-platform, desktop, web | — | — | TODO for AI Edge connects a local machine's shell, filesystem, and browser to the TODO for AI agent orchestration platform. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/todoforai/edge/HEAD/README.md) |
+| [Tumaloop](https://github.com/opfrags/tumaloop) | ios | — | code Business Source License 1.1 | Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks. | [✓ 2026‑12‑06](https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md) |
 | [UI Annotator MCP](https://github.com/mcpware/ui-annotator-mcp) | web | — | code MIT | Model Context Protocol server that injects interactive Set-of-Mark hover labels into live webpages for visual browser agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mcpware/ui-annotator-mcp/HEAD/README.md) |
 | [UI Debugger MCP](https://github.com/developerz-ai/ui-debugger-mcp) | web, desktop | — | code MIT | Autonomous UI debugging MCP server that drives browsers and desktop apps to detect visual and functional bugs. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/developerz-ai/ui-debugger-mcp/HEAD/README.md) |
 | [UI Image to Code Studio](https://github.com/zwq-top/ui-image-to-code-studio) | web | — | code MIT | Codex skill for converting UI screenshots and live websites into React, Vue, or HTML code with visual browser verification. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/zwq-top/ui-image-to-code-studio/main/README.md) |

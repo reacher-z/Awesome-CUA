@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,018 source-reviewed resources tagged `screen-understanding`. Curated metadata; unknown facts are shown as —.
+1,019 source-reviewed resources tagged `screen-understanding`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (26)](#benchmarks) · [Datasets (67)](#datasets) · [Models (165)](#models) · [Agents (96)](#agents) · [Frameworks (107)](#frameworks) · [Tools (313)](#tools) · [Infrastructure (4)](#infrastructure) · [Learning resources (5)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (233)](#papers)
+**Contents:** [Benchmarks (26)](#benchmarks) · [Datasets (67)](#datasets) · [Models (165)](#models) · [Agents (96)](#agents) · [Frameworks (107)](#frameworks) · [Tools (314)](#tools) · [Infrastructure (4)](#infrastructure) · [Learning resources (5)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (233)](#papers)
 
 ## Benchmarks
 
@@ -756,6 +756,7 @@
 | [tine](https://github.com/smythp/tine) | desktop, linux | — | code Apache-2.0 | Command-line interface for AI agents to inspect and drive Linux GNOME Wayland desktops without portal consent dialogs. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/smythp/tine/HEAD/README.md) |
 | [ToL Hierarchical GUI region detection](https://github.com/llv22/tol_gui_region_detection) | android | — | code Apache-2.0 | Code and configurations for training a hierarchical Android GUI region detector with DINO and running region inference on the ScreenPR benchmark. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/llv22/tol_gui_region_detection/HEAD/README.md) |
 | [tui-use](https://github.com/onesuper/tui-use) | cross-platform, desktop, windows, macos, linux | — | code MIT | tui-use is a CLI utility that lets agents read terminal application screens and send keystrokes through persistent PTY sessions. It renders text snapshots and can wait for screen changes. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/onesuper/tui-use/HEAD/README.md) |
+| [Tumaloop](https://github.com/opfrags/tumaloop) | ios | — | code Business Source License 1.1 | Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks. | [✓ 2026‑12‑06](https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md) |
 | [UI Annotator MCP](https://github.com/mcpware/ui-annotator-mcp) | web | — | code MIT | Model Context Protocol server that injects interactive Set-of-Mark hover labels into live webpages for visual browser agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mcpware/ui-annotator-mcp/HEAD/README.md) |
 | [UI Defect Mocker](https://github.com/ZJU-ACES-ISE/UIDefectMocker) | android | — | code MIT | Synthesizes visual UI defects from mobile screenshots and Android layout metadata to support GUI-testing experiments. | [✓ 2026‑10‑16](https://raw.githubusercontent.com/ZJU-ACES-ISE/UIDefectMocker/HEAD/README.md) |
 | [UI Image to Code Studio](https://github.com/zwq-top/ui-image-to-code-studio) | web | — | code MIT | Codex skill for converting UI screenshots and live websites into React, Vue, or HTML code with visual browser verification. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/zwq-top/ui-image-to-code-studio/main/README.md) |

@@ -7,7 +7,7 @@ A source-backed collection of papers, models, datasets, benchmarks and tools for
 **[Search the website](https://awesomecua.com/)** · **[Papers](https://awesomecua.com/papers/)** · **[Topics](https://awesomecua.com/topics/)** · **[Data](https://awesomecua.com/data/)** · **[API](https://awesomecua.com/api/)** · **[Agent guide](https://awesomecua.com/agents/)** · **[Contribute](CONTRIBUTING.md)**
 
 <!-- BADGES:START -->
-![Curated resources](https://img.shields.io/badge/curated%20resources-5%2C347-4352E8?style=flat-square&labelColor=1E2233) ![Reviewed papers and surveys](https://img.shields.io/badge/reviewed%20papers%20and%20surveys-1%2C718-4352E8?style=flat-square&labelColor=1E2233) [![Last successful scan](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Freacher-z%2FAwesome-CUA%2Fstatus%2Fscan-badge.json&style=flat-square&labelColor=1E2233)](docs/maintenance.md#scan-badge) ![Hugging Face dataset](https://img.shields.io/badge/dataset-Hugging%20Face-4352E8?style=flat-square&labelColor=1E2233) ![MIT license](https://img.shields.io/badge/license-MIT-5E6472?style=flat-square&labelColor=1E2233)
+![Curated resources](https://img.shields.io/badge/curated%20resources-5%2C348-4352E8?style=flat-square&labelColor=1E2233) ![Reviewed papers and surveys](https://img.shields.io/badge/reviewed%20papers%20and%20surveys-1%2C718-4352E8?style=flat-square&labelColor=1E2233) [![Last successful scan](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Freacher-z%2FAwesome-CUA%2Fstatus%2Fscan-badge.json&style=flat-square&labelColor=1E2233)](docs/maintenance.md#scan-badge) ![Hugging Face dataset](https://img.shields.io/badge/dataset-Hugging%20Face-4352E8?style=flat-square&labelColor=1E2233) ![MIT license](https://img.shields.io/badge/license-MIT-5E6472?style=flat-square&labelColor=1E2233)
 <!-- BADGES:END -->
 
 If this collection is useful, a [star on GitHub](https://github.com/reacher-z/Awesome-CUA) helps others find it.
@@ -67,9 +67,9 @@ python3 scripts/catalog.py get arxiv:2404.07972 --related --json
 
 <!-- STATS:START -->
 
-**5,347 curated resources** · **1,718 reviewed papers and surveys** · **104 discovery documents**
+**5,348 curated resources** · **1,718 reviewed papers and surveys** · **104 discovery documents**
 
-Evidence through `2026-12-06T08:16:55Z`. **1,340 records awaiting review** have verified bibliographic metadata, and **206 discovered candidates** await resolution. 2,052 candidates have an out-of-scope review. 1,308 scope exclusions retain their original metadata in the archive.
+Evidence through `2026-12-06T21:41:25Z`. **1,340 records awaiting review** have verified bibliographic metadata, and **206 discovered candidates** await resolution. 2,052 candidates have an out-of-scope review. 1,308 scope exclusions retain their original metadata in the archive.
 
 <!-- STATS:END -->
 
@@ -88,11 +88,11 @@ Evidence through `2026-12-06T08:16:55Z`. **1,340 records awaiting review** have 
 | [Agents](docs/agents.md)                         | Open implementations that act on a computer                   |     479 |
 | [Frameworks](docs/frameworks.md)                 | Code for building and evaluating agents                       |     672 |
 | [Infrastructure](docs/infrastructures.md)        | Sandboxes, VMs, device farms and environments                 |     122 |
-| [Tools](docs/tools.md)                           | Evaluation harnesses, recorders and other utilities           |   1,162 |
+| [Tools](docs/tools.md)                           | Evaluation harnesses, recorders and other utilities           |   1,163 |
 | [Products](docs/products.md)                     | Computer-use products from vendors and projects               |      75 |
 | [Publishers and brands](docs/companies.md)       | Publishers and brands connected to cataloged resources        |      19 |
 
-**By platform:** [Web](docs/environments/web.md) **2,746** · [Desktop](docs/environments/desktop.md) **1,832** · [Windows](docs/environments/windows.md) **587** · [macOS](docs/environments/macos.md) **597** · [Linux](docs/environments/linux.md) **550** · [Android](docs/environments/android.md) **745** · [iOS](docs/environments/ios.md) **120** · [HarmonyOS](docs/environments/harmonyos.md) **10** · [Cross-platform](docs/environments/cross-platform.md) **758**
+**By platform:** [Web](docs/environments/web.md) **2,746** · [Desktop](docs/environments/desktop.md) **1,832** · [Windows](docs/environments/windows.md) **587** · [macOS](docs/environments/macos.md) **597** · [Linux](docs/environments/linux.md) **550** · [Android](docs/environments/android.md) **745** · [iOS](docs/environments/ios.md) **121** · [HarmonyOS](docs/environments/harmonyos.md) **10** · [Cross-platform](docs/environments/cross-platform.md) **758**
 <!-- EXPLORE:END -->
 
 Coverage spans web, desktop, Android, iOS, Windows, macOS, Linux, and cross-platform work. Topics include grounding, screen understanding, planning, memory, long-horizon workflows, reinforcement learning, data generation, safety, robustness, and evaluation.
@@ -207,6 +207,7 @@ Newest editorial approvals of models, datasets, benchmarks, systems, and tools (
 <!-- RECENT:START -->
 | Reviewed   | Resource                                                                       | Kind      | Environments                                                                 | Description                                                                                                                                                                                                  |
 | ---------- | ------------------------------------------------------------------------------ | --------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 2026‑12‑06 | [Tumaloop](https://github.com/opfrags/tumaloop)                                | tool      | iOS                                                                          | Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks.                                                               |
 | 2026‑11‑10 | [Strawberry](https://www.strawberrybrowser.com)                                | product   | Web                                                                          | Agentic desktop browser for macOS and Windows whose AI companions open sites, click through flows and work inside the user's signed-in accounts, asking for approval before sending, paying or deleting.     |
 | 2026‑11‑10 | [Hermes Jev Skills](https://github.com/kerpopule/hermes-jev-skills)            | tool      | Web, Desktop, macOS                                                          | SKILL.md skills for Hermes, Claude Code and Codex agents that pass small decisions to the Jev model, including desktop and browser skills in which Jev picks each next action from a caller-built table.     |
 | 2026‑11‑10 | [Scrapling](https://github.com/D4Vinci/Scrapling)                              | tool      | Web                                                                          | A Python scraping framework with HTTP and stealth browser fetchers and spiders, plus an MCP server whose seventeen tools let AI agents click, fill forms, type and take screenshots in browser sessions.     |
@@ -218,7 +219,6 @@ Newest editorial approvals of models, datasets, benchmarks, systems, and tools (
 | 2026‑11‑10 | [Patchright Python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) | tool      | Web                                                                          | Patchright Python is the Python package of Patchright: a patched Playwright that drives Chromium through the usual sync and async APIs with automation leaks removed.                                        |
 | 2026‑11‑10 | [Patchright NodeJS](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-nodejs) | tool      | Web                                                                          | Patchright NodeJS is the Node.js package of Patchright: a patched Playwright that drives Chromium through the standard JavaScript API with automation leaks removed.                                         |
 | 2026‑11‑10 | [Patchright .NET](https://github.com/DevEnterpriseSoftware/patchright-dotnet)  | tool      | Web                                                                          | Patchright .NET is the .NET package of Patchright: a patched Playwright that replaces the Microsoft.Playwright package and drives Chromium with automation leaks removed.                                    |
-| 2026‑11‑10 | [OmniJev](https://huggingface.co/tinnel123/OmniJev)                            | model     | Cross-platform, Web                                                          | OmniJev v1.1 is a 4B LoRA adapter with decision heads for Qwen3.5-4B that answers typed questions about screens and other images with probabilities; its task families include androidcontrol and web.       |
 <!-- RECENT:END -->
 
 </details>

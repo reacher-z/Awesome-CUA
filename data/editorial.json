@@ -201777,5 +201777,53 @@
     "reviewed_at": "2026-11-10T05:24:09Z",
     "read_basis": "Scan-backlog review 2026-11-10: primary source (README) fetched 2026-11-10T05:00:54Z; new scan find decided by a Claude reviewer agent from primary sources; independent verifier agent (claude-reviewer + verifier); deterministic checker on quotes, vocabulary and summary rules.",
     "reviewed_sha256": "92c6b362bb5f14bf1517476b73b0fc329accaa94d27599316c75007cb2ae045d"
+  },
+  {
+    "name": "Tumaloop",
+    "kind": "tool",
+    "url": "https://github.com/opfrags/tumaloop",
+    "environments": [
+      "ios"
+    ],
+    "topics": [
+      "mobile-navigation",
+      "screen-understanding",
+      "tool-integration",
+      "workflow"
+    ],
+    "summary": "Self-hosted MCP server that lets MCP clients observe and operate a physical iPhone through WebDriverAgent, including batched multi-step tasks.",
+    "verify_terms": [
+      "Tumaloop"
+    ],
+    "evidence_urls": [
+      "https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md"
+    ],
+    "editorial_reviewed": true,
+    "reviewed_sha256": "985b4c4beea3ad42d72d76e9d91263ef2db1c47676f479ee9e093d57534b28bb",
+    "reviewed_at": "2026-12-06T21:43:59Z",
+    "primary_supports": [
+      "name",
+      "kind",
+      "summary",
+      "environments",
+      "topics",
+      "scope",
+      "relations",
+      "licenses.code"
+    ],
+    "reviewed_licenses": {
+      "code": {
+        "value": {
+          "declared": "Business Source License 1.1",
+          "url": "https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md",
+          "retrieved_at": "2026-12-06T21:41:25Z",
+          "basis": "The README identifies BUSL-1.1, personal non-commercial use, and the 2030-12-06 change date."
+        },
+        "reason": "The publisher explicitly declares Business Source License 1.1 for the server and notes that third-party runner components retain separate licenses.",
+        "evidence_urls": [
+          "https://raw.githubusercontent.com/opfrags/tumaloop/HEAD/README.md"
+        ]
+      }
+    }
   }
 ]

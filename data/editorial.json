@@ -108686,7 +108686,7 @@
   },
   {
     "name": "Agent360 Browser MCP",
-    "url": "https://github.com/Agent360dk/browser-mcp",
+    "url": "https://github.com/agent360dev/browser-mcp",
     "kind": "tool",
     "scope": "core",
     "environments": [
@@ -108702,7 +108702,7 @@
       "Agent360 Browser MCP"
     ],
     "evidence_urls": [
-      "https://raw.githubusercontent.com/Agent360dk/browser-mcp/HEAD/README.md"
+      "https://raw.githubusercontent.com/agent360dev/browser-mcp/HEAD/README.md"
     ],
     "editorial_reviewed": true,
     "reviewed_at": "2026-11-04",

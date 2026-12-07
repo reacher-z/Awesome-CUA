@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-07T00:36:11Z",
+  "id": "scan:2026-12-07T08:20:44Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-07T00:36:11Z",
-  "finished_at": "2026-12-07T00:41:38Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47723456911",
+  "started_at": "2026-12-07T08:20:44Z",
+  "finished_at": "2026-12-07T08:26:46Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/47779436428",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -23,16 +23,53 @@
     "candidates": 9996
   },
   "after": {
-    "resources": 6687,
-    "bibliographic_records": 3005,
-    "arxiv_archive_records": 4313,
+    "resources": 6693,
+    "bibliographic_records": 3011,
+    "arxiv_archive_records": 4319,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3629,
-    "candidates": 9996
+    "candidates": 10003
   },
-  "new_papers": [],
-  "new_candidate_count": 0,
+  "new_papers": [
+    {
+      "id": "arxiv:2410.16739",
+      "name": "Rethinking Soft Actor-Critic in High-Dimensional Action Spaces: The Cost of Ignoring Distribution Shift",
+      "url": "https://arxiv.org/abs/2410.16739",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.06972",
+      "name": "What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents",
+      "url": "https://arxiv.org/abs/2612.06972",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.07265",
+      "name": "Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers",
+      "url": "https://arxiv.org/abs/2612.07265",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.07271",
+      "name": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "url": "https://arxiv.org/abs/2612.07271",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.07418",
+      "name": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
+      "url": "https://arxiv.org/abs/2612.07418",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.07780",
+      "name": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "url": "https://arxiv.org/abs/2612.07780",
+      "review_status": "metadata_verified"
+    }
+  ],
+  "new_candidate_count": 7,
   "pending_metadata_changes": 23,
   "source_fetches": {
     "successful": 103,
@@ -43,18 +80,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1526,
-    "new_candidates": 0
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-07T00:37:23Z",
-    "finished_at": "2026-12-07T00:41:03Z",
+    "started_at": "2026-12-07T08:22:19Z",
+    "finished_at": "2026-12-07T08:25:59Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-07T00:41:37Z",
+      "checked_at": "2026-12-07T08:26:44Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -68,53 +105,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-07T00:36:13Z",
-      "finished_at": "2026-12-07T00:36:32Z",
+      "started_at": "2026-12-07T08:20:46Z",
+      "finished_at": "2026-12-07T08:21:29Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-07T00:36:32Z",
-      "finished_at": "2026-12-07T00:37:12Z",
+      "started_at": "2026-12-07T08:21:29Z",
+      "finished_at": "2026-12-07T08:22:06Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-07T00:37:12Z",
-      "finished_at": "2026-12-07T00:37:13Z",
+      "started_at": "2026-12-07T08:22:06Z",
+      "finished_at": "2026-12-07T08:22:06Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-07T00:37:13Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-07T00:37:13Z",
-      "finished_at": "2026-12-07T00:37:14Z",
+      "started_at": "2026-12-07T08:22:06Z",
+      "finished_at": "2026-12-07T08:22:07Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-07T00:37:23Z",
-      "finished_at": "2026-12-07T00:41:03Z",
+      "started_at": "2026-12-07T08:22:19Z",
+      "finished_at": "2026-12-07T08:25:59Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-07T00:41:37Z",
+        "checked_at": "2026-12-07T08:26:44Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -127,16 +163,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-07T00:41:03Z",
-      "finished_at": "2026-12-07T00:41:10Z",
+      "started_at": "2026-12-07T08:25:59Z",
+      "finished_at": "2026-12-07T08:26:07Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-07T00:41:10Z",
-      "finished_at": "2026-12-07T00:41:28Z",
+      "started_at": "2026-12-07T08:26:07Z",
+      "finished_at": "2026-12-07T08:26:32Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -149,17 +185,17 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "39a79a5da4044e1fa45956306c6b86f9",
+    "round_id": "ba8f05b9fab74906b9fc57ddca4ff1bc",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 166,
-    "responses_received": 166,
-    "unknown_attempts": 0,
+    "requests_reserved": 164,
+    "responses_received": 163,
+    "unknown_attempts": 1,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
-      "github_candidates": 24
+      "harvest": 1,
+      "github_candidates": 22
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -174,15 +210,11 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 24
+      "api.github.com": 22
     },
-    "provider_cooldowns": {
-      "api.github.com": "2026-12-07T00:41:42.533264+00:00"
-    },
-    "blocked_providers": [
-      "api.github.com"
-    ],
-    "ledger_sha256": "167fc9250aff4857367a87906fd5f6e7b9c19f7c005bee9b80bf4e714ab46449",
+    "provider_cooldowns": {},
+    "blocked_providers": [],
+    "ledger_sha256": "a6c09d14419e7681a95cdf0510d520ae5989595abe322b06dd893f431a85f478",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

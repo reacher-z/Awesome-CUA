@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-249 source-reviewed resources tagged `observability`. Curated metadata; unknown facts are shown as —.
+250 source-reviewed resources tagged `observability`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (14)](#benchmarks) · [Datasets (10)](#datasets) · [Agents (20)](#agents) · [Frameworks (41)](#frameworks) · [Tools (78)](#tools) · [Infrastructure (7)](#infrastructure) · [Products (5)](#products) · [Learning resources (1)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (71)](#papers)
+**Contents:** [Benchmarks (14)](#benchmarks) · [Datasets (10)](#datasets) · [Agents (20)](#agents) · [Frameworks (41)](#frameworks) · [Tools (78)](#tools) · [Infrastructure (7)](#infrastructure) · [Products (6)](#products) · [Learning resources (1)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (71)](#papers)
 
 ## Benchmarks
 
@@ -213,6 +213,7 @@
 | [Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore) | — | web | AWS managed agent platform whose Browser tool runs isolated cloud browser sessions with automation and live-view streams and optional recording, alongside runtime, memory, gateway and code-execution services. | [✓ 2026‑10‑19](https://docs.aws.amazon.com/bedrock-agentcore/) |
 | [AskUI](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) | — | android | AskUI runs plain-language Android app tests through visual screen interaction on devices and emulators, with screenshot traces and CI integrations. | [✓ 2026‑11‑09](https://www.askui.com/blog-posts/askui-vision-agent-achieves-2nd-place-on-androidworld-benchmark) |
 | [Case Flow](https://github.com/dongxinsuperman/case-flow-ai) | — | cross-platform, web, android, ios, harmonyos | Case Flow is a visual test workbench that sends cases to phone and web executors, then gathers run status, reports, and evidence for review. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/dongxinsuperman/case-flow-ai/HEAD/README.md) |
+| [Cloudbrowser](https://cloudbrowser.tv/) | — | web | Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view. | [✓ 2026‑12‑06](https://cloudbrowser.tv/) |
 | [MT Code](https://github.com/munimtechnologies/mtcode) | — | cross-platform, desktop, macos, windows, linux, web | MT Code is a desktop app that runs coding agents and gives them browser computer-use controls, a live computer view and access to reachable machines. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/munimtechnologies/mtcode/HEAD/README.md) |
 | [Predicate Systems (formerly SentienceAPI)](https://predicatesystems.ai) | — | web | Runtime trust layer for browser agents: a sidecar checks each action against local policy before it runs, and SDKs turn pages into compact ranked element snapshots and verify outcomes with DOM assertions. | [✓ 2026‑10‑20](https://predicatesystems.ai) |
 

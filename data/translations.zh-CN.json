@@ -16039,5 +16039,8 @@
   },
   "url:ffe40334f1050b94f8b2": {
     "summary": "Magma-AITW-SoM 提供用于 Magma 多模态智能体下游任务微调的 AITW 数据。"
+  },
+  "url:a3fde46d355d17fa678e": {
+    "summary": "Cloudbrowser 为 AI agent 提供可持久化的云端 Chrome，可通过 CDP 自动化、跨暂停和恢复保留配置、分叉为隔离副本，并观看实时桌面。"
   }
 }

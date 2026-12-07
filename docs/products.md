@@ -6,7 +6,7 @@ Curated metadata. Each entry links its first-party evidence. Unknown facts are s
 
 *Publisher* is a reviewed `published_by` relation. *Evidence* links the reviewed first-party snapshot and its retrieval date.
 
-**75 resources:** [Web (46)](#web) · [Desktop (6)](#desktop) · [Mobile (4)](#mobile) · [Cross-platform (19)](#cross-platform)
+**76 resources:** [Web (47)](#web) · [Desktop (6)](#desktop) · [Mobile (4)](#mobile) · [Cross-platform (19)](#cross-platform)
 
 Resources tagged with environments from more than one family are listed under *Cross-platform*; their exact environments stay in the table.
 
@@ -33,6 +33,7 @@ All entries in this section: web.
 | [ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) | [OpenAI](https://openai.com/index/computer-using-agent/) | OpenAI browser product integrating ChatGPT and agent capabilities. | [✓ 2026‑10‑16](https://openai.com/index/introducing-chatgpt-atlas/) |
 | [Claude Fable 5.1](https://www.anthropic.com/claude/fable) | — | Claude Fable 5.1 is a hosted model offering whose agent uses include operating a browser; its product page also discusses evaluation on OSWorld 2.0. | [✓ 2026‑11‑09](https://www.anthropic.com/claude/fable) |
 | [Claude for Chrome](https://claude.com/chrome) | [Anthropic](https://www.anthropic.com/) | Claude browser extension for interacting with websites. | [✓ 2026‑10‑16](https://claude.com/chrome) |
+| [Cloudbrowser](https://cloudbrowser.tv/) | — | Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view. | [✓ 2026‑12‑06](https://cloudbrowser.tv/) |
 | [CloudCruise](https://www.cloudcruise.com) | — | Managed browser-automation platform for healthcare portals and EHRs in which a builder agent turns a chat description into a reusable workflow graph that runs in cloud VMs and a maintenance agent repairs. | [✓ 2026‑10‑20](https://www.cloudcruise.com) |
 | [dassi](https://www.dassi.ai) | — | Side-panel extension for Chrome, Edge and Brave whose agent reads pages, takes screenshots, clicks, types, fills forms and manages tabs in the user's signed-in browser, with saved skills, schedules and a choice of model. | [✓ 2026‑10‑20](https://www.dassi.ai) |
 | [Dex](https://www.joindex.com) | — | ThirdLayer's Chrome extension that keeps an operational memory of a user's work tools and runs agents that navigate tabs and fill forms in the browser, alongside Gmail, Slack and CRM integrations. | [✓ 2026‑10‑19](https://www.joindex.com) |

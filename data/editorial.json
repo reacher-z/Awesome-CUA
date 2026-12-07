@@ -201777,5 +201777,34 @@
     "reviewed_at": "2026-11-10T05:24:09Z",
     "read_basis": "Scan-backlog review 2026-11-10: primary source (README) fetched 2026-11-10T05:00:54Z; new scan find decided by a Claude reviewer agent from primary sources; independent verifier agent (claude-reviewer + verifier); deterministic checker on quotes, vocabulary and summary rules.",
     "reviewed_sha256": "92c6b362bb5f14bf1517476b73b0fc329accaa94d27599316c75007cb2ae045d"
+  },
+  {
+    "id": "url:a3fde46d355d17fa678e",
+    "name": "Cloudbrowser",
+    "kind": "product",
+    "url": "https://cloudbrowser.tv/",
+    "environments": [
+      "web"
+    ],
+    "topics": [
+      "automation",
+      "sandbox",
+      "observability",
+      "state-tracking"
+    ],
+    "summary": "Cloudbrowser runs persistent Chrome desktops for AI agents with CDP automation, saved profiles across pause and resume, isolated forks, and a live desktop view.",
+    "scope": "core",
+    "verify_terms": [
+      "Cloudbrowser"
+    ],
+    "notes": "The hosted service provides each browser with a persistent Chrome profile, browser-scoped CDP and Live View access, and pause, resume and fork lifecycle operations.",
+    "details": {
+      "access": "publisher-managed",
+      "pricing_url": "https://cloudbrowser.tv/pricing"
+    },
+    "editorial_reviewed": true,
+    "reviewed_sha256": "c8fb97a227ba55211bcdbb8761bfed6e34dd4b120eb94d06241a887e3994d3cc",
+    "reviewed_at": "2026-12-06T19:44:50Z",
+    "read_basis": "Reviewed the first-party homepage on 2026-12-06. The page states that Cloudbrowser runs isolated persistent Chrome for agents, connects automation through CDP, exposes a live desktop view, and supports pause, resume and forking a paused browser into independent copies."
   }
 ]

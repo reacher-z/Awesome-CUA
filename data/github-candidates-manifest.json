@@ -1,10 +1,10 @@
 {
   "active_catalog_context": {
-    "records": 6631,
+    "records": 6703,
     "role": "Comparison context only; not the observation source, selection, or approval.",
-    "sha256": "18ee9cb2412734a339c16be9bbcdd12b5bcec128d05a777114d776783ec09100"
+    "sha256": "336b6454951ec19edc453de43154fb7a736d00ca37bbc340ccf22f95eddce11f"
   },
-  "checkpoint_state_sha256": "2a329d7dd51f10c8aa199043f87854978a65a19b5e2437df8f4f79a63e6829c9",
+  "checkpoint_state_sha256": "a27cbbb8115d10673f3def94532980f402f6a171de8752dc148f87d0a4b2bcc2",
   "count": {
     "unit": "repositories",
     "value": 10252
@@ -2666,6 +2666,31 @@
         }
       },
       "id": "b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6"
+    },
+    {
+      "files": {
+        "candidate-reviews.json": {
+          "bytes": 1666016,
+          "sha256": "6bb5e92d23409a3ba6dfd5ff2fb36727292c0ddd84b5fcfc661f5f66623a0009"
+        },
+        "candidates.jsonl": {
+          "bytes": 12880837,
+          "sha256": "e4c407d14b2a209ed6a4966714d36d3d268c1d5bf88e14300ccc9ea40bd77532"
+        },
+        "catalog.jsonl": {
+          "bytes": 15840211,
+          "sha256": "a677e5d4f80bacc1d6225f631e8433a84a79eebb9ac2262b5bdfb8a6666e9f7b"
+        },
+        "primary-evidence.jsonl": {
+          "bytes": 5490770,
+          "sha256": "10c2f2fce7e354578ee323a3fb17067c1dcaeee3ea20903ffbc4d7d96702ff0a"
+        },
+        "repository-aliases.json": {
+          "bytes": 74877,
+          "sha256": "bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452"
+        }
+      },
+      "id": "4c06021e55a9e79b5995a1d461f0858e5b8eff8b3088f86fd933bbd9e1a1691d"
     }
   ],
   "manifest_schema": "/schemas/github-candidate-observation-manifest.schema.json",
@@ -2681,8 +2706,8 @@
   "review_policy": "Public GitHub metadata observations only. Every row remains candidate/relevance_pending; HTTP success, a topic tag, or a repository name does not establish CUA relevance, release completeness, licensing, or editorial approval.",
   "scan": {
     "configuration": {
-      "created_after": "2026-11-23",
-      "created_before": "2026-11-30",
+      "created_after": "2026-11-30",
+      "created_before": "2026-12-08",
       "topics": [
         "computer-use",
         "gui-agent",
@@ -2725,7 +2750,7 @@
         "phrase-re-implementation"
       ]
     },
-    "current_epoch_id": "epoch:7af5896d0fa831b031e99cdd",
+    "current_epoch_id": "epoch:46c8b42bc35f6c8305e6ef2c",
     "epochs": [
       {
         "configuration": {
@@ -4229,16 +4254,115 @@
           "search:1b8bdc7bf26ba71ee68318cc"
         ],
         "source_state_sha256": null
+      },
+      {
+        "configuration": {
+          "created_after": "2026-11-30",
+          "created_before": "2026-12-08",
+          "topics": [
+            "computer-use",
+            "gui-agent",
+            "gui-agents",
+            "gui-automation",
+            "desktop-automation",
+            "browser-agent",
+            "browser-agents",
+            "browser-automation",
+            "android-automation",
+            "computer-use-agent",
+            "computer-use-agents",
+            "gui-grounding",
+            "browser-use",
+            "web-agent",
+            "web-agents",
+            "desktop-agent",
+            "mobile-agent",
+            "cua",
+            "computer-control",
+            "computer-agent",
+            "os-agent",
+            "os-agents",
+            "mobile-agents",
+            "android-agent",
+            "phone-use",
+            "mobile-use",
+            "screen-understanding",
+            "ui-agent",
+            "phrase-clean-room-reimplementation",
+            "phrase-reimplementation-of",
+            "phrase-open-source-reimplementation",
+            "phrase-decompilation",
+            "phrase-decompiled",
+            "phrase-reverse-engineered",
+            "phrase-recreation-of",
+            "phrase-clone-of",
+            "phrase-port-of",
+            "phrase-matching-decomp",
+            "phrase-re-implementation"
+          ]
+        },
+        "created_at": "2026-12-08T16:17:49.899024+00:00",
+        "id": "epoch:46c8b42bc35f6c8305e6ef2c",
+        "previous_epoch_id": "epoch:7af5896d0fa831b031e99cdd",
+        "reason": "frontier_continuation",
+        "root_query_ids": [
+          "search:5af4b45bd8319378da3f0b2c",
+          "search:1bda8f7804f67611d83ca291",
+          "search:d28334c6fef96c47ff883b4c",
+          "search:e8e769bc8bf577fa8171ebdd",
+          "search:73d339a5c8cea1977004dcd8",
+          "search:6d478fe7f862cefbf8f1a49c",
+          "search:b36cd9e6d790c6ed989e51cc",
+          "search:8b8beda7fe678286ff62acb9",
+          "search:fab3b031d172f5d29235cf84",
+          "search:5635d22fb38fb27f6894a3ef",
+          "search:2a7a73b2d8844e6728e39280",
+          "search:59ae290f4ef05808566dbf88",
+          "search:830b8f9ebc1298ad4c25efef",
+          "search:306db7aaa2c78fc74bcd339d",
+          "search:1e28f42a7aeb3135dc21bd45",
+          "search:fb271e912a407f6b6f952f27",
+          "search:505984e39fc794bd5e15adc4",
+          "search:2a357940a978dadaeebccb9c",
+          "search:f3cdccbe4f5a713f5debe9a0",
+          "search:999e7f2922ee18d364967a3c",
+          "search:8f8494f5522583200c8d28e6",
+          "search:29deced1a392abcbfc8a2b0f",
+          "search:7090fc6b11720ea6a2361d65",
+          "search:7a8a2a9809023c5265eaccfe",
+          "search:ef97f9e21d990cbe2e7de503",
+          "search:413d8c4570e8e83e1a4dad65",
+          "search:93e72951bb269d3d1641827e",
+          "search:0738cfeffefc08de9f9855af",
+          "search:7f7601b47a93167a528a675a",
+          "search:dc97014fbd5ad12f8381aa76",
+          "search:fe29ffb571b13c6bc303d331",
+          "search:db383da62a9571fe34aa5c6f",
+          "search:7625d11bf376c00cb98ac6b2",
+          "search:7801b4816ffb6ee67fa2aa16",
+          "search:2c7a2a612c66466acd0b3a14",
+          "search:d2bbde2a6b162d5dc36aaa49",
+          "search:34192a06acf814208ffeccbe",
+          "search:375361a5e8995decf9a94b35",
+          "search:b2c6c846dea2a7e0d7ae3f38"
+        ],
+        "source_state_sha256": null
       }
     ],
     "global_completeness_established": false,
     "limit": "Bounded observed requests, not an exhaustive GitHub/CUA census. Per-query totals and overlapping shards are not a global union.",
     "queries": [
       {
+        "id": "existing:4c06021e55a9e79b5995a1d461f0858e5b8eff8b3088f86fd933bbd9e1a1691d",
+        "input_id": "4c06021e55a9e79b5995a1d461f0858e5b8eff8b3088f86fd933bbd9e1a1691d",
+        "kind": "existing",
+        "status": "pending"
+      },
+      {
         "id": "existing:b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6",
         "input_id": "b5937c6aa3c8b57bce4f01a3cf0cff7ee15fce7317ba5682efd410d25b30c3a6",
         "kind": "existing",
-        "status": "pending"
+        "status": "superseded_input"
       },
       {
         "id": "existing:01948ab796526a240ea02812bb38bb333225f68bc21e1cad503ba032bf2042a1",
@@ -10259,6 +10383,396 @@
         "reported_total": null,
         "status": "pending",
         "topic": "phrase-re-implementation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:5af4b45bd8319378da3f0b2c",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "computer-use"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:1bda8f7804f67611d83ca291",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "gui-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:d28334c6fef96c47ff883b4c",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "gui-agents"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:e8e769bc8bf577fa8171ebdd",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "gui-automation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:73d339a5c8cea1977004dcd8",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "desktop-automation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:6d478fe7f862cefbf8f1a49c",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "browser-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:b36cd9e6d790c6ed989e51cc",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "browser-agents"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:8b8beda7fe678286ff62acb9",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "browser-automation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:fab3b031d172f5d29235cf84",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "android-automation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:5635d22fb38fb27f6894a3ef",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "computer-use-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:2a7a73b2d8844e6728e39280",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "computer-use-agents"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:59ae290f4ef05808566dbf88",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "gui-grounding"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:830b8f9ebc1298ad4c25efef",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "browser-use"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:306db7aaa2c78fc74bcd339d",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "web-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:1e28f42a7aeb3135dc21bd45",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "web-agents"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:fb271e912a407f6b6f952f27",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "desktop-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:505984e39fc794bd5e15adc4",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "mobile-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:2a357940a978dadaeebccb9c",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "cua"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:f3cdccbe4f5a713f5debe9a0",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "computer-control"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:999e7f2922ee18d364967a3c",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "computer-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:8f8494f5522583200c8d28e6",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "os-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:29deced1a392abcbfc8a2b0f",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "os-agents"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:7090fc6b11720ea6a2361d65",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "mobile-agents"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:7a8a2a9809023c5265eaccfe",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "android-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:ef97f9e21d990cbe2e7de503",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phone-use"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:413d8c4570e8e83e1a4dad65",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "mobile-use"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:93e72951bb269d3d1641827e",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "screen-understanding"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:0738cfeffefc08de9f9855af",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "ui-agent"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:7f7601b47a93167a528a675a",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-clean-room-reimplementation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:dc97014fbd5ad12f8381aa76",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-reimplementation-of"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:fe29ffb571b13c6bc303d331",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-open-source-reimplementation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:db383da62a9571fe34aa5c6f",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-decompilation"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:7625d11bf376c00cb98ac6b2",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-decompiled"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:7801b4816ffb6ee67fa2aa16",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-reverse-engineered"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:2c7a2a612c66466acd0b3a14",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-recreation-of"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:d2bbde2a6b162d5dc36aaa49",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-clone-of"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:34192a06acf814208ffeccbe",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-port-of"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:375361a5e8995decf9a94b35",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-matching-decomp"
+      },
+      {
+        "created_after": "2026-11-30",
+        "created_before": "2026-12-08",
+        "id": "search:b2c6c846dea2a7e0d7ae3f38",
+        "kind": "search",
+        "parent_id": null,
+        "reported_total": null,
+        "status": "pending",
+        "topic": "phrase-re-implementation"
       }
     ],
     "query_rechecks_count": 17,
@@ -10267,8 +10781,8 @@
       "fetch_failed": 4,
       "fork_not_recorded": 7,
       "quarantined": 5,
-      "rate_limited": 20,
-      "redirect_not_followed": 83,
+      "rate_limited": 21,
+      "redirect_not_followed": 88,
       "unavailable": 10
     },
     "runs": [
@@ -11591,16 +12105,28 @@
         "requests_attempted": 1,
         "started_at": "2026-11-30T16:17:31.380004+00:00",
         "status": "rate_limited"
+      },
+      {
+        "accepted_metadata_rows": 0,
+        "after_unique_repositories": 10252,
+        "before_unique_repositories": 10252,
+        "finished_at": "2026-12-08T16:18:38.644600+00:00",
+        "id": "run:6a725a7708d4f65326adc16d",
+        "input_id": "4c06021e55a9e79b5995a1d461f0858e5b8eff8b3088f86fd933bbd9e1a1691d",
+        "new_unique_repositories": 0,
+        "requests_attempted": 6,
+        "started_at": "2026-12-08T16:17:49.899024+00:00",
+        "status": "rate_limited"
       }
     ]
   },
   "schema": "/schemas/github-candidate-observation.schema.json",
   "schema_version": 1,
   "scope": "candidate-observations",
-  "source_ledger_sha256": "7a2847ca0d34dba3e955847177dd6ad8a55fe56a84ec3a56fa28234cd56398e9",
+  "source_ledger_sha256": "2b28570c489d02539d2eef9d158d03f770c3185749ab7a55d0d95555a73a1bdf",
   "supporting_primary_bodies": 604,
   "verification": {
-    "baseline_checkpoint_sha256": "70786da7f8a50e885bee9c8a5159edb02aa64c4e78db065f6043f10dc9b102e2",
+    "baseline_checkpoint_sha256": "a6df39c162658e8a932c0eb3e6e6b8f8fffb0cb6ba795d497110445aa124de48",
     "baseline_observation_sha256": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
     "historical_raw_replayed": false,
     "mode": "incremental_retained_replay",

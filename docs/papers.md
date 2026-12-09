@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,561; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,562; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -20,6 +20,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-07 | [ClickWise: From Target Presence to Actionability in GUI Grounding](https://arxiv.org/abs/2612.11116) | metadata |  |
 | 2026-12-07 | [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754) | metadata |  |
 | 2026-12-07 | [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711) | metadata |  |
+| 2026-12-06 | [Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots](https://arxiv.org/abs/2612.09713) | metadata |  |
 | 2026-12-05 | [Vigil: Automating Symbolic Verification for Mobile GUI Agents](https://arxiv.org/abs/2612.08860) | metadata |  |
 | 2026-12-05 | [GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation](https://arxiv.org/abs/2612.08556) | metadata |  |
 | 2026-12-05 | [ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts](https://arxiv.org/abs/2612.08779) | metadata |  |

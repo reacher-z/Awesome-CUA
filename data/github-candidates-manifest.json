@@ -1,20 +1,20 @@
 {
   "active_catalog_context": {
-    "records": 6712,
+    "records": 6713,
     "role": "Comparison context only; not the observation source, selection, or approval.",
-    "sha256": "87fe62b4b1dcadcad170e582255930972446544f07ddb1de91f4318a8f8ef45b"
+    "sha256": "57cb6d11250f517fb15053196c6de612fc52ed7c7529224601e347050ddf1d3e"
   },
-  "checkpoint_state_sha256": "20af175fb4836f4eb5bd1dc7c1309ee0fc5f87deca7f851813b7efcaf09ec697",
+  "checkpoint_state_sha256": "4d568e8b671e0b9e62d730b57c43cae65f011bd8c0e5491d71af1d1a4837e4b6",
   "count": {
     "unit": "repositories",
-    "value": 10253
+    "value": 10256
   },
   "count_policy": "Unique positive numeric GitHub repository IDs within this observation snapshot. Query occurrences overlap. Candidates may overlap active catalog resources; these populations must not be added or treated as independent projects.",
   "export": {
-    "bytes": 28334562,
+    "bytes": 28339262,
     "file": "github-candidates.jsonl",
     "format": "JSONL",
-    "sha256": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4"
+    "sha256": "d4c4ef5679244044152a44c3a08cbc4132703b4474697a721970b7b4082f1d28"
   },
   "input_fingerprints": [
     {
@@ -2716,14 +2716,39 @@
         }
       },
       "id": "49af4885db1311f51535fe21f905bb770ee9248ee1b77e79d579a34f8f1378e6"
+    },
+    {
+      "files": {
+        "candidate-reviews.json": {
+          "bytes": 1666016,
+          "sha256": "6bb5e92d23409a3ba6dfd5ff2fb36727292c0ddd84b5fcfc661f5f66623a0009"
+        },
+        "candidates.jsonl": {
+          "bytes": 12893465,
+          "sha256": "787fbd867d9ffd15ab1045417326f91cb14f824216d56437568904b67700223b"
+        },
+        "catalog.jsonl": {
+          "bytes": 15856755,
+          "sha256": "87fe62b4b1dcadcad170e582255930972446544f07ddb1de91f4318a8f8ef45b"
+        },
+        "primary-evidence.jsonl": {
+          "bytes": 5490770,
+          "sha256": "10c2f2fce7e354578ee323a3fb17067c1dcaeee3ea20903ffbc4d7d96702ff0a"
+        },
+        "repository-aliases.json": {
+          "bytes": 74877,
+          "sha256": "bd464331fc4967dc6054cb595d4a1b6d6055266d565a74f595c7d1ed5b2c5452"
+        }
+      },
+      "id": "f59383672b3f64132c651a22d701d6c115fa9a02ce3bc0626e90bcaa02cf6c71"
     }
   ],
   "manifest_schema": "/schemas/github-candidate-observation-manifest.schema.json",
-  "observation_snapshot_sha256": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+  "observation_snapshot_sha256": "d4c4ef5679244044152a44c3a08cbc4132703b4474697a721970b7b4082f1d28",
   "observed_from": "2026-10-18T13:02:50.777197+00:00",
-  "observed_through": "2026-12-09T08:23:40.996322+00:00",
+  "observed_through": "2026-12-09T16:21:00.185440+00:00",
   "privacy": {
-    "checked_records": 10253,
+    "checked_records": 10256,
     "omitted_fields": [],
     "policy": "Only allowlisted public repository fields and accepted primary receipts. Suspect descriptions are explicitly omitted; owner/contact objects, headers, raw bodies and local paths are not exported."
   },
@@ -4471,10 +4496,16 @@
     "limit": "Bounded observed requests, not an exhaustive GitHub/CUA census. Per-query totals and overlapping shards are not a global union.",
     "queries": [
       {
+        "id": "existing:f59383672b3f64132c651a22d701d6c115fa9a02ce3bc0626e90bcaa02cf6c71",
+        "input_id": "f59383672b3f64132c651a22d701d6c115fa9a02ce3bc0626e90bcaa02cf6c71",
+        "kind": "existing",
+        "status": "pending"
+      },
+      {
         "id": "existing:49af4885db1311f51535fe21f905bb770ee9248ee1b77e79d579a34f8f1378e6",
         "input_id": "49af4885db1311f51535fe21f905bb770ee9248ee1b77e79d579a34f8f1378e6",
         "kind": "existing",
-        "status": "pending"
+        "status": "superseded_input"
       },
       {
         "id": "existing:4c06021e55a9e79b5995a1d461f0858e5b8eff8b3088f86fd933bbd9e1a1691d",
@@ -11291,12 +11322,12 @@
     ],
     "query_rechecks_count": 17,
     "request_outcomes": {
-      "accepted": 777,
+      "accepted": 780,
       "fetch_failed": 4,
       "fork_not_recorded": 7,
       "quarantined": 5,
-      "rate_limited": 22,
-      "redirect_not_followed": 90,
+      "rate_limited": 23,
+      "redirect_not_followed": 92,
       "unavailable": 12
     },
     "runs": [
@@ -12643,20 +12674,32 @@
         "requests_attempted": 6,
         "started_at": "2026-12-09T08:22:58.769674+00:00",
         "status": "rate_limited"
+      },
+      {
+        "accepted_metadata_rows": 3,
+        "after_unique_repositories": 10256,
+        "before_unique_repositories": 10253,
+        "finished_at": "2026-12-09T16:21:18.861930+00:00",
+        "id": "run:3a3ef3fe36ab601690fc6f09",
+        "input_id": "f59383672b3f64132c651a22d701d6c115fa9a02ce3bc0626e90bcaa02cf6c71",
+        "new_unique_repositories": 3,
+        "requests_attempted": 6,
+        "started_at": "2026-12-09T16:20:24.263109+00:00",
+        "status": "rate_limited"
       }
     ]
   },
   "schema": "/schemas/github-candidate-observation.schema.json",
   "schema_version": 1,
   "scope": "candidate-observations",
-  "source_ledger_sha256": "14be2631da2bc2e8da265550a6a5fbcd59448b1a2b0f21d4605bc0fff9c21d5e",
-  "supporting_primary_bodies": 605,
+  "source_ledger_sha256": "4cb23f0a20e5f1658c24a78717cf478868ba67f0833bddf3c55d56a3906a28ce",
+  "supporting_primary_bodies": 608,
   "verification": {
-    "baseline_checkpoint_sha256": "6fb9668283466609c667881d5cc7733a93a53e2ea22cf695017f91f28b6bf280",
-    "baseline_observation_sha256": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+    "baseline_checkpoint_sha256": "82f92e7466cb1e7f97a630e581198de7458df9a8ad7cafd2571852beaa1c34f7",
+    "baseline_observation_sha256": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
     "historical_raw_replayed": false,
     "mode": "incremental_retained_replay",
-    "primary_bodies_replayed": 1,
-    "successful_receipts_replayed": 1
+    "primary_bodies_replayed": 3,
+    "successful_receipts_replayed": 3
   }
 }

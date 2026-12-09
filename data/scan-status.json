@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-09T00:33:06Z",
+  "id": "scan:2026-12-09T08:21:19Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-09T00:33:06Z",
-  "finished_at": "2026-12-09T00:38:13Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/48196982124",
+  "started_at": "2026-12-09T08:21:19Z",
+  "finished_at": "2026-12-09T08:26:55Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/48260012965",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6703,
-    "bibliographic_records": 3021,
-    "arxiv_archive_records": 4329,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3629,
-    "candidates": 10013
-  },
-  "after": {
     "resources": 6708,
     "bibliographic_records": 3026,
     "arxiv_archive_records": 4334,
@@ -31,39 +22,42 @@
     "curated_resources": 3629,
     "candidates": 10024
   },
+  "after": {
+    "resources": 6712,
+    "bibliographic_records": 3030,
+    "arxiv_archive_records": 4338,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3629,
+    "candidates": 10028
+  },
   "new_papers": [
     {
-      "id": "arxiv:2410.05451",
-      "name": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
-      "url": "https://arxiv.org/abs/2410.05451",
+      "id": "arxiv:2612.10754",
+      "name": "CADeau: Multimodal Generation of CAD Models from Text and Images",
+      "url": "https://arxiv.org/abs/2612.10754",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2601.12234",
-      "name": "Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models",
-      "url": "https://arxiv.org/abs/2601.12234",
+      "id": "arxiv:2612.12163",
+      "name": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2612.12163",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2602.03045",
-      "name": "Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation",
-      "url": "https://arxiv.org/abs/2602.03045",
+      "id": "arxiv:2612.12181",
+      "name": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+      "url": "https://arxiv.org/abs/2612.12181",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.08202",
-      "name": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
-      "url": "https://arxiv.org/abs/2612.08202",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.11711",
-      "name": "Action Decision Models for Computer Use",
-      "url": "https://arxiv.org/abs/2612.11711",
+      "id": "arxiv:2612.13085",
+      "name": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+      "url": "https://arxiv.org/abs/2612.13085",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 11,
+  "new_candidate_count": 4,
   "pending_metadata_changes": 25,
   "source_fetches": {
     "successful": 103,
@@ -73,125 +67,208 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1525,
-    "new_candidates": 3
+    "unique_identifiers": 1527,
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-09T00:34:38Z",
-    "finished_at": "2026-12-09T00:37:35Z",
-    "ok": false,
-    "exit_code": 1,
-    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
-    "published": false,
+    "started_at": "2026-12-09T08:22:28Z",
+    "finished_at": "2026-12-09T08:24:49Z",
+    "ok": true,
+    "exit_code": 0,
+    "error": null,
+    "state": "rate_limited",
+    "complete": false,
+    "scan_status": "rate_limited",
+    "run_id": "run:8205dd0a93d8e7b5b1165908",
+    "request_attempted": true,
+    "successful_responses": 1,
+    "requests_attempted": 6,
+    "new_unique_repositories": 1,
+    "total_unique_repositories": 10253,
+    "pending_queries": 207,
+    "unknown_requests": 5,
+    "epoch_id": "epoch:a32a46e5830ae0f1fd9c8b44",
+    "query_status_counts": {
+      "observed_pages_exhausted": 388,
+      "pending": 207,
+      "split": 23,
+      "superseded_input": 107
+    },
+    "rejected_rows": {},
+    "settled_unknown_requests": 4,
+    "warnings": [
+      "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
+      "1 GitHub candidate requests have no accepted metadata response."
+    ],
+    "notices": [
+      "4 existing GitHub candidate names now redirect, return 404 or are forks; the answers are recorded and those names are skipped for 30 days."
+    ],
+    "files": {
+      "github-candidates.jsonl": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+      "github-candidates-manifest.json": "e74b44542f904dcc342927e34af0679ed2cd2ebbb11c5cb5a3bc51217225acb0",
+      "github-candidate-progress.json": "82f92e7466cb1e7f97a630e581198de7458df9a8ad7cafd2571852beaa1c34f7"
+    },
+    "published": true,
+    "network_reservations": 6,
+    "staged_files": {
+      "github-candidates.jsonl": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+      "github-candidates-manifest.json": "d25ac05f480769a285d876de51c186756060f517b6e022dbc07a5eb37b707255",
+      "github-candidate-progress.json": "ec00b5db7b89b4e9d9c9bb041b5eb618854742c3b0ca366937eb4c867839699a"
+    },
+    "comparison_context_rebound": true,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-09T00:38:12Z",
+      "checked_at": "2026-12-09T08:26:54Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
-        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-        "github-candidates-manifest.json": "4c2edf694d75fc752ff22cd7218cd4544d7ea733d1572f9af965adf560c901be",
-        "github-candidate-progress.json": "6fb9668283466609c667881d5cc7733a93a53e2ea22cf695017f91f28b6bf280"
+        "github-candidates.jsonl": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+        "github-candidates-manifest.json": "e74b44542f904dcc342927e34af0679ed2cd2ebbb11c5cb5a3bc51217225acb0",
+        "github-candidate-progress.json": "82f92e7466cb1e7f97a630e581198de7458df9a8ad7cafd2571852beaa1c34f7"
       },
-      "repositories": 10252
+      "repositories": 10253
     }
   },
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-09T00:33:07Z",
-      "finished_at": "2026-12-09T00:33:49Z",
+      "started_at": "2026-12-09T08:21:21Z",
+      "finished_at": "2026-12-09T08:21:40Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-09T00:33:49Z",
-      "finished_at": "2026-12-09T00:34:25Z",
+      "started_at": "2026-12-09T08:21:40Z",
+      "finished_at": "2026-12-09T08:22:14Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-09T00:34:25Z",
-      "finished_at": "2026-12-09T00:34:26Z",
+      "started_at": "2026-12-09T08:22:14Z",
+      "finished_at": "2026-12-09T08:22:14Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 2,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-09T00:34:25Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-09T00:34:26Z",
-      "finished_at": "2026-12-09T00:34:29Z",
+      "started_at": "2026-12-09T08:22:14Z",
+      "finished_at": "2026-12-09T08:22:15Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-09T00:34:38Z",
-      "finished_at": "2026-12-09T00:37:35Z",
-      "ok": false,
-      "exit_code": 1,
-      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
-      "published": false,
+      "started_at": "2026-12-09T08:22:28Z",
+      "finished_at": "2026-12-09T08:24:49Z",
+      "ok": true,
+      "exit_code": 0,
+      "error": null,
+      "state": "rate_limited",
+      "complete": false,
+      "scan_status": "rate_limited",
+      "run_id": "run:8205dd0a93d8e7b5b1165908",
+      "request_attempted": true,
+      "successful_responses": 1,
+      "requests_attempted": 6,
+      "new_unique_repositories": 1,
+      "total_unique_repositories": 10253,
+      "pending_queries": 207,
+      "unknown_requests": 5,
+      "epoch_id": "epoch:a32a46e5830ae0f1fd9c8b44",
+      "query_status_counts": {
+        "observed_pages_exhausted": 388,
+        "pending": 207,
+        "split": 23,
+        "superseded_input": 107
+      },
+      "rejected_rows": {},
+      "settled_unknown_requests": 4,
+      "warnings": [
+        "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
+        "1 GitHub candidate requests have no accepted metadata response."
+      ],
+      "notices": [
+        "4 existing GitHub candidate names now redirect, return 404 or are forks; the answers are recorded and those names are skipped for 30 days."
+      ],
+      "files": {
+        "github-candidates.jsonl": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+        "github-candidates-manifest.json": "e74b44542f904dcc342927e34af0679ed2cd2ebbb11c5cb5a3bc51217225acb0",
+        "github-candidate-progress.json": "82f92e7466cb1e7f97a630e581198de7458df9a8ad7cafd2571852beaa1c34f7"
+      },
+      "published": true,
+      "baseline_files": {
+        "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
+        "github-candidates-manifest.json": "4c2edf694d75fc752ff22cd7218cd4544d7ea733d1572f9af965adf560c901be",
+        "github-candidate-progress.json": "6fb9668283466609c667881d5cc7733a93a53e2ea22cf695017f91f28b6bf280"
+      },
+      "ready_to_publish": false,
+      "network_reservations": 6,
+      "staged_files": {
+        "github-candidates.jsonl": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+        "github-candidates-manifest.json": "d25ac05f480769a285d876de51c186756060f517b6e022dbc07a5eb37b707255",
+        "github-candidate-progress.json": "ec00b5db7b89b4e9d9c9bb041b5eb618854742c3b0ca366937eb4c867839699a"
+      },
+      "comparison_context_rebound": true,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-09T00:38:12Z",
+        "checked_at": "2026-12-09T08:26:54Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
-          "github-candidates.jsonl": "acea4ddfea7f601edfc7ca49c12c84f9f11501a995c971ae23bccdf12794a5c3",
-          "github-candidates-manifest.json": "4c2edf694d75fc752ff22cd7218cd4544d7ea733d1572f9af965adf560c901be",
-          "github-candidate-progress.json": "6fb9668283466609c667881d5cc7733a93a53e2ea22cf695017f91f28b6bf280"
+          "github-candidates.jsonl": "b62ccec8188a0ae8b71c1227e8c4ce7b6fca6a3bd7008543fac1d2b90e142ed4",
+          "github-candidates-manifest.json": "e74b44542f904dcc342927e34af0679ed2cd2ebbb11c5cb5a3bc51217225acb0",
+          "github-candidate-progress.json": "82f92e7466cb1e7f97a630e581198de7458df9a8ad7cafd2571852beaa1c34f7"
         },
-        "repositories": 10252
+        "repositories": 10253
       }
     },
     {
       "name": "build",
-      "started_at": "2026-12-09T00:37:35Z",
-      "finished_at": "2026-12-09T00:37:42Z",
+      "started_at": "2026-12-09T08:25:02Z",
+      "finished_at": "2026-12-09T08:25:10Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-09T00:37:42Z",
-      "finished_at": "2026-12-09T00:38:01Z",
+      "started_at": "2026-12-09T08:26:16Z",
+      "finished_at": "2026-12-09T08:26:41Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
+    "GitHub candidate observations paused for provider rate limiting; verified progress and cursor are retained.",
+    "1 GitHub candidate requests have no accepted metadata response."
   ],
   "rate_limit_only": false,
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "8eac93c2381744029c5964378e9ddbc6",
+    "round_id": "c3f30b2e1e854636886ffc767fc3b02d",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 160,
-    "responses_received": 160,
+    "requests_reserved": 148,
+    "responses_received": 148,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 17
+      "github_candidates": 6
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -204,17 +281,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 17
+      "api.github.com": 6
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-09T00:38:12.387765+00:00"
+      "api.github.com": "2026-12-09T08:24:47.529656+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "c5eb5f04efdb0cce529ef3b9f7d7cb7916c40f397637d8c04a11a5f31933c288",
+    "ledger_sha256": "e510bfc69f6b6a93ea697f3ff494f468c2feaa5fe5bb5effae917f9f152c8b92",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

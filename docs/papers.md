@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,553; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (448; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,557; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -15,12 +15,14 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | --- | --- | --- | --- |
 | 2026-12-07 | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) | metadata |  |
 | 2026-12-07 | [ClickWise: From Target Presence to Actionability in GUI Grounding](https://arxiv.org/abs/2612.11116) | metadata |  |
+| 2026-12-07 | [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711) | metadata |  |
 | 2026-12-05 | [Vigil: Automating Symbolic Verification for Mobile GUI Agents](https://arxiv.org/abs/2612.08860) | metadata |  |
 | 2026-12-05 | [GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation](https://arxiv.org/abs/2612.08556) | metadata |  |
 | 2026-12-05 | [ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts](https://arxiv.org/abs/2612.08779) | metadata |  |
 | 2026-12-04 | [When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction](https://arxiv.org/abs/2612.07780) | metadata |  |
 | 2026-12-04 | [What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents](https://arxiv.org/abs/2612.06972) | metadata |  |
 | 2026-12-04 | [What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa](https://arxiv.org/abs/2612.08248) | metadata |  |
+| 2026-12-04 | [Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks](https://arxiv.org/abs/2612.08202) | metadata |  |
 | 2026-12-04 | [Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models](https://arxiv.org/abs/2612.08417) | metadata |  |
 | 2026-12-04 | [PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents](https://arxiv.org/abs/2612.07418) | metadata |  |
 | 2026-12-04 | [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://arxiv.org/abs/2612.07271) | metadata |  |
@@ -1474,6 +1476,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-02-03 | [MemGUI-Bench: Benchmarking Memory of Mobile GUI Agents in Dynamic Environments](https://arxiv.org/abs/2602.06075) | ⭐ reviewed | [cross-app](topics/cross-app.md), [evaluation](topics/evaluation.md), [memory](topics/memory.md), [mobile-navigation](topics/mobile-navigation.md) |
 | 2026-02-03 | [LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios](https://arxiv.org/abs/2602.03255) | metadata |  |
 | 2026-02-03 | [FullStack-Agent: Enhancing Agentic Full-Stack Web Coding via Development-Oriented Testing and Repository Back-Translation](https://arxiv.org/abs/2602.03798) | metadata |  |
+| 2026-02-03 | [Clarify Before You Draw: Proactive Agents for Robust Text-to-CAD Generation](https://arxiv.org/abs/2602.03045) | metadata |  |
 | 2026-02-03 | [AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?](https://arxiv.org/abs/2602.03117) | metadata |  |
 | 2026-02-03 | [Agent Alpha: Tree Search Unifying Generation, Exploration and Evaluation for Computer-Use Agents](https://arxiv.org/abs/2602.02995) | ⭐ reviewed | [efficiency](topics/efficiency.md), [evaluation](topics/evaluation.md), [planning](topics/planning.md) |
 | 2026-02-02 | [SafePred: A Predictive Guardrail for Computer-Using Agents via World Models](https://arxiv.org/abs/2602.01725) | ⭐ reviewed | [evaluation](topics/evaluation.md), [planning](topics/planning.md), [safety-security](topics/safety-security.md), [world-models](topics/world-models.md) |
@@ -1524,6 +1527,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-01-19 | [TVWorld: Foundations for Remote-Control TV Agents](https://arxiv.org/abs/2601.13142) | metadata |  |
 | 2026-01-19 | [MirrorGuard: Toward Secure Computer-Use Agents via Simulation-to-Real Reasoning Correction](https://arxiv.org/abs/2601.12822) | ⭐ reviewed | [data-generation](topics/data-generation.md), [robustness](topics/robustness.md), [safety-security](topics/safety-security.md) |
 | 2026-01-19 | [MagicGUI-RMS: A Multi-Agent Reward Model System for Self-Evolving GUI Agents via Automated Feedback Reflux](https://arxiv.org/abs/2601.13060) | ⭐ reviewed | [data-generation](topics/data-generation.md), [evaluation](topics/evaluation.md), [reward-models](topics/reward-models.md), [robustness](topics/robustness.md) |
+| 2026-01-18 | [Proc3D: Procedural 3D Generation and Parametric Editing of 3D Shapes with Large Language Models](https://arxiv.org/abs/2601.12234) | metadata |  |
 | 2026-01-18 | [Mind the Gap: Action Rebinding Attacks against Android GUI Agents](https://arxiv.org/abs/2601.12349) | ⭐ reviewed | [cross-app](topics/cross-app.md), [evaluation](topics/evaluation.md), [safety-security](topics/safety-security.md) |
 | 2026-01-18 | [Agentic Artificial Intelligence (AI): Architectures, Taxonomies, and Evaluation of Large Language Model Agents](https://arxiv.org/abs/2601.12560) | ⭐ reviewed | [evaluation](topics/evaluation.md), [planning](topics/planning.md), [survey](topics/survey.md), [tool-integration](topics/tool-integration.md) |
 | 2026-01-17 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | ⭐ reviewed | [evaluation](topics/evaluation.md), [long-horizon](topics/long-horizon.md), [workflow](topics/workflow.md) |
@@ -2435,6 +2439,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2024-10-08 | [TEOChat: A Large Vision-Language Assistant for Temporal Earth Observation Data](https://arxiv.org/abs/2410.06234) | metadata |  |
 | 2024-10-08 | [ACPBench: Reasoning about Action, Change, and Planning](https://arxiv.org/abs/2410.05669) | metadata |  |
 | 2024-10-07 | [TextHawk2: A Large Vision-Language Model Excels in Bilingual OCR and Grounding with 16x Fewer Tokens](https://arxiv.org/abs/2410.05261) | metadata |  |
+| 2024-10-07 | [SecAlign: Defending Against Prompt Injection with Preference Optimization](https://arxiv.org/abs/2410.05451) | metadata |  |
 | 2024-10-07 | [R-Bench: Are your Large Multimodal Model Robust to Real-world Corruptions?](https://arxiv.org/abs/2410.05474) | metadata |  |
 | 2024-10-07 | [Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents](https://arxiv.org/abs/2410.05243) | ⭐ reviewed | [data-generation](topics/data-generation.md), [grounding](topics/grounding.md) |
 | 2024-10-04 | [ToolGen: Unified Tool Retrieval and Calling via Generation](https://arxiv.org/abs/2410.03439) | metadata |  |

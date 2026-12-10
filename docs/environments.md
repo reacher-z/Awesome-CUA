@@ -14,4 +14,4 @@ Environment facets come from the editorial review and overlap: a resource tagged
 | [Android](environments/android.md) | 745 | 44 | 74 | 100 | 292 | 4 | 231 |
 | [iOS](environments/ios.md) | 120 | 2 | 7 | 7 | 90 | 1 | 13 |
 | [HarmonyOS](environments/harmonyos.md) | 10 | · | · | · | 6 | · | 4 |
-| [Cross-platform](environments/cross-platform.md) | 758 | 28 | 34 | 144 | 408 | 19 | 125 |
+| [Cross-platform](environments/cross-platform.md) | 759 | 28 | 34 | 144 | 409 | 19 | 125 |

@@ -2,7 +2,7 @@
 
 Evidence snapshot through **2026-12-10T00:39:42Z**. Generated from committed source receipts.
 
-- 5,347 curated resources. Another 1,367 records await review with bibliographic metadata only; the active catalog file holds 6,714 records in all.
+- 5,348 curated resources. Another 1,367 records await review with bibliographic metadata only; the active catalog file holds 6,715 records in all.
 - 3,085 paper and survey records, including 3,032 arXiv identities and 53 publisher-only identities.
 - 4,340 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
 - 10,034 discovery identifiers; 217 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
@@ -20,7 +20,7 @@ Counts of source-reviewed resources. A resource tagged with several environments
 | [benchmark](benchmarks.md) | 210 | 95 | 14 | 11 | 25 | 44 | 2 | · | 28 | 14 |
 | [company](companies.md) | · | 1 | · | · | · | · | · | · | 1 | 18 |
 | [dataset](datasets.md) | 122 | 78 | 13 | 16 | 26 | 74 | 7 | · | 34 | 36 |
-| [framework](frameworks.md) | 469 | 309 | 100 | 88 | 111 | 102 | 17 | 1 | 152 | 26 |
+| [framework](frameworks.md) | 469 | 309 | 100 | 88 | 111 | 102 | 17 | 1 | 153 | 26 |
 | [infrastructure](infrastructures.md) | 65 | 78 | 16 | 23 | 59 | 22 | 3 | · | 11 | 2 |
 | [learning](learning.md) | 30 | 19 | 3 | 5 | 4 | 4 | 1 | · | 19 | 1 |
 | [model](models.md) | 190 | 179 | 22 | 18 | 21 | 100 | 7 | · | 144 | 90 |
@@ -193,7 +193,7 @@ The recorded title query returned 1,199 unique records out of 1,246 reported mat
 
 | Scope | Recorded declarations |
 | --- | ---: |
-| code | 2134 |
+| code | 2135 |
 | data | 220 |
 | weights | 346 |
 | document | 8 |

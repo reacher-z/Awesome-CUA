@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-381 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
+382 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (62)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (101)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (63)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (101)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
 
 ## Benchmarks
 
@@ -132,6 +132,7 @@ All entries in this section: cross-platform, web.
 | [OpenAgentFleet](https://github.com/robbyczgw-cla/openagentfleet) | cross-platform, desktop, linux, windows, macos | — | code Apache-2.0 | Local-first multi-agent desktop platform with named AI coworkers and a watchable Linux virtual desktop. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/robbyczgw-cla/openagentfleet/main/README.md) |
 | [OpenDesktop & OpenWorker](https://github.com/chrisschouk/open-desktop) | desktop, linux, web | — | code MIT | Cloud desktop infrastructure and container sandbox engine paired with the OpenWorker conversational desktop agent. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/chrisschouk/open-desktop/HEAD/README.md) |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | cross-platform, desktop, web, linux | — | — | OpenHands is an open-source platform for software development and computer-use agents equipped with a sandboxed shell, code editor, and browser. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/OpenHands/OpenHands/HEAD/README.md) |
+| [OpenSkill](https://github.com/OpenLAIR/OpenSkill) | cross-platform | — | code Apache-2.0 | Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks. | [✓ 2026‑12‑09](https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md) |
 | [Orbit UI](https://github.com/aadya940/orbit-ui) | desktop, linux, web | — | — | Self-hosted visual workflow builder for authoring and running desktop computer-use automation inside Docker containers. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/aadya940/orbit-ui/HEAD/README.md) |
 | [Orchard-Agentic](https://github.com/microsoft/Orchard-Agentic) | web | [2605.15040](https://arxiv.org/abs/2605.15040) (2026) | code MIT | Orchard-Agentic holds the Orchard environment service, an RL training stack and evaluation code, with recipes for software, browser-navigation and CLI agents and an index of follow-on projects. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/microsoft/Orchard-Agentic/769f7460c8cbf1d65521732721f57877ca0a6365/README.md) |
 | [Oya Browser](https://github.com/OyadotAI/oya-browser) | web | — | — | Oya Browser is a governance-aware browser control plane for human-AI collaboration across local and cloud browser providers. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/OyadotAI/oya-browser/HEAD/README.md) |

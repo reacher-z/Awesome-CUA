@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-563 source-reviewed resources tagged `workflow`. Curated metadata; unknown facts are shown as —.
+564 source-reviewed resources tagged `workflow`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (30)](#benchmarks) · [Datasets (9)](#datasets) · [Models (3)](#models) · [Agents (69)](#agents) · [Frameworks (143)](#frameworks) · [Tools (124)](#tools) · [Infrastructure (6)](#infrastructure) · [Products (27)](#products) · [Learning resources (10)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (138)](#papers)
+**Contents:** [Benchmarks (30)](#benchmarks) · [Datasets (9)](#datasets) · [Models (3)](#models) · [Agents (69)](#agents) · [Frameworks (144)](#frameworks) · [Tools (124)](#tools) · [Infrastructure (6)](#infrastructure) · [Products (27)](#products) · [Learning resources (10)](#learning-resources) · [Surveys (4)](#surveys) · [Papers (138)](#papers)
 
 ## Benchmarks
 
@@ -237,6 +237,7 @@
 | [Open Grok Bot](https://github.com/Anil-matcha/open-grok-bot) | cross-platform, desktop, web | — | — | Local-first AI agent workspace featuring governed computer use, approval gates, and multi-persona orchestration. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Anil-matcha/open-grok-bot/main/README.md) |
 | [OpenAgentFleet](https://github.com/robbyczgw-cla/openagentfleet) | cross-platform, desktop, linux, windows, macos | — | code Apache-2.0 | Local-first multi-agent desktop platform with named AI coworkers and a watchable Linux virtual desktop. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/robbyczgw-cla/openagentfleet/main/README.md) |
 | [OpenDesktop & OpenWorker](https://github.com/chrisschouk/open-desktop) | desktop, linux, web | — | code MIT | Cloud desktop infrastructure and container sandbox engine paired with the OpenWorker conversational desktop agent. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/chrisschouk/open-desktop/HEAD/README.md) |
+| [OpenSkill](https://github.com/OpenLAIR/OpenSkill) | cross-platform | — | code Apache-2.0 | Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks. | [✓ 2026‑12‑09](https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md) |
 | [OpenTeam](https://github.com/raghavpillai/openteam) | cross-platform, desktop, web | — | code GPL-3.0 | Self-hosted multi-agent platform with persistent memory, browser automation, and computer-use execution. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/raghavpillai/openteam/main/README.md) |
 | [Operant](https://github.com/AlpharomeroJL/operant) | cross-platform, desktop, macos, windows, linux | — | code Apache-2.0 | Local-first desktop agent runtime that compiles exploratory AI trajectories into deterministic, invariant-gated skills. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/AlpharomeroJL/operant/HEAD/README.md) |
 | [Orbit (orbit-cua)](https://github.com/aadya940/orbit) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Orbit is a Python computer-use framework that combines natural-language screen grounding with composable, typed workflow steps. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/aadya940/orbit/HEAD/README.md) |

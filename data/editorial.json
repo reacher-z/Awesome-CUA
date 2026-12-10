@@ -201777,5 +201777,26 @@
     "reviewed_at": "2026-11-10T05:24:09Z",
     "read_basis": "Scan-backlog review 2026-11-10: primary source (README) fetched 2026-11-10T05:00:54Z; new scan find decided by a Claude reviewer agent from primary sources; independent verifier agent (claude-reviewer + verifier); deterministic checker on quotes, vocabulary and summary rules.",
     "reviewed_sha256": "92c6b362bb5f14bf1517476b73b0fc329accaa94d27599316c75007cb2ae045d"
+  },
+  {
+    "name": "Panes",
+    "kind": "infrastructure",
+    "url": "https://usepanes.com",
+    "environments": [
+      "desktop",
+      "windows"
+    ],
+    "topics": [
+      "sandbox",
+      "automation",
+      "tool-integration",
+      "human-in-the-loop"
+    ],
+    "summary": "Persistent KVM Windows 11 desktop sandboxes for computer-use agents with native Microsoft Excel, Word, PowerPoint, PowerShell, UI Automation trees, file transfer, browser takeover, and remote Streamable HTTP MCP.",
+    "verify_terms": [
+      "Panes",
+      "Windows"
+    ],
+    "editorial_reviewed": false
   }
 ]

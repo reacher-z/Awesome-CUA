@@ -201777,5 +201777,37 @@
     "reviewed_at": "2026-11-10T05:24:09Z",
     "read_basis": "Scan-backlog review 2026-11-10: primary source (README) fetched 2026-11-10T05:00:54Z; new scan find decided by a Claude reviewer agent from primary sources; independent verifier agent (claude-reviewer + verifier); deterministic checker on quotes, vocabulary and summary rules.",
     "reviewed_sha256": "92c6b362bb5f14bf1517476b73b0fc329accaa94d27599316c75007cb2ae045d"
+  },
+  {
+    "name": "OpenSkill",
+    "kind": "framework",
+    "url": "https://github.com/OpenLAIR/OpenSkill",
+    "environments": [
+      "cross-platform"
+    ],
+    "topics": [
+      "self-reflection",
+      "sandbox",
+      "evaluation",
+      "workflow"
+    ],
+    "scope": "adjacent",
+    "summary": "Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks.",
+    "verify_terms": [
+      "OpenSkill",
+      "SkillsBench",
+      "2606.06741"
+    ],
+    "evidence_urls": [
+      "https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md"
+    ],
+    "details": {
+      "repository_revision": "84ca182da055fafb6453dcec4a6defdbbfd987c1"
+    },
+    "notes": "Ships pipeline code, 84 SkillsBench tasks, and evolved skill directories under Apache-2.0 for Claude Code, Codex, and terminus-2 in Harbor Docker sandboxes; EMNLP 2026 proceedings at https://aclanthology.org/2026.emnlp-main.1118/ (arXiv:2606.06741).",
+    "editorial_reviewed": true,
+    "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
+    "reviewed_at": "2026-12-09T05:34:00Z",
+    "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
   }
 ]

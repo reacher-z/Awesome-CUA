@@ -2661,6 +2661,13 @@
       "url": "https://github.com/atroche/rust-headless-chrome",
       "reason": "An unchanged fork of the rust-headless-chrome library, a Rust API for controlling Chrome over the DevTools Protocol; the original rust-headless-chrome/rust-headless-chrome repository is uncatalogued.",
       "cause": "reviewer_hold"
+    },
+    {
+      "id": "url:505ed921f9c9c0a4e987",
+      "name": "Panes",
+      "url": "https://usepanes.com",
+      "reason": "primary evidence unresolved: content mismatch",
+      "cause": "unresolved_evidence"
     }
   ],
   "uncurated_linked_papers": [

@@ -6,7 +6,7 @@ Evidence snapshot through **2026-12-10T00:39:42Z**. Generated from committed sou
 - 3,085 paper and survey records, including 3,032 arXiv identities and 53 publisher-only identities.
 - 4,340 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
 - 10,034 discovery identifiers; 217 remain unresolved. Reviewed decisions include 505 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
-- 378 editorial proposals await verification or review.
+- 379 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
 
@@ -202,7 +202,7 @@ Data and weights fields record their own licenses. Hub declarations are publishe
 
 ## Pending editorial proposals
 
-378 proposals: 8 with unresolved primary evidence, 15 whose current source snapshot awaits review, 332 held by a reviewer after reading the current source, 23 screened as relevant from the current source and awaiting an editorial annotation, and 0 awaiting another scope review.
+379 proposals: 9 with unresolved primary evidence, 15 whose current source snapshot awaits review, 332 held by a reviewer after reading the current source, 23 screened as relevant from the current source and awaiting an editorial annotation, and 0 awaiting another scope review.
 
 | Resource | Reason |
 | --- | --- |
@@ -584,6 +584,7 @@ Data and weights fields record their own licenses. Hub declarations are publishe
 | [FiftyOne-GUI-Grounding-Eval](https://huggingface.co/datasets/harpreetsahota/FiftyOne-GUI-Grounding-Eval) | A FiftyOne dataset of 2405 screenshot samples with an unfilled template card; the workshop README gives it only a 'Benchmark Dataset' badge, leaving its instructions, annotations and source app undescribed. |
 | [MFAToolsPlus](https://github.com/SweetSmellFox/MFAToolsPlus) | The README names MFAToolsPlus as an Avalonia development helper for MaaFramework and lists only system requirements, license and credits, with no feature description. |
 | [rust-headless-chrome](https://github.com/atroche/rust-headless-chrome) | An unchanged fork of the rust-headless-chrome library, a Rust API for controlling Chrome over the DevTools Protocol; the original rust-headless-chrome/rust-headless-chrome repository is uncatalogued. |
+| [Panes](https://usepanes.com) | primary evidence unresolved: content mismatch |
 
 ## Uncurated papers behind curated resources
 

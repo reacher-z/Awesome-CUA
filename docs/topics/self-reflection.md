@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-156 source-reviewed resources tagged `self-reflection`. Curated metadata; unknown facts are shown as —.
+157 source-reviewed resources tagged `self-reflection`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (7)](#benchmarks) · [Datasets (2)](#datasets) · [Models (8)](#models) · [Agents (29)](#agents) · [Frameworks (45)](#frameworks) · [Tools (8)](#tools) · [Products (2)](#products) · [Papers (55)](#papers)
+**Contents:** [Benchmarks (7)](#benchmarks) · [Datasets (2)](#datasets) · [Models (8)](#models) · [Agents (29)](#agents) · [Frameworks (46)](#frameworks) · [Tools (8)](#tools) · [Products (2)](#products) · [Papers (55)](#papers)
 
 ## Benchmarks
 
@@ -105,6 +105,7 @@ All entries in this section: unspecified.
 | [MobilePilot Runtime](https://github.com/qizhanggu/mobilepilot-runtime) | android | — | code MIT | MobilePilot is an auditable Android GUI agent runtime with structured action verification, on-demand UI trees, and bounded error recovery. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/qizhanggu/mobilepilot-runtime/HEAD/README.md) |
 | [NORTHTEK Ghost](https://github.com/NORTHTEKDevs/ghost) | desktop, windows, linux | — | code MIT | Provides verified desktop control for AI agents on Windows and Linux across native GUI applications lacking APIs. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/NORTHTEKDevs/ghost/HEAD/README.md) |
 | [Open Frame](https://github.com/Off-Camber/open-frame) | cross-platform, desktop, windows, macos, linux | — | code Apache-2.0 | Deterministic desktop automation engine for AI agents implementing a capture-recognize-act-verify loop. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Off-Camber/open-frame/HEAD/README.md) |
+| [OpenSkill](https://github.com/OpenLAIR/OpenSkill) | cross-platform | — | code Apache-2.0 | Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks. | [✓ 2026‑12‑09](https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md) |
 | [Orquestrador de Features](https://github.com/gustavo-em/orchestrator-features) | android, ios, desktop | — | — | Multi-agent loop that plans React Native mobile features, writes code, drives the simulator UI, and verifies visual results. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/gustavo-em/orchestrator-features/main/README.md) |
 | [OS-Symphony](https://github.com/OS-Copilot/OS-Symphony) | desktop, web, linux, windows, macos | [2601.07779](https://arxiv.org/abs/2601.07779) (2026) | code Apache-2.0 | OS-Symphony is a holistic computer-use agent framework combining a Reflection-Memory Agent, versatile toolset, and multimodal searcher. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/OS-Copilot/OS-Symphony/HEAD/README.md) |
 | [Pactora](https://github.com/mrnetwork0001/Pactora) | web | — | code Apache-2.0 | WebMCP marketplace and verification harness featuring a closed-loop self-healing browser verifier. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mrnetwork0001/Pactora/main/README.md) |

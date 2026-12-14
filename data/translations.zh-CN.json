@@ -16039,5 +16039,8 @@
   },
   "url:ffe40334f1050b94f8b2": {
     "summary": "Magma-AITW-SoM 提供用于 Magma 多模态智能体下游任务微调的 AITW 数据。"
+  },
+  "github:openlair/openskill": {
+    "summary": "面向开放世界智能体自我进化的框架，通过检索公开文档与验证锚点，在隔离 Docker 沙盒中自动构建可复用的 SKILL.md 技能与确定性 pytest 虚拟验证器。"
   }
 }

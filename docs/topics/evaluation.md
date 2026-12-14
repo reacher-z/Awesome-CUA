@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,541 source-reviewed resources tagged `evaluation`. Curated metadata; unknown facts are shown as —.
+1,542 source-reviewed resources tagged `evaluation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (307)](#benchmarks) · [Datasets (101)](#datasets) · [Models (29)](#models) · [Agents (45)](#agents) · [Frameworks (101)](#frameworks) · [Tools (74)](#tools) · [Infrastructure (31)](#infrastructure) · [Products (5)](#products) · [Publishers (1)](#publishers) · [Learning resources (12)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (822)](#papers)
+**Contents:** [Benchmarks (307)](#benchmarks) · [Datasets (101)](#datasets) · [Models (29)](#models) · [Agents (45)](#agents) · [Frameworks (102)](#frameworks) · [Tools (74)](#tools) · [Infrastructure (31)](#infrastructure) · [Products (5)](#products) · [Publishers (1)](#publishers) · [Learning resources (12)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (822)](#papers)
 
 ## Benchmarks
 
@@ -562,6 +562,7 @@
 | [Neurosim](https://github.com/anaishowland/neurosim) | web, desktop | — | code MIT | Neurosim is a Python framework for building, simulating, and evaluating multi-step AI and computer-use agent systems. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/anaishowland/neurosim/HEAD/README.md) |
 | [OpenMobile-2 code](https://github.com/OpenMobile2/OpenMobile2-Code) | android, web | [2610.14157](https://arxiv.org/abs/2610.14157) (2026) | code Apache-2.0 | Evaluation adapters and training guidance for OpenMobile-2 across Android emulators and browser-rendered mobile simulation. | [✓ 2026‑10‑17](https://raw.githubusercontent.com/OpenMobile2/OpenMobile2-Code/HEAD/README.md) |
 | [OpenQA](https://github.com/openqa-labs/openqa) | web | — | — | OpenQA is an open-source agentic browser testing harness that executes natural-language test assertions with dynamic selector resolution. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/openqa-labs/openqa/HEAD/README.md) |
+| [OpenSkill](https://github.com/OpenLAIR/OpenSkill) | cross-platform | — | code Apache-2.0 | Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks. | [✓ 2026‑12‑09](https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md) |
 | [Optics Framework](https://github.com/mozarkai/optics-framework) | cross-platform, web, android, ios | — | code Apache-2.0 | Optics Framework is a self-healing test automation engine for mobile, web, and TV interfaces with Vision/OCR fallback and an MCP server. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mozarkai/optics-framework/HEAD/README.md) |
 | [ora webmcp](https://github.com/ora/webmcp) | web | — | code MIT | Coding-agent plugin and toolkit for auditing, implementing, and verifying WebMCP support on websites. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/ora/webmcp/main/README.md) |
 | [ORBIT framework](https://github.com/wlanderson0/orbit) | web, desktop | [2609.33102](https://arxiv.org/abs/2609.33102) (2026) | code Apache-2.0 | Inspect-based multi-agent evaluation framework with role, scheduling and communication controls, BrowserART accessibility-tree actions, and desktop mouse, keyboard and screenshot tools. | [✓ 2026‑10‑20](https://raw.githubusercontent.com/wlanderson0/orbit/588b3035f92450ec4f0496bb8b629daa205e84c7/README.md) |

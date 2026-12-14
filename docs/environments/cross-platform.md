@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-758 source-reviewed resources tagged `cross-platform`. Curated metadata; unknown facts are shown as —.
+759 source-reviewed resources tagged `cross-platform`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (28)](#benchmarks) · [Datasets (34)](#datasets) · [Models (144)](#models) · [Agents (60)](#agents) · [Frameworks (152)](#frameworks) · [Tools (176)](#tools) · [Infrastructure (11)](#infrastructure) · [Products (8)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (112)](#papers)
+**Contents:** [Benchmarks (28)](#benchmarks) · [Datasets (34)](#datasets) · [Models (144)](#models) · [Agents (60)](#agents) · [Frameworks (153)](#frameworks) · [Tools (176)](#tools) · [Infrastructure (11)](#infrastructure) · [Products (8)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (112)](#papers)
 
 ## Benchmarks
 
@@ -394,6 +394,7 @@
 | [OpenDesk](https://github.com/shopable-ai/opendesk) | cross-platform, desktop, windows, macos, linux | — | — | OpenDesk is an API-driven desktop automation runtime that lets AI agents control windows, mouse/keyboard, OCR, and files via JavaScript or MCP. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/shopable-ai/opendesk/HEAD/README.md) |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | cross-platform, desktop, web, linux | — | — | OpenHands is an open-source platform for software development and computer-use agents equipped with a sandboxed shell, code editor, and browser. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/OpenHands/OpenHands/HEAD/README.md) |
 | [OpenHuman](https://github.com/tinyhumansai/openhuman) | cross-platform, desktop, windows, macos, linux, web | — | code GPL-3.0 | OpenHuman is an agent harness offered as a desktop app and Rust library, with browser and desktop controls that select actions from visible buttons. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/tinyhumansai/openhuman/HEAD/README.md) |
+| [OpenSkill](https://github.com/OpenLAIR/OpenSkill) | cross-platform | — | code Apache-2.0 | Open-world agent self-evolution framework that retrieves documentation and verification anchors to synthesize reusable SKILL.md modules and isolated Docker pytest verifiers across Harbor tasks. | [✓ 2026‑12‑09](https://raw.githubusercontent.com/OpenLAIR/OpenSkill/84ca182da055fafb6453dcec4a6defdbbfd987c1/README.md) |
 | [OpenTeam](https://github.com/raghavpillai/openteam) | cross-platform, desktop, web | — | code GPL-3.0 | Self-hosted multi-agent platform with persistent memory, browser automation, and computer-use execution. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/raghavpillai/openteam/main/README.md) |
 | [Operant](https://github.com/AlpharomeroJL/operant) | cross-platform, desktop, macos, windows, linux | — | code Apache-2.0 | Local-first desktop agent runtime that compiles exploratory AI trajectories into deterministic, invariant-gated skills. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/AlpharomeroJL/operant/HEAD/README.md) |
 | [Optics Framework](https://github.com/mozarkai/optics-framework) | cross-platform, web, android, ios | — | code Apache-2.0 | Optics Framework is a self-healing test automation engine for mobile, web, and TV interfaces with Vision/OCR fallback and an MCP server. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mozarkai/optics-framework/HEAD/README.md) |

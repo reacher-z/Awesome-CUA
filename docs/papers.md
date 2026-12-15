@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,563; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,598; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -13,6 +13,24 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 
 | Date | Paper | Review | Topics |
 | --- | --- | --- | --- |
+| 2026-12-11 | [PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding](https://arxiv.org/abs/2612.17984) | metadata |  |
+| 2026-12-11 | [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) | metadata |  |
+| 2026-12-11 | [ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](https://arxiv.org/abs/2612.18323) | metadata |  |
+| 2026-12-10 | [Unlocking Compositional Visual Generation via Reinforcement Learning](https://arxiv.org/abs/2612.16496) | metadata |  |
+| 2026-12-10 | [Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11](https://arxiv.org/abs/2612.17291) | metadata |  |
+| 2026-12-10 | [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433) | metadata |  |
+| 2026-12-10 | [Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices](https://arxiv.org/abs/2612.16514) | metadata |  |
+| 2026-12-10 | [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](https://arxiv.org/abs/2612.16826) | metadata |  |
+| 2026-12-10 | [Can Coding Agents Build Search Engines?](https://arxiv.org/abs/2612.16984) | metadata |  |
+| 2026-12-10 | [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) | metadata |  |
+| 2026-12-09 | [Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents](https://arxiv.org/abs/2612.14957) | metadata |  |
+| 2026-12-09 | [What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security](https://arxiv.org/abs/2612.15715) | metadata |  |
+| 2026-12-09 | [What You Type Is What Leaks: Privacy in Federated Training of GUI Agents](https://arxiv.org/abs/2612.15112) | metadata |  |
+| 2026-12-09 | [Safety Gates for Vision Language Agents That Act on Screenshots](https://arxiv.org/abs/2612.14401) | metadata |  |
+| 2026-12-09 | [SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents](https://arxiv.org/abs/2612.14921) | metadata |  |
+| 2026-12-09 | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](https://arxiv.org/abs/2612.15352) | metadata |  |
+| 2026-12-09 | [AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?](https://arxiv.org/abs/2612.14340) | metadata |  |
+| 2026-12-09 | [A2SI: Designing Agent-to-Software Interfaces](https://arxiv.org/abs/2612.14773) | metadata |  |
 | 2026-12-08 | [WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents](https://arxiv.org/abs/2612.13085) | metadata |  |
 | 2026-12-08 | [IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models](https://arxiv.org/abs/2612.13160) | metadata |  |
 | 2026-12-07 | [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163) | metadata |  |
@@ -23,7 +41,10 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-07 | [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711) | metadata |  |
 | 2026-12-06 | [Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots](https://arxiv.org/abs/2612.09713) | metadata |  |
 | 2026-12-05 | [Vigil: Automating Symbolic Verification for Mobile GUI Agents](https://arxiv.org/abs/2612.08860) | metadata |  |
+| 2026-12-05 | [JEV-WAM: In-Context Learning from Human Ego Demonstrations](https://arxiv.org/abs/2612.09104) | metadata |  |
 | 2026-12-05 | [GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation](https://arxiv.org/abs/2612.08556) | metadata |  |
+| 2026-12-05 | [EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://arxiv.org/abs/2612.08451) | metadata |  |
+| 2026-12-05 | [DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym](https://arxiv.org/abs/2612.08483) | metadata |  |
 | 2026-12-05 | [ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts](https://arxiv.org/abs/2612.08779) | metadata |  |
 | 2026-12-04 | [When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction](https://arxiv.org/abs/2612.07780) | metadata |  |
 | 2026-12-04 | [What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents](https://arxiv.org/abs/2612.06972) | metadata |  |
@@ -33,12 +54,15 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-04 | [PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents](https://arxiv.org/abs/2612.07418) | metadata |  |
 | 2026-12-04 | [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://arxiv.org/abs/2612.07271) | metadata |  |
 | 2026-12-04 | [Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers](https://arxiv.org/abs/2612.07265) | metadata |  |
+| 2026-12-04 | [AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories](https://arxiv.org/abs/2612.06724) | metadata |  |
 | 2026-12-03 | [Test-Time Backdoor Detection for GUI Agents by Visual Evidence Persistence](https://arxiv.org/abs/2612.05190) | metadata |  |
 | 2026-12-03 | [See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning](https://arxiv.org/abs/2612.05569) | metadata |  |
 | 2026-12-03 | [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](https://arxiv.org/abs/2612.05164) | metadata |  |
 | 2026-12-03 | [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://arxiv.org/abs/2612.05094) | metadata |  |
 | 2026-12-03 | [FireAnt: Efficient on-device agentic phone control](https://arxiv.org/abs/2612.06285) | metadata |  |
+| 2026-12-03 | [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/abs/2612.06015) | metadata |  |
 | 2026-12-02 | [Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation](https://arxiv.org/abs/2612.04126) | metadata |  |
+| 2026-12-02 | [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](https://arxiv.org/abs/2612.04217) | metadata |  |
 | 2026-12-02 | [Grounded Policy Learning for Computer Use Agents](https://arxiv.org/abs/2612.04357) | metadata |  |
 | 2026-12-02 | [CUAnything: Turning Programmatic Workflows into Computer-Use Environments](https://arxiv.org/abs/2612.02927) | metadata |  |
 | 2026-12-01 | [WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](https://arxiv.org/abs/2612.02298) | metadata |  |
@@ -46,6 +70,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-01 | [PéPITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding](https://arxiv.org/abs/2612.01720) | metadata |  |
 | 2026-12-01 | [Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget](https://arxiv.org/abs/2612.00985) | metadata |  |
 | 2026-12-01 | [Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://arxiv.org/abs/2612.02332) | metadata |  |
+| 2026-12-01 | [Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models](https://arxiv.org/abs/2612.02142) | metadata |  |
 | 2026-12-01 | [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456) | metadata |  |
 | 2026-12-01 | [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) | metadata |  |
 | 2026-12-01 | [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) | metadata |  |
@@ -57,6 +82,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-30 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://arxiv.org/abs/2611.41659) | metadata |  |
 | 2026-11-30 | [ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift](https://arxiv.org/abs/2612.00491) | metadata |  |
 | 2026-11-30 | [SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes](https://arxiv.org/abs/2611.40692) | metadata |  |
+| 2026-11-30 | [RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](https://arxiv.org/abs/2611.41314) | metadata |  |
 | 2026-11-30 | [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](https://arxiv.org/abs/2611.40408) | metadata |  |
 | 2026-11-30 | [PhoneBench: Phone Agents Ace Existing Benchmarks but Fail Everyday Tasks](https://arxiv.org/abs/2611.41383) | metadata |  |
 | 2026-11-30 | [High-Fidelity $CZ$ gate via Measurement-Based Quantum Computation Using Spin-1 $XXZ$ Chains](https://arxiv.org/abs/2611.40425) | metadata |  |
@@ -73,6 +99,9 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-28 | [GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations](https://arxiv.org/abs/2611.38462) | metadata |  |
 | 2026-11-28 | [Beyond Task Success: A Tool-Use Agent Efficiency Benchmark](https://arxiv.org/abs/2611.38972) | metadata |  |
 | 2026-11-27 | [Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen](https://arxiv.org/abs/2611.36988) | metadata |  |
+| 2026-11-27 | [Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments](https://arxiv.org/abs/2611.37136) | metadata |  |
+| 2026-11-27 | [AMoRE: An agentic framework for end-to-end metamorphic testing of web applications](https://arxiv.org/abs/2611.37418) | metadata |  |
+| 2026-11-26 | [Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents](https://arxiv.org/abs/2611.35481) | metadata |  |
 | 2026-11-26 | [Visual Authority Drift: How GUI Choice Architecture Induces Authorization Failures in Agents](https://arxiv.org/abs/2611.38080) | metadata |  |
 | 2026-11-26 | [VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents](https://arxiv.org/abs/2611.35691) | metadata |  |
 | 2026-11-26 | [Specializing LLM Agents for Natural Language GUI Test Execution](https://arxiv.org/abs/2611.35800) | metadata |  |
@@ -108,6 +137,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-21 | [Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space](https://arxiv.org/abs/2611.28489) | metadata |  |
 | 2026-11-21 | [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947) | metadata |  |
 | 2026-11-20 | [ROSWORLD: When Digital Task Competence Meets Physical Execution](https://arxiv.org/abs/2611.27467) | metadata |  |
+| 2026-11-20 | [From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment](https://arxiv.org/abs/2611.28197) | metadata |  |
 | 2026-11-20 | [DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models](https://arxiv.org/abs/2611.28265) | metadata |  |
 | 2026-11-20 | [Bel: Step-Level Policy Improvement of Visual Agents Without Training](https://arxiv.org/abs/2611.27222) | metadata |  |
 | 2026-11-19 | [TuringSpace: Grounding Spatial Intelligence in Action with Interactive CAPTCHAs](https://arxiv.org/abs/2611.25387) | metadata |  |
@@ -122,6 +152,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-18 | [How Complete Must an Environment Be to Train a Capable GUI Agent?](https://arxiv.org/abs/2611.23946) | metadata |  |
 | 2026-11-18 | [Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development](https://arxiv.org/abs/2611.24154) | metadata |  |
 | 2026-11-18 | [Embodied Graph: A Relational World Model for Long-Horizon Tasks](https://arxiv.org/abs/2611.24115) | metadata |  |
+| 2026-11-17 | [Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents](https://arxiv.org/abs/2612.11767) | metadata |  |
 | 2026-11-17 | [SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway](https://arxiv.org/abs/2611.22971) | metadata |  |
 | 2026-11-17 | [Practice in Text, Act in Pixels: Correcting Where Perception Fails](https://arxiv.org/abs/2611.22722) | metadata |  |
 | 2026-11-17 | [PACT: Plan-Action Consistency Training by Preserving Correct Plans and Repairing Actions in GUI Agents](https://arxiv.org/abs/2611.22591) | metadata |  |
@@ -152,6 +183,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-10 | [Rational Use of Time for Social Coordination in Humans and AI](https://arxiv.org/abs/2611.14766) | metadata |  |
 | 2026-11-10 | [A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents](https://arxiv.org/abs/2611.14256) | metadata |  |
 | 2026-11-09 | [WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2611.12856) | metadata |  |
+| 2026-11-09 | [Scaling Adaptive Prompt Injection Attacks with Agent Swarms](https://arxiv.org/abs/2611.11861) | metadata |  |
 | 2026-11-09 | [Harness Matters: Measuring and Dissecting Security Resilience in Web Agents](https://arxiv.org/abs/2611.11971) | metadata |  |
 | 2026-11-09 | [GroundCascade: Selective Second Opinions for GUI Grounding](https://arxiv.org/abs/2611.13177) | metadata |  |
 | 2026-11-08 | [T2T Technical Report: Synthesizing GUI Agent Trajectories at Scale from Video Tutorials](https://arxiv.org/abs/2611.18715) | metadata |  |
@@ -541,6 +573,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-09-29 | [Neuro-Symbolic Computer Use: Learning Reusable Policies for Reliable and Efficient Execution](https://arxiv.org/abs/2609.36927) | ⭐ reviewed | [automation](topics/automation.md), [efficiency](topics/efficiency.md), [workflow](topics/workflow.md) |
 | 2026-09-29 | [MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows](https://arxiv.org/abs/2609.37053) | ⭐ reviewed | [cross-app](topics/cross-app.md), [evaluation](topics/evaluation.md), [science](topics/science.md) |
 | 2026-09-29 | [HybridCUA: Learning to Orchestrate GUI and CLI for Computer-Use Agents](https://arxiv.org/abs/2609.38008) | ⭐ reviewed | [data-generation](topics/data-generation.md), [reinforcement-learning](topics/reinforcement-learning.md), [tool-integration](topics/tool-integration.md) |
+| 2026-09-29 | [FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network](https://arxiv.org/abs/2609.37151) | metadata |  |
 | 2026-09-29 | [EngiWorld: What Can Frontier Agents Deliver in Professional Engineering Environments?](https://arxiv.org/abs/2609.37686) | ⭐ reviewed | [cross-app](topics/cross-app.md), [evaluation](topics/evaluation.md), [science](topics/science.md) |
 | 2026-09-29 | [DIBench: Benchmarking Decision Integrity of GUI-based Mobile Agents Under Deceptive Injections](https://arxiv.org/abs/2610.06898) | ⭐ reviewed | [evaluation](topics/evaluation.md), [mobile-navigation](topics/mobile-navigation.md), [safety-security](topics/safety-security.md) |
 | 2026-09-29 | [Code4Scene: Benchmarking Coding Agents for Constructing and Editing 3D Scenes](https://arxiv.org/abs/2609.36777) | metadata |  |
@@ -1003,6 +1036,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-06-04 | [Signal-Driven Observation for Long-Horizon Web Agents](https://arxiv.org/abs/2606.06708) | ⭐ reviewed | [efficiency](topics/efficiency.md), [long-horizon](topics/long-horizon.md), [screen-understanding](topics/screen-understanding.md) |
 | 2026-06-04 | [SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization](https://arxiv.org/abs/2606.05525) | metadata |  |
 | 2026-06-04 | [PerceptUI: LLM Agents as Human-Aligned Synthetic Users for UI/UX Evaluation](https://arxiv.org/abs/2606.05697) | ⭐ reviewed | [evaluation](topics/evaluation.md), [imitation-learning](topics/imitation-learning.md), [ui-design](topics/ui-design.md) |
+| 2026-06-04 | [OpenSkill: Open-World Self-Evolution for LLM Agents](https://arxiv.org/abs/2606.06741) | metadata |  |
 | 2026-06-04 | [MacArena: Benchmarking Computer Use Agents on an Online macOS Environment](https://arxiv.org/abs/2606.06560) | ⭐ reviewed | [evaluation](topics/evaluation.md), [robustness](topics/robustness.md) |
 | 2026-06-04 | [Enhancing Software Engineering Through Closed-Loop Memory Optimization](https://arxiv.org/abs/2606.05646) | metadata |  |
 | 2026-06-04 | [DragOn: A Benchmark and Dataset for Drag-Based GUI Interactions](https://arxiv.org/abs/2606.06322) | ⭐ reviewed | [data-generation](topics/data-generation.md), [evaluation](topics/evaluation.md), [grounding](topics/grounding.md), [screen-understanding](topics/screen-understanding.md) |
@@ -1389,6 +1423,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-02-28 | [Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents](https://arxiv.org/abs/2603.00476) | ⭐ reviewed | [safety-security](topics/safety-security.md), [state-tracking](topics/state-tracking.md), [web-navigation](topics/web-navigation.md) |
 | 2026-02-27 | [ST-Lite: Training-Free KV Cache Compression with Spatio-Trajectory Guidance for Long-Horizon GUI Agents](https://arxiv.org/abs/2603.00188) | ⭐ reviewed | [efficiency](topics/efficiency.md), [interaction-history](topics/interaction-history.md), [screen-understanding](topics/screen-understanding.md), [training-free](topics/training-free.md) |
 | 2026-02-27 | [CoME: Empowering Channel-of-Mobile-Experts with Informative Hybrid-Capabilities Reasoning](https://arxiv.org/abs/2602.24142) | ⭐ reviewed | [action-prediction](topics/action-prediction.md), [planning](topics/planning.md), [screen-understanding](topics/screen-understanding.md) |
+| 2026-02-27 | [ClarEval: A Benchmark for Evaluating Clarification Skills of Code Agents under Ambiguous Instructions](https://arxiv.org/abs/2603.00187) | metadata |  |
 | 2026-02-26 | [Spatio-Temporal Token Pruning for Efficient High-Resolution GUI Agents](https://arxiv.org/abs/2602.23235) | ⭐ reviewed | [efficiency](topics/efficiency.md), [grounding](topics/grounding.md), [interaction-history](topics/interaction-history.md), [training-free](topics/training-free.md) |
 | 2026-02-26 | [OmniGAIA: Towards Native Omni-Modal AI Agents](https://arxiv.org/abs/2602.22897) | metadata |  |
 | 2026-02-26 | [DeepPresenter: Environment-Grounded Reflection for Agentic Presentation Generation](https://arxiv.org/abs/2602.22839) | metadata |  |

@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-15T08:22:49Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-15T16:19:23Z**. Generated from committed source receipts.
 
-- 5,348 curated resources. Another 1,409 records await review with bibliographic metadata only; the active catalog file holds 6,757 records in all.
-- 3,127 paper and survey records, including 3,074 arXiv identities and 53 publisher-only identities.
-- 4,382 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 10,090 discovery identifiers; 228 remain unresolved. Reviewed decisions include 507 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,348 curated resources. Another 1,410 records await review with bibliographic metadata only; the active catalog file holds 6,758 records in all.
+- 3,128 paper and survey records, including 3,075 arXiv identities and 53 publisher-only identities.
+- 4,383 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 10,095 discovery identifiers; 229 remain unresolved. Reviewed decisions include 507 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -41,7 +41,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [Awesome Computer Use Agents — wjhou](https://github.com/wjhou/awesome-computer-use-agents) | 132 | 104 | 102 | 4 | 18 | 5 | 1 | OK · 2026-12-15 |
 | [Steel Awesome Web Agents](https://github.com/steel-dev/awesome-web-agents) | 124 | 63 | 63 | 0 | 36 | 18 | 7 | OK · 2026-12-15 |
 | [Steel Web Agents Archive](https://github.com/steel-dev/awesome-web-agents/blob/main/ARCHIVE.md) | 7 | 3 | 3 | 0 | 4 | 0 | 0 | OK · 2026-12-15 |
-| [Computer Browser Phone Use Agent Datasets](https://github.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets) | 170 | 137 | 136 | 2 | 30 | 1 | 0 | OK · 2026-12-15 |
+| [Computer Browser Phone Use Agent Datasets](https://github.com/Khang-9966/Computer-Browser-Phone-Use-Agent-Datasets) | 192 | 157 | 155 | 2 | 30 | 1 | 2 | OK · 2026-12-15 |
 | [Awesome Multimodal GUI Agents](https://github.com/DeLunnLi/Awesome-Multimodal-GUI-Agents) | 588 | 525 | 518 | 2 | 59 | 1 | 1 | RETIRED · 2026-11-05 |
 | [Awesome Computer Use — TianyuanYang](https://github.com/TianyuanYang/awesome-computer-use) | 94 | 76 | 76 | 1 | 12 | 5 | 0 | OK · 2026-12-15 |
 | [Computer Use Agents Overview](https://github.com/cdxeve/awesome-computer-use-agents) | 78 | 50 | 49 | 10 | 12 | 6 | 0 | OK · 2026-12-15 |
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-15T08:22:48Z; **32/32** query windows succeeded. 1,524 distinct identifiers; 4 new to the candidate queue.
+Latest pass: 2026-12-15T16:19:22Z; **32/32** query windows succeeded. 1,524 distinct identifiers; 1 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

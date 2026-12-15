@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-15T08:21:40Z",
+  "id": "scan:2026-12-15T16:18:21Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-15T08:21:40Z",
-  "finished_at": "2026-12-15T08:27:21Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49496504940",
+  "started_at": "2026-12-15T16:18:21Z",
+  "finished_at": "2026-12-15T16:23:35Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49587374774",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6750,
-    "bibliographic_records": 3067,
-    "arxiv_archive_records": 4375,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10082
-  },
-  "after": {
     "resources": 6757,
     "bibliographic_records": 3074,
     "arxiv_archive_records": 4382,
@@ -31,51 +22,24 @@
     "curated_resources": 3630,
     "candidates": 10090
   },
+  "after": {
+    "resources": 6758,
+    "bibliographic_records": 3075,
+    "arxiv_archive_records": 4383,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10095
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.11499",
-      "name": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
-      "url": "https://arxiv.org/abs/2612.11499",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.19426",
-      "name": "ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis",
-      "url": "https://arxiv.org/abs/2612.19426",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.19785",
-      "name": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
-      "url": "https://arxiv.org/abs/2612.19785",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.20095",
-      "name": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
-      "url": "https://arxiv.org/abs/2612.20095",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.20963",
-      "name": "Dust: Small Open Models That Write 3D Assets as Code",
-      "url": "https://arxiv.org/abs/2612.20963",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.21689",
-      "name": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
-      "url": "https://arxiv.org/abs/2612.21689",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.22634",
-      "name": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-      "url": "https://arxiv.org/abs/2612.22634",
+      "id": "arxiv:2612.21000",
+      "name": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "url": "https://arxiv.org/abs/2612.21000",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 8,
+  "new_candidate_count": 5,
   "pending_metadata_changes": 27,
   "source_fetches": {
     "successful": 103,
@@ -86,18 +50,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1524,
-    "new_candidates": 4
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-15T08:23:00Z",
-    "finished_at": "2026-12-15T08:26:40Z",
+    "started_at": "2026-12-15T16:19:35Z",
+    "finished_at": "2026-12-15T16:22:58Z",
     "ok": false,
-    "deferred": true,
-    "error": "Stage exceeded 220 seconds; last verified records retained.",
+    "exit_code": 1,
+    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-15T08:27:20Z",
+      "checked_at": "2026-12-15T16:23:34Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -111,24 +75,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-15T08:21:41Z",
-      "finished_at": "2026-12-15T08:22:10Z",
+      "started_at": "2026-12-15T16:18:23Z",
+      "finished_at": "2026-12-15T16:18:46Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-15T08:22:10Z",
-      "finished_at": "2026-12-15T08:22:48Z",
+      "started_at": "2026-12-15T16:18:46Z",
+      "finished_at": "2026-12-15T16:19:22Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-15T08:22:48Z",
-      "finished_at": "2026-12-15T08:22:48Z",
+      "started_at": "2026-12-15T16:19:22Z",
+      "finished_at": "2026-12-15T16:19:22Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -140,23 +104,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-15T08:22:48Z",
-      "finished_at": "2026-12-15T08:22:49Z",
+      "started_at": "2026-12-15T16:19:22Z",
+      "finished_at": "2026-12-15T16:19:23Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-15T08:23:00Z",
-      "finished_at": "2026-12-15T08:26:40Z",
+      "started_at": "2026-12-15T16:19:35Z",
+      "finished_at": "2026-12-15T16:22:58Z",
       "ok": false,
-      "deferred": true,
-      "error": "Stage exceeded 220 seconds; last verified records retained.",
+      "exit_code": 1,
+      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-15T08:27:20Z",
+        "checked_at": "2026-12-15T16:23:34Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -169,39 +133,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-15T08:26:40Z",
-      "finished_at": "2026-12-15T08:26:48Z",
+      "started_at": "2026-12-15T16:22:58Z",
+      "finished_at": "2026-12-15T16:23:05Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-15T08:26:48Z",
-      "finished_at": "2026-12-15T08:27:09Z",
+      "started_at": "2026-12-15T16:23:05Z",
+      "finished_at": "2026-12-15T16:23:24Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
+    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
   ],
   "rate_limit_only": false,
-  "network_deferred_only": true,
+  "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "f68c3a4d4f3d4e3ea021660a38b344b6",
+    "round_id": "dc27d640ba9a4ada90f9b50299973805",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 166,
-    "responses_received": 166,
+    "requests_reserved": 161,
+    "responses_received": 161,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
       "harvest": 1,
-      "github_candidates": 24
+      "github_candidates": 19
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -216,15 +180,15 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 24
+      "api.github.com": 19
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-15T08:27:37.987222+00:00"
+      "api.github.com": "2026-12-15T16:23:33.051524+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "af1b778e649f71854b5ff765009cb884bab02cabd3317c0f97ae2fcdc4ec3d33",
+    "ledger_sha256": "cf7ce987b951ce32cad5a8bc63b906ea2e56b9b55b34441cd55c7a1039039598",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

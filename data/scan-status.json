@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-15T00:39:14Z",
+  "id": "scan:2026-12-15T08:21:40Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-15T00:39:14Z",
-  "finished_at": "2026-12-15T00:44:55Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49430981760",
+  "started_at": "2026-12-15T08:21:40Z",
+  "finished_at": "2026-12-15T08:27:21Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49496504940",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6715,
-    "bibliographic_records": 3032,
-    "arxiv_archive_records": 4340,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10034
-  },
-  "after": {
     "resources": 6750,
     "bibliographic_records": 3067,
     "arxiv_archive_records": 4375,
@@ -31,219 +22,60 @@
     "curated_resources": 3630,
     "candidates": 10082
   },
+  "after": {
+    "resources": 6757,
+    "bibliographic_records": 3074,
+    "arxiv_archive_records": 4382,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10090
+  },
   "new_papers": [
     {
-      "id": "arxiv:2603.00187",
-      "name": "ClarEval: A Benchmark for Evaluating Clarification Skills of Code Agents under Ambiguous Instructions",
-      "url": "https://arxiv.org/abs/2603.00187",
+      "id": "arxiv:2612.11499",
+      "name": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+      "url": "https://arxiv.org/abs/2612.11499",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2606.06741",
-      "name": "OpenSkill: Open-World Self-Evolution for LLM Agents",
-      "url": "https://arxiv.org/abs/2606.06741",
+      "id": "arxiv:2612.19426",
+      "name": "ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis",
+      "url": "https://arxiv.org/abs/2612.19426",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2609.37151",
-      "name": "FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network",
-      "url": "https://arxiv.org/abs/2609.37151",
+      "id": "arxiv:2612.19785",
+      "name": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+      "url": "https://arxiv.org/abs/2612.19785",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2611.11861",
-      "name": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
-      "url": "https://arxiv.org/abs/2611.11861",
+      "id": "arxiv:2612.20095",
+      "name": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.20095",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2611.28197",
-      "name": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
-      "url": "https://arxiv.org/abs/2611.28197",
+      "id": "arxiv:2612.20963",
+      "name": "Dust: Small Open Models That Write 3D Assets as Code",
+      "url": "https://arxiv.org/abs/2612.20963",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2611.35481",
-      "name": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
-      "url": "https://arxiv.org/abs/2611.35481",
+      "id": "arxiv:2612.21689",
+      "name": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+      "url": "https://arxiv.org/abs/2612.21689",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2611.37136",
-      "name": "Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments",
-      "url": "https://arxiv.org/abs/2611.37136",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2611.37418",
-      "name": "AMoRE: An agentic framework for end-to-end metamorphic testing of web applications",
-      "url": "https://arxiv.org/abs/2611.37418",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2611.41314",
-      "name": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
-      "url": "https://arxiv.org/abs/2611.41314",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.02142",
-      "name": "Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models",
-      "url": "https://arxiv.org/abs/2612.02142",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.04217",
-      "name": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
-      "url": "https://arxiv.org/abs/2612.04217",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.06015",
-      "name": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-      "url": "https://arxiv.org/abs/2612.06015",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.06724",
-      "name": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
-      "url": "https://arxiv.org/abs/2612.06724",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.08451",
-      "name": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "url": "https://arxiv.org/abs/2612.08451",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.08483",
-      "name": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
-      "url": "https://arxiv.org/abs/2612.08483",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.09104",
-      "name": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
-      "url": "https://arxiv.org/abs/2612.09104",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.11767",
-      "name": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
-      "url": "https://arxiv.org/abs/2612.11767",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.14340",
-      "name": "AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?",
-      "url": "https://arxiv.org/abs/2612.14340",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.14401",
-      "name": "Safety Gates for Vision Language Agents That Act on Screenshots",
-      "url": "https://arxiv.org/abs/2612.14401",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.14773",
-      "name": "A2SI: Designing Agent-to-Software Interfaces",
-      "url": "https://arxiv.org/abs/2612.14773",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.14921",
-      "name": "SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents",
-      "url": "https://arxiv.org/abs/2612.14921",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.14957",
-      "name": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
-      "url": "https://arxiv.org/abs/2612.14957",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.15112",
-      "name": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
-      "url": "https://arxiv.org/abs/2612.15112",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.15352",
-      "name": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
-      "url": "https://arxiv.org/abs/2612.15352",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.15715",
-      "name": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
-      "url": "https://arxiv.org/abs/2612.15715",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.16433",
-      "name": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
-      "url": "https://arxiv.org/abs/2612.16433",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.16496",
-      "name": "Unlocking Compositional Visual Generation via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.16496",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.16514",
-      "name": "Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices",
-      "url": "https://arxiv.org/abs/2612.16514",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.16826",
-      "name": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
-      "url": "https://arxiv.org/abs/2612.16826",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.16984",
-      "name": "Can Coding Agents Build Search Engines?",
-      "url": "https://arxiv.org/abs/2612.16984",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.17181",
-      "name": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "url": "https://arxiv.org/abs/2612.17181",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.17291",
-      "name": "Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11",
-      "url": "https://arxiv.org/abs/2612.17291",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.17965",
-      "name": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
-      "url": "https://arxiv.org/abs/2612.17965",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.17984",
-      "name": "PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding",
-      "url": "https://arxiv.org/abs/2612.17984",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.18323",
-      "name": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
-      "url": "https://arxiv.org/abs/2612.18323",
+      "id": "arxiv:2612.22634",
+      "name": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "url": "https://arxiv.org/abs/2612.22634",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 48,
+  "new_candidate_count": 8,
   "pending_metadata_changes": 27,
   "source_fetches": {
     "successful": 103,
@@ -254,18 +86,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1524,
-    "new_candidates": 13
+    "new_candidates": 4
   },
   "candidate_observations": {
-    "started_at": "2026-12-15T00:40:35Z",
-    "finished_at": "2026-12-15T00:44:15Z",
+    "started_at": "2026-12-15T08:23:00Z",
+    "finished_at": "2026-12-15T08:26:40Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-15T00:44:54Z",
+      "checked_at": "2026-12-15T08:27:20Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -279,53 +111,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-15T00:39:15Z",
-      "finished_at": "2026-12-15T00:39:43Z",
+      "started_at": "2026-12-15T08:21:41Z",
+      "finished_at": "2026-12-15T08:22:10Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-15T00:39:43Z",
-      "finished_at": "2026-12-15T00:40:20Z",
+      "started_at": "2026-12-15T08:22:10Z",
+      "finished_at": "2026-12-15T08:22:48Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-15T00:40:20Z",
-      "finished_at": "2026-12-15T00:40:21Z",
+      "started_at": "2026-12-15T08:22:48Z",
+      "finished_at": "2026-12-15T08:22:48Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 13,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-15T00:40:20Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-15T00:40:21Z",
-      "finished_at": "2026-12-15T00:40:24Z",
+      "started_at": "2026-12-15T08:22:48Z",
+      "finished_at": "2026-12-15T08:22:49Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-15T00:40:35Z",
-      "finished_at": "2026-12-15T00:44:15Z",
+      "started_at": "2026-12-15T08:23:00Z",
+      "finished_at": "2026-12-15T08:26:40Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-15T00:44:54Z",
+        "checked_at": "2026-12-15T08:27:20Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -338,16 +169,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-15T00:44:16Z",
-      "finished_at": "2026-12-15T00:44:24Z",
+      "started_at": "2026-12-15T08:26:40Z",
+      "finished_at": "2026-12-15T08:26:48Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-15T00:44:24Z",
-      "finished_at": "2026-12-15T00:44:44Z",
+      "started_at": "2026-12-15T08:26:48Z",
+      "finished_at": "2026-12-15T08:27:09Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -360,18 +191,17 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "03d626654666471988acc58520f3a633",
+    "round_id": "f68c3a4d4f3d4e3ea021660a38b344b6",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 165,
-    "responses_received": 165,
+    "requests_reserved": 166,
+    "responses_received": 166,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 22
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -384,17 +214,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 22
+      "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-15T00:44:59.714657+00:00"
+      "api.github.com": "2026-12-15T08:27:37.987222+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "8db9130bfe74ab12ef1f65c14e3ddb491abbd56c540d94756a4134624fcb8d8e",
+    "ledger_sha256": "af1b778e649f71854b5ff765009cb884bab02cabd3317c0f97ae2fcdc4ec3d33",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

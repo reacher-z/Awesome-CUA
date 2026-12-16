@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,606; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,609; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -14,11 +14,13 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | Date | Paper | Review | Topics |
 | --- | --- | --- | --- |
 | 2026-12-14 | [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](https://arxiv.org/abs/2612.21689) | metadata |  |
+| 2026-12-14 | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970) | metadata |  |
 | 2026-12-14 | [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) | metadata |  |
 | 2026-12-13 | [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000) | metadata |  |
 | 2026-12-13 | [Dust: Small Open Models That Write 3D Assets as Code](https://arxiv.org/abs/2612.20963) | metadata |  |
 | 2026-12-12 | [PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents](https://arxiv.org/abs/2612.20095) | metadata |  |
 | 2026-12-12 | [BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](https://arxiv.org/abs/2612.19785) | metadata |  |
+| 2026-12-12 | [Accelerating Brinkman flow computations using dual-space kernel splitting](https://arxiv.org/abs/2612.19989) | metadata |  |
 | 2026-12-11 | [ShellSleuth: A Pipeline and Dataset for Command Line Behavior Analysis](https://arxiv.org/abs/2612.19426) | metadata |  |
 | 2026-12-11 | [PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding](https://arxiv.org/abs/2612.17984) | metadata |  |
 | 2026-12-11 | [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](https://arxiv.org/abs/2612.17965) | metadata |  |
@@ -44,6 +46,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-07 | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) | metadata |  |
 | 2026-12-07 | [PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection](https://arxiv.org/abs/2612.12181) | metadata |  |
 | 2026-12-07 | [HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation](https://arxiv.org/abs/2612.11499) | metadata |  |
+| 2026-12-07 | [GUI-TELL: Explaining Actions from GUI Interaction Logs](https://arxiv.org/abs/2612.19140) | metadata |  |
 | 2026-12-07 | [ClickWise: From Target Presence to Actionability in GUI Grounding](https://arxiv.org/abs/2612.11116) | metadata |  |
 | 2026-12-07 | [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754) | metadata |  |
 | 2026-12-07 | [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711) | metadata |  |

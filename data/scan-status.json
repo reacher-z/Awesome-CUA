@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-16T00:32:47Z",
+  "id": "scan:2026-12-16T08:18:55Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-16T00:32:47Z",
-  "finished_at": "2026-12-16T00:37:45Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49684351925",
+  "started_at": "2026-12-16T08:18:55Z",
+  "finished_at": "2026-12-16T08:24:51Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49751942911",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6758,
-    "bibliographic_records": 3075,
-    "arxiv_archive_records": 4383,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10095
-  },
-  "after": {
     "resources": 6761,
     "bibliographic_records": 3078,
     "arxiv_archive_records": 4386,
@@ -31,23 +22,32 @@
     "curated_resources": 3630,
     "candidates": 10098
   },
+  "after": {
+    "resources": 6764,
+    "bibliographic_records": 3081,
+    "arxiv_archive_records": 4389,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10101
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.19140",
-      "name": "GUI-TELL: Explaining Actions from GUI Interaction Logs",
-      "url": "https://arxiv.org/abs/2612.19140",
+      "id": "arxiv:2612.22981",
+      "name": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "url": "https://arxiv.org/abs/2612.22981",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.19989",
-      "name": "Accelerating Brinkman flow computations using dual-space kernel splitting",
-      "url": "https://arxiv.org/abs/2612.19989",
+      "id": "arxiv:2612.23840",
+      "name": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.23840",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.21970",
-      "name": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "url": "https://arxiv.org/abs/2612.21970",
+      "id": "arxiv:2612.24260",
+      "name": "WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval",
+      "url": "https://arxiv.org/abs/2612.24260",
       "review_status": "metadata_verified"
     }
   ],
@@ -61,19 +61,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1524,
-    "new_candidates": 0
+    "unique_identifiers": 1526,
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-16T00:33:50Z",
-    "finished_at": "2026-12-16T00:37:16Z",
+    "started_at": "2026-12-16T08:20:19Z",
+    "finished_at": "2026-12-16T08:23:59Z",
     "ok": false,
-    "exit_code": 1,
-    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+    "deferred": true,
+    "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-16T00:37:44Z",
+      "checked_at": "2026-12-16T08:24:50Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -87,53 +87,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-16T00:32:48Z",
-      "finished_at": "2026-12-16T00:33:06Z",
+      "started_at": "2026-12-16T08:18:56Z",
+      "finished_at": "2026-12-16T08:19:26Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-16T00:33:06Z",
-      "finished_at": "2026-12-16T00:33:39Z",
+      "started_at": "2026-12-16T08:19:26Z",
+      "finished_at": "2026-12-16T08:20:04Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-16T00:33:39Z",
-      "finished_at": "2026-12-16T00:33:40Z",
+      "started_at": "2026-12-16T08:20:04Z",
+      "finished_at": "2026-12-16T08:20:04Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 2,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-16T00:33:39Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-16T00:33:40Z",
-      "finished_at": "2026-12-16T00:33:43Z",
+      "started_at": "2026-12-16T08:20:04Z",
+      "finished_at": "2026-12-16T08:20:05Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-16T00:33:50Z",
-      "finished_at": "2026-12-16T00:37:16Z",
+      "started_at": "2026-12-16T08:20:19Z",
+      "finished_at": "2026-12-16T08:23:59Z",
       "ok": false,
-      "exit_code": 1,
-      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+      "deferred": true,
+      "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-16T00:37:44Z",
+        "checked_at": "2026-12-16T08:24:50Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -146,40 +145,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-16T00:37:16Z",
-      "finished_at": "2026-12-16T00:37:22Z",
+      "started_at": "2026-12-16T08:23:59Z",
+      "finished_at": "2026-12-16T08:24:09Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-16T00:37:22Z",
-      "finished_at": "2026-12-16T00:37:36Z",
+      "started_at": "2026-12-16T08:24:09Z",
+      "finished_at": "2026-12-16T08:24:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
-  "network_deferred_only": false,
+  "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "c88ef2a8ba3f49058c4dac5a9dd9b20d",
+    "round_id": "98b94d45cbd14de280e3e40c866679ea",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 167,
-    "responses_received": 167,
-    "unknown_attempts": 0,
+    "requests_reserved": 162,
+    "responses_received": 161,
+    "unknown_attempts": 1,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 24
+      "github_candidates": 20
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -192,17 +190,13 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 24
+      "api.github.com": 20
     },
-    "provider_cooldowns": {
-      "api.github.com": "2026-12-16T00:37:58.284194+00:00"
-    },
-    "blocked_providers": [
-      "api.github.com"
-    ],
-    "ledger_sha256": "0463a644e2672f7ba33c3df020c22ed523b81604352a2921e6f048909fcadc06",
+    "provider_cooldowns": {},
+    "blocked_providers": [],
+    "ledger_sha256": "df649d8ff2f31133fc410b895f5700de3d8fda02f028985d6b3be5039b0c04ea",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

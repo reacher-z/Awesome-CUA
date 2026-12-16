@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions should improve coverage or trustworthiness. A small correction with primary evidence is valuable.
+Contributions should improve coverage or trustworthiness. A small correction with primary evidence is valuable. See [Scope and methodology](docs/methodology.md) for the inclusion and identity rules used in review.
 
 Report security vulnerabilities privately, as described in [SECURITY.md](SECURITY.md), never in a public issue.
 

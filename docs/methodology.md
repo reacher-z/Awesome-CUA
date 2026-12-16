@@ -8,6 +8,10 @@ Core resources concern agents that observe and interact with graphical interface
 
 Supporting automation libraries and workflow recording tools may be marked `adjacent`. Generic coding assistants, LLM frameworks, RPA vendors, and crawlers are not automatically core CUA resources. Discovery can contain such items.
 
+An agent shell qualifies for scope review when it ships an executor for graphical, browser, or device interaction. Gemini CLI is adjacent because it bundles a Chrome DevTools browser subagent. The catalog reserves inclusion for the shipped executor itself when a shell offers only a toggle or a connection to a separately installed tool.
+
+For repositories that ship both code and data, choose the kind of the primary release. For example, a benchmark repository whose main release is a dataset is a dataset record when the accompanying code provides evaluation scripts.
+
 ## Discovery and authority
 
 1. Community collections and survey repositories supply candidate identifiers. They are credited.
@@ -24,6 +28,8 @@ conflicting license declarations in a concrete batch.
 
 - arXiv PDF, abstract, HTML, versioned URLs, and Hugging Face paper mirrors map to one version-independent arXiv ID.
 - GitHub repository spelling/case, `.git`, and repository-file links fold to a repository ID for discovery.
+- A paper's project page is an alias of the arXiv record when the page only presents the paper, its figures, and plans for future artifacts. For example, a repository with a paper README and “code coming soon” resolves to the paper’s arXiv ID.
+- A discovery source’s own list is a source reference. For example, a companion repository that only lists papers from a survey belongs in discovery provenance, with the survey itself retained as the bibliographic record.
 - Explicit `component:` IDs distinguish reviewed assets inside a monorepo.
 - `organization:` IDs distinguish publisher/brand entities from their offerings; these do not assert legal incorporation or ownership.
 - Other URLs lose fragments and common tracking parameters. Similar titles are not automatically merged.

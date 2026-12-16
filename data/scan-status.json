@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-16T08:18:55Z",
+  "id": "scan:2026-12-16T16:12:07Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-16T08:18:55Z",
-  "finished_at": "2026-12-16T08:24:51Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49751942911",
+  "started_at": "2026-12-16T16:12:07Z",
+  "finished_at": "2026-12-16T16:17:51Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49842732286",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6761,
-    "bibliographic_records": 3078,
-    "arxiv_archive_records": 4386,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10098
-  },
-  "after": {
     "resources": 6764,
     "bibliographic_records": 3081,
     "arxiv_archive_records": 4389,
@@ -31,27 +22,30 @@
     "curated_resources": 3630,
     "candidates": 10101
   },
+  "after": {
+    "resources": 6766,
+    "bibliographic_records": 3083,
+    "arxiv_archive_records": 4391,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10103
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.22981",
-      "name": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "url": "https://arxiv.org/abs/2612.22981",
+      "id": "arxiv:2612.10899",
+      "name": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.10899",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.23840",
-      "name": "SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents",
-      "url": "https://arxiv.org/abs/2612.23840",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.24260",
-      "name": "WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval",
-      "url": "https://arxiv.org/abs/2612.24260",
+      "id": "arxiv:2612.20089",
+      "name": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "url": "https://arxiv.org/abs/2612.20089",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 3,
+  "new_candidate_count": 2,
   "pending_metadata_changes": 29,
   "source_fetches": {
     "successful": 103,
@@ -65,15 +59,15 @@
     "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-16T08:20:19Z",
-    "finished_at": "2026-12-16T08:23:59Z",
+    "started_at": "2026-12-16T16:13:30Z",
+    "finished_at": "2026-12-16T16:17:10Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-16T08:24:50Z",
+      "checked_at": "2026-12-16T16:17:50Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -87,24 +81,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-16T08:18:56Z",
-      "finished_at": "2026-12-16T08:19:26Z",
+      "started_at": "2026-12-16T16:12:09Z",
+      "finished_at": "2026-12-16T16:12:39Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-16T08:19:26Z",
-      "finished_at": "2026-12-16T08:20:04Z",
+      "started_at": "2026-12-16T16:12:39Z",
+      "finished_at": "2026-12-16T16:13:18Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-16T08:20:04Z",
-      "finished_at": "2026-12-16T08:20:04Z",
+      "started_at": "2026-12-16T16:13:18Z",
+      "finished_at": "2026-12-16T16:13:18Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -116,23 +110,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-16T08:20:04Z",
-      "finished_at": "2026-12-16T08:20:05Z",
+      "started_at": "2026-12-16T16:13:18Z",
+      "finished_at": "2026-12-16T16:13:19Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-16T08:20:19Z",
-      "finished_at": "2026-12-16T08:23:59Z",
+      "started_at": "2026-12-16T16:13:30Z",
+      "finished_at": "2026-12-16T16:17:10Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-16T08:24:50Z",
+        "checked_at": "2026-12-16T16:17:50Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -145,16 +139,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-16T08:23:59Z",
-      "finished_at": "2026-12-16T08:24:09Z",
+      "started_at": "2026-12-16T16:17:10Z",
+      "finished_at": "2026-12-16T16:17:18Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-16T08:24:09Z",
-      "finished_at": "2026-12-16T08:24:35Z",
+      "started_at": "2026-12-16T16:17:18Z",
+      "finished_at": "2026-12-16T16:17:38Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -167,17 +161,17 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "98b94d45cbd14de280e3e40c866679ea",
+    "round_id": "10edee6891d643279c9404f0bafe8724",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 162,
-    "responses_received": 161,
+    "requests_reserved": 165,
+    "responses_received": 164,
     "unknown_attempts": 1,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
       "harvest": 1,
-      "github_candidates": 20
+      "github_candidates": 23
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -192,11 +186,11 @@
       "doc-04-0o-sheets.googleusercontent.com": 1,
       "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 20
+      "api.github.com": 23
     },
     "provider_cooldowns": {},
     "blocked_providers": [],
-    "ledger_sha256": "df649d8ff2f31133fc410b895f5700de3d8fda02f028985d6b3be5039b0c04ea",
+    "ledger_sha256": "a9fefb1b39c8fbfb51588870d3ddd1bf6601e9bcf6e875fbd0557e94ce2a7857",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

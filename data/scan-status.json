@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-17T00:28:51Z",
+  "id": "scan:2026-12-17T08:16:11Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-17T00:28:51Z",
-  "finished_at": "2026-12-17T00:34:23Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/49941631917",
+  "started_at": "2026-12-17T08:16:11Z",
+  "finished_at": "2026-12-17T08:21:54Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50008311719",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6766,
-    "bibliographic_records": 3083,
-    "arxiv_archive_records": 4391,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10103
-  },
-  "after": {
     "resources": 6768,
     "bibliographic_records": 3085,
     "arxiv_archive_records": 4393,
@@ -31,21 +22,54 @@
     "curated_resources": 3630,
     "candidates": 10106
   },
+  "after": {
+    "resources": 6774,
+    "bibliographic_records": 3091,
+    "arxiv_archive_records": 4399,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10112
+  },
   "new_papers": [
     {
-      "id": "arxiv:2610.12655",
-      "name": "CLEAT: Learning Value-Guided Clarification for Interactive Agents",
-      "url": "https://arxiv.org/abs/2610.12655",
+      "id": "arxiv:2612.25782",
+      "name": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+      "url": "https://arxiv.org/abs/2612.25782",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.24567",
-      "name": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
-      "url": "https://arxiv.org/abs/2612.24567",
+      "id": "arxiv:2612.26032",
+      "name": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.26032",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.26255",
+      "name": "JevAgent: Bringing Decision Models into Agent Systems",
+      "url": "https://arxiv.org/abs/2612.26255",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.26541",
+      "name": "ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?",
+      "url": "https://arxiv.org/abs/2612.26541",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.26760",
+      "name": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+      "url": "https://arxiv.org/abs/2612.26760",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.27067",
+      "name": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27067",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 3,
+  "new_candidate_count": 6,
   "pending_metadata_changes": 29,
   "source_fetches": {
     "successful": 103,
@@ -55,19 +79,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1526,
-    "new_candidates": 1
+    "unique_identifiers": 1527,
+    "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-17T00:30:03Z",
-    "finished_at": "2026-12-17T00:33:43Z",
+    "started_at": "2026-12-17T08:17:30Z",
+    "finished_at": "2026-12-17T08:21:10Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-17T00:34:22Z",
+      "checked_at": "2026-12-17T08:21:53Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -81,53 +105,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-17T00:28:52Z",
-      "finished_at": "2026-12-17T00:29:14Z",
+      "started_at": "2026-12-17T08:16:12Z",
+      "finished_at": "2026-12-17T08:16:42Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-17T00:29:14Z",
-      "finished_at": "2026-12-17T00:29:49Z",
+      "started_at": "2026-12-17T08:16:42Z",
+      "finished_at": "2026-12-17T08:17:17Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-17T00:29:49Z",
-      "finished_at": "2026-12-17T00:29:50Z",
+      "started_at": "2026-12-17T08:17:17Z",
+      "finished_at": "2026-12-17T08:17:17Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 1,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-17T00:29:49Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-17T00:29:50Z",
-      "finished_at": "2026-12-17T00:29:52Z",
+      "started_at": "2026-12-17T08:17:17Z",
+      "finished_at": "2026-12-17T08:17:18Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-17T00:30:03Z",
-      "finished_at": "2026-12-17T00:33:43Z",
+      "started_at": "2026-12-17T08:17:30Z",
+      "finished_at": "2026-12-17T08:21:10Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-17T00:34:22Z",
+        "checked_at": "2026-12-17T08:21:53Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -140,16 +163,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-17T00:33:43Z",
-      "finished_at": "2026-12-17T00:33:51Z",
+      "started_at": "2026-12-17T08:21:10Z",
+      "finished_at": "2026-12-17T08:21:18Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-17T00:33:51Z",
-      "finished_at": "2026-12-17T00:34:11Z",
+      "started_at": "2026-12-17T08:21:18Z",
+      "finished_at": "2026-12-17T08:21:40Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -162,18 +185,17 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "e344929b0701408a95c7f6abce16fe05",
+    "round_id": "3a03d601b9784d63ac93557112df115d",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 167,
-    "responses_received": 167,
+    "requests_reserved": 164,
+    "responses_received": 164,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 24
+      "github_candidates": 22
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -186,17 +208,13 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 24
+      "api.github.com": 22
     },
-    "provider_cooldowns": {
-      "api.github.com": "2026-12-17T00:34:40.810085+00:00"
-    },
-    "blocked_providers": [
-      "api.github.com"
-    ],
-    "ledger_sha256": "2614bdad30d0786c309e7a4f337e683c00e2b64e0ed09a9f3aeee78c899c522e",
+    "provider_cooldowns": {},
+    "blocked_providers": [],
+    "ledger_sha256": "4fb0a719b3e850aa0b81c94241240b7b14332cdba01a59d90537f370431c9a8e",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Full arXiv bibliography](papers.md) · [Methodology](methodology.md)
 
-5,348 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
+5,349 source-reviewed resources across 35 topics. Topic tags are catalog annotations from the editorial review; a resource appears under every topic it carries. Each hub lists benchmarks, data, models, systems, learning resources, and papers together, newest papers first.
 
 | Topic | All | Benchmarks | Datasets | Models | Systems | Learning resources | Papers | Newest reviewed paper |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -19,7 +19,7 @@
 | [Safety & security](topics/safety-security.md) | 559 | 48 | 13 | 9 | 210 | 3 | 276 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) · 2026-11-04 |
 | [Efficiency](topics/efficiency.md) | 554 | 16 | 1 | 45 | 274 | 1 | 217 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |
 | [Reinforcement learning](topics/reinforcement-learning.md) | 477 | 9 | 10 | 111 | 80 | 1 | 266 | [JHiMA-WebRL: A Joint Hierarchical Multi-Agent Reinforcement Learning Framework for Long-Horizon Web Tasks](https://arxiv.org/abs/2611.05263) · 2026-11-03 |
-| [Sandboxes](topics/sandbox.md) | 382 | 32 | 1 | · | 277 | 3 | 69 | [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) · 2026-11-02 |
+| [Sandboxes](topics/sandbox.md) | 383 | 32 | 1 | · | 278 | 3 | 69 | [WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/abs/2611.03634) · 2026-11-02 |
 | [Memory](topics/memory.md) | 356 | 4 | 4 | 6 | 127 | 2 | 213 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) · 2026-11-04 |
 | [Human in the loop](topics/human-in-the-loop.md) | 355 | 5 | 3 | 2 | 237 | 1 | 107 | [iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents](https://arxiv.org/abs/2610.34735) · 2026-10-26 |
 | [Action prediction](topics/action-prediction.md) | 309 | 9 | 15 | 173 | 53 | · | 59 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) · 2026-11-04 |

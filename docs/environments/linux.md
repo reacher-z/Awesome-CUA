@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-550 source-reviewed resources tagged `linux`. Curated metadata; unknown facts are shown as —.
+551 source-reviewed resources tagged `linux`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (25)](#benchmarks) · [Datasets (26)](#datasets) · [Models (21)](#models) · [Agents (77)](#agents) · [Frameworks (111)](#frameworks) · [Tools (198)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (4)](#products) · [Learning resources (4)](#learning-resources) · [Papers (25)](#papers)
+**Contents:** [Benchmarks (25)](#benchmarks) · [Datasets (26)](#datasets) · [Models (21)](#models) · [Agents (77)](#agents) · [Frameworks (111)](#frameworks) · [Tools (198)](#tools) · [Infrastructure (60)](#infrastructure) · [Products (4)](#products) · [Learning resources (4)](#learning-resources) · [Papers (25)](#papers)
 
 ## Benchmarks
 
@@ -503,6 +503,7 @@
 | [agent-workspace-linux](https://github.com/agent-sh/agent-workspace-linux) | desktop, linux, web | — | code MIT | A Linux workspace gives an agent a private desktop and browser controlled through MCP. It supports screen capture and input actions, with a viewer for watching and stopping the agent. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/agent-sh/agent-workspace-linux/HEAD/README.md) |
 | [agentd](https://github.com/agentsea/agentd) | desktop, linux, web | — | code MIT | AgentD exposes a desktop session through an HTTP API for screenshots, mouse and keyboard actions, browser opening, and session recording. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/agentsea/agentd/HEAD/README.md) |
 | [AriaOS](https://github.com/jeremie225ci/ariaos) | desktop, linux | — | — | AriaOS provisions a dedicated virtual machine desktop where computer-use agents operate GUI apps, terminals, and voice interactions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/jeremie225ci/ariaos/HEAD/README.md) |
+| [BlinkVM](https://github.com/blink-new/blinkvm) | desktop, linux | — | code AGPL-3.0 | BlinkVM runs Linux microVM sandboxes for AI agents with an E2B-compatible API, pause/resume and snapshots, plus a desktop template with Xfce, xdotool, scrot and noVNC for computer use. | [✓ 2026‑12‑17](https://blinkvm.dev/docs/sandboxes/templates/gallery.md) |
 | [Boxcar](https://github.com/Status-Labs/boxcar) | desktop, windows, linux | — | code MIT | Boxcar provisions disposable Windows 11 and Ubuntu desktop virtual-machine sandboxes for LLM computer-use agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Status-Labs/boxcar/HEAD/README.md) |
 | [BrowserOS / BrowserOS neo](https://github.com/browseros-ai/BrowserOS) | web, desktop, windows, macos, linux | — | code AGPL-3.0 | Chromium-based browser implementations for external agent control and built-in assistant workflows, with session visibility and replay facilities. | [✓ 2026‑10‑17](https://raw.githubusercontent.com/browseros-ai/BrowserOS/HEAD/README.md) |
 | [Browserplane](https://github.com/mathisarends/browserplane) | web, desktop, linux | — | — | Reference control plane for scaling remote Chromium browsers with a Postgres-backed session broker and live WebSocket tab mirroring. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mathisarends/browserplane/main/README.md) |

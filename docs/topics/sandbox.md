@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-382 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
+383 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (63)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (101)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (63)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (102)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
 
 ## Benchmarks
 
@@ -252,6 +252,7 @@ All entries in this section: cross-platform, web.
 | [AriaOS](https://github.com/jeremie225ci/ariaos) | desktop, linux | — | — | AriaOS provisions a dedicated virtual machine desktop where computer-use agents operate GUI apps, terminals, and voice interactions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/jeremie225ci/ariaos/HEAD/README.md) |
 | [ASIL Benchmark Images](https://huggingface.co/datasets/sharryXR/asil-benchmark-images) | unspecified | [2608.26991](https://arxiv.org/abs/2608.26991) (2026) | data apache-2.0 | Prebuilt Singularity/Apptainer runtime images for reproducing the ASIL agent benchmark, supplied with versioned manifests and checksums. | [✓ 2026‑11‑09](https://huggingface.co/api/datasets/sharryXR/asil-benchmark-images) |
 | [AutoWechat](https://github.com/Acrab-Agentic-Labs/AppSim-Wechat-V2) | android | [2609.07712](https://arxiv.org/abs/2609.07712) (2026) | — | A simulated WeChat Android app from the AppSim-Bench suite, with chat lists, group chats, contacts and Moments posts backed by local JSON data for AI automation tests. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/Acrab-Agentic-Labs/AppSim-Wechat-V2/a5018e355d64843d8ae9fe78b4817091bd5d94bc/README.md) |
+| [BlinkVM](https://github.com/blink-new/blinkvm) | desktop, linux | — | code AGPL-3.0 | BlinkVM runs Linux microVM sandboxes for AI agents with an E2B-compatible API, pause/resume and snapshots, plus a desktop template with Xfce, xdotool, scrot and noVNC for computer use. | [✓ 2026‑12‑17](https://blinkvm.dev/docs/sandboxes/templates/gallery.md) |
 | [Boxcar](https://github.com/Status-Labs/boxcar) | desktop, windows, linux | — | code MIT | Boxcar provisions disposable Windows 11 and Ubuntu desktop virtual-machine sandboxes for LLM computer-use agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Status-Labs/boxcar/HEAD/README.md) |
 | [Browser Run](https://developers.cloudflare.com/browser-run) | web | — | — | Browser Run hosts headless Chrome sessions for browser automation and agent browsing, with Playwright, Puppeteer, CDP and MCP integration options. | [✓ 2026‑11‑09](https://developers.cloudflare.com/browser-run) |
 | [Browser Use macOS Harness](https://github.com/browser-use/macos-harness) | desktop, macos | — | code MIT | Official Browser Use harness for provisioning and driving isolated macOS virtual machines and desktop sessions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/browser-use/macos-harness/main/README.md) |

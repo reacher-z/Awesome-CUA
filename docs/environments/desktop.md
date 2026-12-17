@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-1,832 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
+1,833 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (227)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (78)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
+**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (227)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (79)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
 
 ## Benchmarks
 
@@ -1514,6 +1514,7 @@
 | [AgentDesk](https://github.com/agentsea/agentdesk) | desktop | — | code MIT | Desktop environments that AI agents control programmatically, run locally with Docker or remotely on Kubernetes, built on the agentd REST daemon and offering a coordinate-grid overlay for LMM input. | [✓ 2026‑10‑16](https://raw.githubusercontent.com/agentsea/agentdesk/HEAD/README.md) |
 | [AIOS](https://github.com/agiresearch/AIOS) | desktop | — | — | AIOS is an agent operating system whose computer-use architecture provides a virtual machine controller and MCP server for agents interacting with graphical computer environments. | [✓ 2026‑11‑06](https://raw.githubusercontent.com/agiresearch/AIOS/292d98f78c835499df18cdb6de6325bba1895862/README.md) |
 | [AriaOS](https://github.com/jeremie225ci/ariaos) | desktop, linux | — | — | AriaOS provisions a dedicated virtual machine desktop where computer-use agents operate GUI apps, terminals, and voice interactions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/jeremie225ci/ariaos/HEAD/README.md) |
+| [BlinkVM](https://github.com/blink-new/blinkvm) | desktop, linux | — | code AGPL-3.0 | BlinkVM runs Linux microVM sandboxes for AI agents with an E2B-compatible API, pause/resume and snapshots, plus a desktop template with Xfce, xdotool, scrot and noVNC for computer use. | [✓ 2026‑12‑17](https://blinkvm.dev/docs/sandboxes/templates/gallery.md) |
 | [Boxcar](https://github.com/Status-Labs/boxcar) | desktop, windows, linux | — | code MIT | Boxcar provisions disposable Windows 11 and Ubuntu desktop virtual-machine sandboxes for LLM computer-use agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Status-Labs/boxcar/HEAD/README.md) |
 | [Browser Use macOS Harness](https://github.com/browser-use/macos-harness) | desktop, macos | — | code MIT | Official Browser Use harness for provisioning and driving isolated macOS virtual machines and desktop sessions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/browser-use/macos-harness/main/README.md) |
 | [BrowserOS / BrowserOS neo](https://github.com/browseros-ai/BrowserOS) | web, desktop, windows, macos, linux | — | code AGPL-3.0 | Chromium-based browser implementations for external agent control and built-in assistant workflows, with session visibility and replay facilities. | [✓ 2026‑10‑17](https://raw.githubusercontent.com/browseros-ai/BrowserOS/HEAD/README.md) |

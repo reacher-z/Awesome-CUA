@@ -201809,5 +201809,28 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "BlinkVM",
+    "url": "https://github.com/blink-new/blinkvm",
+    "kind": "infrastructure",
+    "scope": "adjacent",
+    "environments": [
+      "desktop",
+      "linux"
+    ],
+    "topics": [
+      "sandbox"
+    ],
+    "summary": "BlinkVM runs Linux microVM sandboxes for AI agents with an E2B-compatible API, pause/resume and snapshots, plus a desktop template with Xfce, xdotool, scrot and noVNC for computer use.",
+    "verify_terms": [
+      "xdotool"
+    ],
+    "evidence_urls": [
+      "https://blinkvm.dev/docs/sandboxes/templates/gallery.md"
+    ],
+    "editorial_reviewed": true,
+    "reviewed_at": "2026-12-17T23:40:00Z",
+    "reviewed_sha256": "ee715f947af7877dbc88ec5c62d8c9312fe868222ba8378d2564d568ed5db9e4"
   }
 ]

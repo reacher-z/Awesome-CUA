@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-18T08:15:41Z",
+  "id": "scan:2026-12-18T16:13:42Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-18T08:15:41Z",
-  "finished_at": "2026-12-18T08:21:14Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50255088841",
+  "started_at": "2026-12-18T16:13:42Z",
+  "finished_at": "2026-12-18T16:19:41Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50335360424",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,13 +14,13 @@
     ]
   },
   "before": {
-    "resources": 6774,
-    "bibliographic_records": 3091,
-    "arxiv_archive_records": 4399,
+    "resources": 6781,
+    "bibliographic_records": 3098,
+    "arxiv_archive_records": 4406,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3630,
-    "candidates": 10116
+    "candidates": 10123
   },
   "after": {
     "resources": 6781,
@@ -31,51 +31,8 @@
     "curated_resources": 3630,
     "candidates": 10123
   },
-  "new_papers": [
-    {
-      "id": "arxiv:2612.17885",
-      "name": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
-      "url": "https://arxiv.org/abs/2612.17885",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.27884",
-      "name": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
-      "url": "https://arxiv.org/abs/2612.27884",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.28044",
-      "name": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "url": "https://arxiv.org/abs/2612.28044",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.28647",
-      "name": "Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding",
-      "url": "https://arxiv.org/abs/2612.28647",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.28658",
-      "name": "Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution",
-      "url": "https://arxiv.org/abs/2612.28658",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.28703",
-      "name": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
-      "url": "https://arxiv.org/abs/2612.28703",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.28910",
-      "name": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
-      "url": "https://arxiv.org/abs/2612.28910",
-      "review_status": "metadata_verified"
-    }
-  ],
-  "new_candidate_count": 7,
+  "new_papers": [],
+  "new_candidate_count": 0,
   "pending_metadata_changes": 29,
   "source_fetches": {
     "successful": 103,
@@ -85,19 +42,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1527,
-    "new_candidates": 1
+    "unique_identifiers": 1530,
+    "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-18T08:16:45Z",
-    "finished_at": "2026-12-18T08:20:26Z",
+    "started_at": "2026-12-18T16:15:19Z",
+    "finished_at": "2026-12-18T16:18:59Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-18T08:21:13Z",
+      "checked_at": "2026-12-18T16:19:40Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -111,24 +68,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-18T08:15:42Z",
-      "finished_at": "2026-12-18T08:15:59Z",
+      "started_at": "2026-12-18T16:13:43Z",
+      "finished_at": "2026-12-18T16:14:28Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-18T08:15:59Z",
-      "finished_at": "2026-12-18T08:16:32Z",
+      "started_at": "2026-12-18T16:14:28Z",
+      "finished_at": "2026-12-18T16:15:07Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-18T08:16:32Z",
-      "finished_at": "2026-12-18T08:16:32Z",
+      "started_at": "2026-12-18T16:15:07Z",
+      "finished_at": "2026-12-18T16:15:07Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -140,23 +97,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-18T08:16:32Z",
-      "finished_at": "2026-12-18T08:16:33Z",
+      "started_at": "2026-12-18T16:15:07Z",
+      "finished_at": "2026-12-18T16:15:08Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-18T08:16:45Z",
-      "finished_at": "2026-12-18T08:20:26Z",
+      "started_at": "2026-12-18T16:15:19Z",
+      "finished_at": "2026-12-18T16:18:59Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-18T08:21:13Z",
+        "checked_at": "2026-12-18T16:19:40Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -169,16 +126,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-18T08:20:26Z",
-      "finished_at": "2026-12-18T08:20:34Z",
+      "started_at": "2026-12-18T16:18:59Z",
+      "finished_at": "2026-12-18T16:19:07Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-18T08:20:34Z",
-      "finished_at": "2026-12-18T08:20:59Z",
+      "started_at": "2026-12-18T16:19:07Z",
+      "finished_at": "2026-12-18T16:19:28Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -191,17 +148,16 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "b2620a7a2f484496ab2fadbd6eeed780",
+    "round_id": "135d242f1c0f419bb14e055dcbe21ef5",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 162,
-    "responses_received": 162,
+    "requests_reserved": 164,
+    "responses_received": 164,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "harvest": 1,
-      "github_candidates": 20
+      "github_candidates": 23
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -214,13 +170,13 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 3,
+      "export.arxiv.org": 2,
       "arxiv.org": 2,
-      "api.github.com": 20
+      "api.github.com": 23
     },
     "provider_cooldowns": {},
     "blocked_providers": [],
-    "ledger_sha256": "de85577408a9b2921a636b500995e784d093d0cf37007664141431671620aa97",
+    "ledger_sha256": "30338fa717eced50a7ff84a5b70e4572cb505afea7664844f5b8f23b4c2a5d9a",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

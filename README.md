@@ -69,7 +69,7 @@ python3 scripts/catalog.py get arxiv:2404.07972 --related --json
 
 **5,348 curated resources** · **1,718 reviewed papers and surveys** · **104 discovery documents**
 
-Evidence through `2026-12-17T08:17:17Z`. **1,426 records awaiting review** have verified bibliographic metadata, and **233 discovered candidates** await resolution. 2,052 candidates have an out-of-scope review. 1,308 scope exclusions retain their original metadata in the archive.
+Evidence through `2026-12-18T08:16:32Z`. **1,433 records awaiting review** have verified bibliographic metadata, and **233 discovered candidates** await resolution. 2,052 candidates have an out-of-scope review. 1,308 scope exclusions retain their original metadata in the archive.
 
 <!-- STATS:END -->
 
@@ -79,7 +79,7 @@ Evidence through `2026-12-17T08:17:17Z`. **1,426 records awaiting review** have 
 | Browse                                           | What you find                                                 | Entries |
 | ------------------------------------------------ | ------------------------------------------------------------- | ------: |
 | [Research by topic](docs/topics.md)              | Reviewed papers grouped by topic                              |   1,681 |
-| [Full bibliography](docs/papers.md)              | All paper and survey records, including those awaiting review |   3,144 |
+| [Full bibliography](docs/papers.md)              | All paper and survey records, including those awaiting review |   3,151 |
 | [Surveys](docs/surveys.md)                       | Surveys of computer-use agent research                        |      37 |
 | [Learning resources](docs/learning.md)           | Courses and tutorials                                         |      38 |
 | [Datasets](docs/datasets.md)                     | Training and evaluation data for GUI agents                   |     278 |

@@ -180,7 +180,8 @@ def replay_receipts(state, raw_dir, *, receipt_ids=None):
             if query['kind'] == 'existing':
                 if row['full_name'].casefold() != parts.path.removeprefix('/repos/').casefold():
                     raise ValueError('Direct response identifies a different repository')
-            elif (query['topic'] not in row['topics'] or not query['created_after'] <= row['created_at'][:10] <= query['created_before']):
+            elif ((query['topic'] in scan.TOPIC_COHORTS and query['topic'] not in row['topics'])
+                    or not query['created_after'] <= row['created_at'][:10] <= query['created_before']):
                 raise ValueError('Primary metadata lies outside its query cohort')
             if row['repository_id'] in accepted:
                 raise ValueError('Duplicate numeric repository ID in one response')

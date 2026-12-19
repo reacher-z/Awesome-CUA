@@ -129,6 +129,19 @@ class CandidateTopicExpansionTests(unittest.TestCase):
         )
         scan.validate_state(expanded)
 
+    def test_phrase_cohort_row_without_a_github_topic_replays_for_export(self):
+        # Phrase cohorts match README/description text, so the row need not carry the cohort as a topic.
+        state, run = self.execute([response(page([repo(
+            73, 'storytold/photocraft', topics=[],
+            description='A clean-room reimplementation of PhotoCraft',
+        )]))], topics=['phrase-clean-room-reimplementation'])
+        self.assertEqual(run['accepted_metadata_rows'], 1)
+        body, _ = export_candidates.build_candidate_export(
+            export_candidates.encoded(state), self.output / 'raw',
+            b'{"id":"github:example/active"}\n',
+        )
+        self.assertIn(b'storytold/photocraft', body)
+
     def test_fresh_checkout_can_stage_expansion_without_old_raw_or_new_gets(self):
         current = self.historical_gaps_and_frontier()
         ledger = export_candidates.encoded(current)

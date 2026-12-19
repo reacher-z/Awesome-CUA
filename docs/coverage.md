@@ -5,7 +5,7 @@ Evidence snapshot through **2026-12-19T08:15:05Z**. Generated from committed sou
 - 5,348 curated resources. Another 1,434 records await review with bibliographic metadata only; the active catalog file holds 6,782 records in all.
 - 3,152 paper and survey records, including 3,099 arXiv identities and 53 publisher-only identities.
 - 4,407 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 10,126 discovery identifiers; 235 remain unresolved. Reviewed decisions include 507 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 10,129 discovery identifiers; 238 remain unresolved. Reviewed decisions include 507 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -60,7 +60,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [Awesome GUI Agent Safety](https://github.com/Autonomous-Agent-Team/Awesome-GUI-Agent-Safety) | 72 | 47 | 43 | 9 | 13 | 3 | 0 | OK · 2026-12-19 |
 | [Awesome GUI Agent Memory](https://github.com/kqcoxn/Awesome-GUI-Agent-Memory) | 57 | 52 | 50 | 1 | 4 | 0 | 0 | OK · 2026-12-19 |
 | [ChenVoid Awesome GUI Agent](https://github.com/ChenVoid/Awesome-GUI-Agent) | 215 | 147 | 145 | 32 | 34 | 2 | 0 | OK · 2026-12-19 |
-| [Awesome Computer Use — philfung](https://github.com/philfung/awesome-computer-use) | 56 | 29 | 29 | 0 | 10 | 0 | 17 | OK · 2026-12-19 |
+| [Awesome Computer Use — philfung](https://github.com/philfung/awesome-computer-use) | 59 | 29 | 29 | 0 | 10 | 0 | 20 | OK · 2026-12-19 |
 | [Fara — first-party releases](https://github.com/microsoft/fara) | 18 | 5 | 5 | 0 | 13 | 0 | 0 | OK · 2026-12-19 |
 | [UI-Venus — first-party releases](https://github.com/inclusionAI/UI-Venus) | 9 | 4 | 4 | 0 | 5 | 0 | 0 | OK · 2026-12-19 |
 | [OpenGVLab ScaleCUA — first-party releases](https://github.com/OpenGVLab/ScaleCUA) | 15 | 11 | 11 | 0 | 3 | 1 | 0 | OK · 2026-12-19 |
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-19T08:15:04Z; **32/32** query windows succeeded. 1,531 distinct identifiers; 1 new to the candidate queue.
+Latest pass: 2026-12-19T16:13:11Z; **32/32** query windows succeeded. 1,531 distinct identifiers; 0 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

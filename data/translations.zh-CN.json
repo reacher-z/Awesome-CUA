@@ -16042,5 +16042,8 @@
   },
   "github:openlair/openskill": {
     "summary": "面向开放世界智能体自我进化的框架，通过检索公开文档与验证锚点，在隔离 Docker 沙盒中自动构建可复用的 SKILL.md 技能与确定性 pytest 虚拟验证器。"
+  },
+  "url:a3fde46d355d17fa678e": {
+    "summary": "Cloudbrowser 为 AI agent 提供可持久化的云端 Chrome，可通过 CDP 自动化、跨暂停和恢复保留配置、分叉为隔离副本，并观看实时桌面。"
   }
 }

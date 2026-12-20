@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-20T00:31:42Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-20T16:20:03Z**. Generated from committed source receipts.
 
-- 5,348 curated resources. Another 1,435 records await review with bibliographic metadata only; the active catalog file holds 6,783 records in all.
-- 3,153 paper and survey records, including 3,100 arXiv identities and 53 publisher-only identities.
-- 4,408 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 10,132 discovery identifiers; 240 remain unresolved. Reviewed decisions include 507 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,348 curated resources. Another 1,438 records await review with bibliographic metadata only; the active catalog file holds 6,786 records in all.
+- 3,156 paper and survey records, including 3,103 arXiv identities and 53 publisher-only identities.
+- 4,411 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 10,135 discovery identifiers; 240 remain unresolved. Reviewed decisions include 507 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-20T08:15:28Z; **32/32** query windows succeeded. 1,531 distinct identifiers; 0 new to the candidate queue.
+Latest pass: 2026-12-20T16:20:02Z; **32/32** query windows succeeded. 1,531 distinct identifiers; 3 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

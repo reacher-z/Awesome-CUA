@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,631; 879 ⭐) · [2025](#2025) (739; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,633; 879 ⭐) · [2025](#2025) (740; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -125,6 +125,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-29 | [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](https://arxiv.org/abs/2611.39728) | metadata |  |
 | 2026-11-29 | [Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](https://arxiv.org/abs/2611.39246) | metadata |  |
 | 2026-11-29 | [A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents](https://arxiv.org/abs/2611.39550) | metadata |  |
+| 2026-11-28 | [WorldSmith: Unified Agentic 3D and 4D Content Creation](https://arxiv.org/abs/2611.38609) | metadata |  |
 | 2026-11-28 | [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://arxiv.org/abs/2611.38866) | metadata |  |
 | 2026-11-28 | [Mining and Simulating Engineer Workflows for Agentic CAD Modeling](https://arxiv.org/abs/2611.38444) | metadata |  |
 | 2026-11-28 | [GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations](https://arxiv.org/abs/2611.38462) | metadata |  |
@@ -167,6 +168,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-11-22 | [Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection](https://arxiv.org/abs/2611.29268) | metadata |  |
 | 2026-11-21 | [Open Vision Banana: An Open Framework for Unified Visual Perception through Generation in RGB Space](https://arxiv.org/abs/2611.28489) | metadata |  |
 | 2026-11-21 | [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947) | metadata |  |
+| 2026-11-21 | [3DCodeFactory: Scaling Training Data for 3D Code Agents](https://arxiv.org/abs/2611.28783) | metadata |  |
 | 2026-11-20 | [ROSWORLD: When Digital Task Competence Meets Physical Execution](https://arxiv.org/abs/2611.27467) | metadata |  |
 | 2026-11-20 | [From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment](https://arxiv.org/abs/2611.28197) | metadata |  |
 | 2026-11-20 | [DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models](https://arxiv.org/abs/2611.28265) | metadata |  |
@@ -2183,6 +2185,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2025-05-16 | [InfantAgent-Next: A Multimodal Generalist Agent for Automated Computer Interaction](https://arxiv.org/abs/2505.10887) | ⭐ reviewed | [planning](topics/planning.md), [tool-integration](topics/tool-integration.md) |
 | 2025-05-16 | [Group-in-Group Policy Optimization for LLM Agent Training](https://arxiv.org/abs/2505.10978) | ⭐ reviewed | [reinforcement-learning](topics/reinforcement-learning.md), [reward-models](topics/reward-models.md) |
 | 2025-05-16 | [Creating General User Models from Computer Use](https://arxiv.org/abs/2505.10831) | ⭐ reviewed | [cross-app](topics/cross-app.md), [human-in-the-loop](topics/human-in-the-loop.md), [memory](topics/memory.md) |
+| 2025-05-16 | [Attend to Not Attended: Structure-then-Detail Token Merging for Post-training DiT Acceleration](https://arxiv.org/abs/2505.11707) | metadata |  |
 | 2025-05-16 | [A Survey on the Safety and Security Threats of Computer-Using Agents: JARVIS or Ultron?](https://arxiv.org/abs/2505.10924) | ⭐ reviewed | [safety-security](topics/safety-security.md), [survey](topics/survey.md) |
 | 2025-05-15 | [LLM-Explorer: Towards Efficient and Affordable LLM-based Exploration for Mobile Apps](https://arxiv.org/abs/2505.10593) | ⭐ reviewed | [efficiency](topics/efficiency.md), [mobile-navigation](topics/mobile-navigation.md) |
 | 2025-05-15 | [Characterizing Unintended Consequences in Human-GUI Agent Collaboration for Web Browsing](https://arxiv.org/abs/2505.09875) | ⭐ reviewed | [evaluation](topics/evaluation.md), [human-in-the-loop](topics/human-in-the-loop.md), [safety-security](topics/safety-security.md) |

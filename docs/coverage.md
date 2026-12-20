@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-20T00:31:40Z; **32/32** query windows succeeded. 1,531 distinct identifiers; 1 new to the candidate queue.
+Latest pass: 2026-12-20T08:15:28Z; **32/32** query windows succeeded. 1,531 distinct identifiers; 0 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

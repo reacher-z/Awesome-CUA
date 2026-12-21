@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,634; 879 ⭐) · [2025](#2025) (740; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,642; 879 ⭐) · [2025](#2025) (740; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -13,7 +13,12 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 
 | Date | Paper | Review | Topics |
 | --- | --- | --- | --- |
+| 2026-12-18 | [Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment](https://arxiv.org/abs/2612.31173) | metadata |  |
+| 2026-12-18 | [OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World](https://arxiv.org/abs/2612.29976) | metadata |  |
+| 2026-12-18 | [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) | metadata |  |
+| 2026-12-17 | [Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training](https://arxiv.org/abs/2612.29491) | metadata |  |
 | 2026-12-17 | [NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents](https://arxiv.org/abs/2612.27884) | metadata |  |
+| 2026-12-17 | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645) | metadata |  |
 | 2026-12-17 | [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](https://arxiv.org/abs/2612.28703) | metadata |  |
 | 2026-12-17 | [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://arxiv.org/abs/2612.28647) | metadata |  |
 | 2026-12-17 | [GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation](https://arxiv.org/abs/2612.28910) | metadata |  |
@@ -60,6 +65,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-09 | [AgenticVBench Pro: Can AI Agents Deliver Real Post-Production Jobs in Professional Apps?](https://arxiv.org/abs/2612.14340) | metadata |  |
 | 2026-12-09 | [A2SI: Designing Agent-to-Software Interfaces](https://arxiv.org/abs/2612.14773) | metadata |  |
 | 2026-12-08 | [WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents](https://arxiv.org/abs/2612.13085) | metadata |  |
+| 2026-12-08 | [Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation](https://arxiv.org/abs/2612.12633) | metadata |  |
 | 2026-12-08 | [IntentSum: User Intent Summarization from GUI Trajectories with Lightweight Text Models](https://arxiv.org/abs/2612.13160) | metadata |  |
 | 2026-12-07 | [When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents](https://arxiv.org/abs/2612.12163) | metadata |  |
 | 2026-12-07 | [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](https://arxiv.org/abs/2612.11614) | metadata |  |
@@ -91,6 +97,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-03 | [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](https://arxiv.org/abs/2612.05164) | metadata |  |
 | 2026-12-03 | [FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](https://arxiv.org/abs/2612.05094) | metadata |  |
 | 2026-12-03 | [FireAnt: Efficient on-device agentic phone control](https://arxiv.org/abs/2612.06285) | metadata |  |
+| 2026-12-03 | [Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](https://arxiv.org/abs/2612.05648) | metadata |  |
 | 2026-12-03 | [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/abs/2612.06015) | metadata |  |
 | 2026-12-02 | [Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation](https://arxiv.org/abs/2612.04126) | metadata |  |
 | 2026-12-02 | [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](https://arxiv.org/abs/2612.04217) | metadata |  |
@@ -104,6 +111,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-01 | [Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models](https://arxiv.org/abs/2612.02142) | metadata |  |
 | 2026-12-01 | [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456) | metadata |  |
 | 2026-12-01 | [HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation](https://arxiv.org/abs/2612.00870) | metadata |  |
+| 2026-12-01 | [HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://arxiv.org/abs/2612.01281) | metadata |  |
 | 2026-12-01 | [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) | metadata |  |
 | 2026-12-01 | [Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents](https://arxiv.org/abs/2612.02758) | metadata |  |
 | 2026-12-01 | [Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors](https://arxiv.org/abs/2612.02439) | metadata |  |

@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-21T00:36:16Z",
+  "id": "scan:2026-12-21T08:19:06Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-21T00:36:16Z",
-  "finished_at": "2026-12-21T00:42:07Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50701884158",
+  "started_at": "2026-12-21T08:19:06Z",
+  "finished_at": "2026-12-21T08:24:39Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50758825360",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6786,
-    "bibliographic_records": 3103,
-    "arxiv_archive_records": 4411,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10135
-  },
-  "after": {
     "resources": 6787,
     "bibliographic_records": 3104,
     "arxiv_archive_records": 4412,
@@ -31,15 +22,66 @@
     "curated_resources": 3630,
     "candidates": 10136
   },
+  "after": {
+    "resources": 6795,
+    "bibliographic_records": 3112,
+    "arxiv_archive_records": 4420,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10146
+  },
   "new_papers": [
     {
-      "id": "arxiv:2605.22034",
-      "name": "AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding",
-      "url": "https://arxiv.org/abs/2605.22034",
+      "id": "arxiv:2612.01281",
+      "name": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.01281",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.05648",
+      "name": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
+      "url": "https://arxiv.org/abs/2612.05648",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.12633",
+      "name": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2612.12633",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.29491",
+      "name": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "url": "https://arxiv.org/abs/2612.29491",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.29645",
+      "name": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.29976",
+      "name": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+      "url": "https://arxiv.org/abs/2612.29976",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.30130",
+      "name": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+      "url": "https://arxiv.org/abs/2612.30130",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.31173",
+      "name": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
+      "url": "https://arxiv.org/abs/2612.31173",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 1,
+  "new_candidate_count": 10,
   "pending_metadata_changes": 29,
   "source_fetches": {
     "successful": 103,
@@ -49,19 +91,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1531,
-    "new_candidates": 1
+    "unique_identifiers": 1533,
+    "new_candidates": 4
   },
   "candidate_observations": {
-    "started_at": "2026-12-21T00:37:34Z",
-    "finished_at": "2026-12-21T00:41:14Z",
+    "started_at": "2026-12-21T08:20:22Z",
+    "finished_at": "2026-12-21T08:24:02Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-21T00:42:05Z",
+      "checked_at": "2026-12-21T08:24:38Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -75,53 +117,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-21T00:36:18Z",
-      "finished_at": "2026-12-21T00:36:36Z",
+      "started_at": "2026-12-21T08:19:07Z",
+      "finished_at": "2026-12-21T08:19:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-21T00:36:36Z",
-      "finished_at": "2026-12-21T00:37:16Z",
+      "started_at": "2026-12-21T08:19:35Z",
+      "finished_at": "2026-12-21T08:20:11Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-21T00:37:16Z",
-      "finished_at": "2026-12-21T00:37:17Z",
+      "started_at": "2026-12-21T08:20:11Z",
+      "finished_at": "2026-12-21T08:20:11Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-21T00:37:16Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-21T00:37:17Z",
-      "finished_at": "2026-12-21T00:37:19Z",
+      "started_at": "2026-12-21T08:20:11Z",
+      "finished_at": "2026-12-21T08:20:12Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-21T00:37:34Z",
-      "finished_at": "2026-12-21T00:41:14Z",
+      "started_at": "2026-12-21T08:20:22Z",
+      "finished_at": "2026-12-21T08:24:02Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-21T00:42:05Z",
+        "checked_at": "2026-12-21T08:24:38Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -134,16 +175,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-21T00:41:14Z",
-      "finished_at": "2026-12-21T00:41:23Z",
+      "started_at": "2026-12-21T08:24:02Z",
+      "finished_at": "2026-12-21T08:24:09Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-21T00:41:23Z",
-      "finished_at": "2026-12-21T00:41:50Z",
+      "started_at": "2026-12-21T08:24:09Z",
+      "finished_at": "2026-12-21T08:24:28Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -156,18 +197,17 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "aac90d1461df45e5a5c5c978c7c3bf55",
+    "round_id": "caa8fcb70ec14a7095d403d6cbed7b88",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 162,
-    "responses_received": 162,
+    "requests_reserved": 166,
+    "responses_received": 166,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 19
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -180,13 +220,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 19
+      "api.github.com": 24
     },
-    "provider_cooldowns": {},
-    "blocked_providers": [],
-    "ledger_sha256": "7a47d7927e8f1018c481f439b1c97e24c256db18b6caa61bf1c699872c29bcc6",
+    "provider_cooldowns": {
+      "api.github.com": "2026-12-21T08:25:02.179148+00:00"
+    },
+    "blocked_providers": [
+      "api.github.com"
+    ],
+    "ledger_sha256": "99d1a265d9b201c8c43eda28cb6989db0be2dc1ce7f63157c3048a0eaf7c8f63",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

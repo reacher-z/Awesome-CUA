@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-21T08:19:06Z",
+  "id": "scan:2026-12-21T16:13:31Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-21T08:19:06Z",
-  "finished_at": "2026-12-21T08:24:39Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50758825360",
+  "started_at": "2026-12-21T16:13:31Z",
+  "finished_at": "2026-12-21T16:18:59Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50843193227",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6787,
-    "bibliographic_records": 3104,
-    "arxiv_archive_records": 4412,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10136
-  },
-  "after": {
     "resources": 6795,
     "bibliographic_records": 3112,
     "arxiv_archive_records": 4420,
@@ -31,57 +22,24 @@
     "curated_resources": 3630,
     "candidates": 10146
   },
+  "after": {
+    "resources": 6796,
+    "bibliographic_records": 3113,
+    "arxiv_archive_records": 4421,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10147
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.01281",
-      "name": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
-      "url": "https://arxiv.org/abs/2612.01281",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.05648",
-      "name": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
-      "url": "https://arxiv.org/abs/2612.05648",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.12633",
-      "name": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
-      "url": "https://arxiv.org/abs/2612.12633",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.29491",
-      "name": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-      "url": "https://arxiv.org/abs/2612.29491",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.29645",
-      "name": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.29976",
-      "name": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
-      "url": "https://arxiv.org/abs/2612.29976",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.30130",
-      "name": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
-      "url": "https://arxiv.org/abs/2612.30130",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.31173",
-      "name": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment",
-      "url": "https://arxiv.org/abs/2612.31173",
+      "id": "arxiv:2612.31328",
+      "name": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://arxiv.org/abs/2612.31328",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 10,
+  "new_candidate_count": 1,
   "pending_metadata_changes": 29,
   "source_fetches": {
     "successful": 103,
@@ -92,18 +50,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1533,
-    "new_candidates": 4
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-21T08:20:22Z",
-    "finished_at": "2026-12-21T08:24:02Z",
+    "started_at": "2026-12-21T16:14:53Z",
+    "finished_at": "2026-12-21T16:18:30Z",
     "ok": false,
-    "deferred": true,
-    "error": "Stage exceeded 220 seconds; last verified records retained.",
+    "exit_code": 1,
+    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-21T08:24:38Z",
+      "checked_at": "2026-12-21T16:18:58Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -117,24 +75,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-21T08:19:07Z",
-      "finished_at": "2026-12-21T08:19:35Z",
+      "started_at": "2026-12-21T16:13:32Z",
+      "finished_at": "2026-12-21T16:14:08Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-21T08:19:35Z",
-      "finished_at": "2026-12-21T08:20:11Z",
+      "started_at": "2026-12-21T16:14:08Z",
+      "finished_at": "2026-12-21T16:14:43Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-21T08:20:11Z",
-      "finished_at": "2026-12-21T08:20:11Z",
+      "started_at": "2026-12-21T16:14:43Z",
+      "finished_at": "2026-12-21T16:14:43Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -146,23 +104,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-21T08:20:11Z",
-      "finished_at": "2026-12-21T08:20:12Z",
+      "started_at": "2026-12-21T16:14:43Z",
+      "finished_at": "2026-12-21T16:14:44Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-21T08:20:22Z",
-      "finished_at": "2026-12-21T08:24:02Z",
+      "started_at": "2026-12-21T16:14:53Z",
+      "finished_at": "2026-12-21T16:18:30Z",
       "ok": false,
-      "deferred": true,
-      "error": "Stage exceeded 220 seconds; last verified records retained.",
+      "exit_code": 1,
+      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-21T08:24:38Z",
+        "checked_at": "2026-12-21T16:18:58Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -175,29 +133,29 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-21T08:24:02Z",
-      "finished_at": "2026-12-21T08:24:09Z",
+      "started_at": "2026-12-21T16:18:30Z",
+      "finished_at": "2026-12-21T16:18:35Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-21T08:24:09Z",
-      "finished_at": "2026-12-21T08:24:28Z",
+      "started_at": "2026-12-21T16:18:35Z",
+      "finished_at": "2026-12-21T16:18:49Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
+    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
   ],
   "rate_limit_only": false,
-  "network_deferred_only": true,
+  "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "caa8fcb70ec14a7095d403d6cbed7b88",
+    "round_id": "79c6ebebee584830a27dd16bfc9c1b89",
     "max_requests": 180,
     "max_seconds": 360,
     "requests_reserved": 166,
@@ -225,12 +183,12 @@
       "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-21T08:25:02.179148+00:00"
+      "api.github.com": "2026-12-21T16:19:10.479072+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "99d1a265d9b201c8c43eda28cb6989db0be2dc1ce7f63157c3048a0eaf7c8f63",
+    "ledger_sha256": "b8136d3a1b3c94e1447e4dc55dae0aa033a12f83b86b6eea0167b853fc54d350",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-21T16:13:31Z",
+  "id": "scan:2026-12-22T00:30:06Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-21T16:13:31Z",
-  "finished_at": "2026-12-21T16:18:59Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50843193227",
+  "started_at": "2026-12-22T00:30:06Z",
+  "finished_at": "2026-12-22T00:36:01Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50935505199",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6795,
-    "bibliographic_records": 3112,
-    "arxiv_archive_records": 4420,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10146
-  },
-  "after": {
     "resources": 6796,
     "bibliographic_records": 3113,
     "arxiv_archive_records": 4421,
@@ -31,16 +22,25 @@
     "curated_resources": 3630,
     "candidates": 10147
   },
+  "after": {
+    "resources": 6797,
+    "bibliographic_records": 3114,
+    "arxiv_archive_records": 4422,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10150
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.31328",
-      "name": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "url": "https://arxiv.org/abs/2612.31328",
+      "id": "arxiv:2612.28897",
+      "name": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+      "url": "https://arxiv.org/abs/2612.28897",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 1,
-  "pending_metadata_changes": 29,
+  "new_candidate_count": 3,
+  "pending_metadata_changes": 30,
   "source_fetches": {
     "successful": 103,
     "total": 103,
@@ -50,18 +50,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1533,
-    "new_candidates": 1
+    "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-21T16:14:53Z",
-    "finished_at": "2026-12-21T16:18:30Z",
+    "started_at": "2026-12-22T00:31:41Z",
+    "finished_at": "2026-12-22T00:35:21Z",
     "ok": false,
-    "exit_code": 1,
-    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+    "deferred": true,
+    "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-21T16:18:58Z",
+      "checked_at": "2026-12-22T00:35:59Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -75,52 +75,53 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-21T16:13:32Z",
-      "finished_at": "2026-12-21T16:14:08Z",
+      "started_at": "2026-12-22T00:30:07Z",
+      "finished_at": "2026-12-22T00:30:40Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-21T16:14:08Z",
-      "finished_at": "2026-12-21T16:14:43Z",
+      "started_at": "2026-12-22T00:30:40Z",
+      "finished_at": "2026-12-22T00:31:16Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-21T16:14:43Z",
-      "finished_at": "2026-12-21T16:14:43Z",
+      "started_at": "2026-12-22T00:31:16Z",
+      "finished_at": "2026-12-22T00:31:23Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": true,
-      "source_retrieved_at": "2026-12-21T00:37:16Z"
+      "cache_used": false,
+      "rate_limited": false,
+      "deferred": false
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-21T16:14:43Z",
-      "finished_at": "2026-12-21T16:14:44Z",
+      "started_at": "2026-12-22T00:31:23Z",
+      "finished_at": "2026-12-22T00:31:30Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-21T16:14:53Z",
-      "finished_at": "2026-12-21T16:18:30Z",
+      "started_at": "2026-12-22T00:31:41Z",
+      "finished_at": "2026-12-22T00:35:21Z",
       "ok": false,
-      "exit_code": 1,
-      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
+      "deferred": true,
+      "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-21T16:18:58Z",
+        "checked_at": "2026-12-22T00:35:59Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -133,37 +134,38 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-21T16:18:30Z",
-      "finished_at": "2026-12-21T16:18:35Z",
+      "started_at": "2026-12-22T00:35:21Z",
+      "finished_at": "2026-12-22T00:35:28Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-21T16:18:35Z",
-      "finished_at": "2026-12-21T16:18:49Z",
+      "started_at": "2026-12-22T00:35:28Z",
+      "finished_at": "2026-12-22T00:35:48Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
-  "network_deferred_only": false,
+  "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "79c6ebebee584830a27dd16bfc9c1b89",
+    "round_id": "05c71d8773fa4b7b8259436c85e34eb6",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 166,
-    "responses_received": 166,
+    "requests_reserved": 167,
+    "responses_received": 167,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
+      "recent_arxiv": 1,
       "harvest": 1,
       "github_candidates": 24
     },
@@ -178,17 +180,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 3,
+      "export.arxiv.org": 4,
       "arxiv.org": 2,
       "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-21T16:19:10.479072+00:00"
+      "api.github.com": "2026-12-22T00:36:19.413842+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "b8136d3a1b3c94e1447e4dc55dae0aa033a12f83b86b6eea0167b853fc54d350",
+    "ledger_sha256": "7ace130ab37ee7a4c57fb1fd1e08758dbcbd27ffc57e57d3d73dc7ca03ee9f65",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

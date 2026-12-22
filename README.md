@@ -69,7 +69,7 @@ python3 scripts/catalog.py get arxiv:2404.07972 --related --json
 
 **5,348 curated resources** · **1,718 reviewed papers and surveys** · **104 discovery documents**
 
-Evidence through `2026-12-22T08:17:13Z`. **1,462 records awaiting review** have verified bibliographic metadata, and **243 discovered candidates** await resolution. 2,052 candidates have an out-of-scope review. 1,308 scope exclusions retain their original metadata in the archive.
+Evidence through `2026-12-22T08:17:13Z`. **1,462 records awaiting review** have verified bibliographic metadata, and **245 discovered candidates** await resolution. 2,052 candidates have an out-of-scope review. 1,308 scope exclusions retain their original metadata in the archive.
 
 <!-- STATS:END -->
 

@@ -5,7 +5,7 @@
 Bibliographic records from arXiv and retained publication sources. Metadata-only entries await relevance review. Discovery includes historical references and adjacent work.
 Dates retain their recorded precision. Explicit arXiv scope exclusions are listed in the [scope-decision ledger](../data/exclusion-status.json). The [arXiv archive](../data/papers.jsonl) and [publication observations](../data/publications.jsonl) retain their separate source facts.
 
-**Years:** [2026](#2026) (1,644; 879 ⭐) · [2025](#2025) (740; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
+**Years:** [2026](#2026) (1,657; 879 ⭐) · [2025](#2025) (740; 514 ⭐) · [2024](#2024) (449; 214 ⭐) · [2023](#2023) (202; 56 ⭐) · [2022](#2022) (49; 16 ⭐) · [2021](#2021) (24; 13 ⭐) · [2020](#2020) (16; 7 ⭐) · [2019](#2019) (9; 2 ⭐) · [2018](#2018) (12; 7 ⭐) · [2017](#2017) (9; 3 ⭐) · [2016](#2016) (5; 2 ⭐) · [2015](#2015) (1; 0 ⭐) · [2013](#2013) (2; 0 ⭐) · [2010](#2010) (1; 1 ⭐) · [2009](#2009) (1; 1 ⭐) · [2007](#2007) (2; 2 ⭐) · [1991](#1991) (1; 1 ⭐)
 
 ⭐ marks papers with an editorial relevance review; their topics link to the [topic hubs](topics.md). Other rows are bibliographic metadata only.
 
@@ -13,6 +13,18 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 
 | Date | Paper | Review | Topics |
 | --- | --- | --- | --- |
+| 2026-12-21 | [Retention Over Correction? Auditing Round-Trip Filtering in Small-Budget GUI Grounding](https://arxiv.org/abs/2612.34040) | metadata |  |
+| 2026-12-21 | [RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories](https://arxiv.org/abs/2612.34082) | metadata |  |
+| 2026-12-21 | [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](https://arxiv.org/abs/2612.33947) | metadata |  |
+| 2026-12-21 | [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](https://arxiv.org/abs/2612.35149) | metadata |  |
+| 2026-12-21 | [EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience](https://arxiv.org/abs/2612.35248) | metadata |  |
+| 2026-12-21 | [DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation](https://arxiv.org/abs/2612.34342) | metadata |  |
+| 2026-12-21 | [Clicking the Past: When Screen History Misdirects Computer-Use Agents](https://arxiv.org/abs/2612.33907) | metadata |  |
+| 2026-12-20 | [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](https://arxiv.org/abs/2612.33378) | metadata |  |
+| 2026-12-20 | [Multiplexer: Shaping Web Agents as Standing Information Needs Evolve](https://arxiv.org/abs/2612.33723) | metadata |  |
+| 2026-12-19 | [The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents](https://arxiv.org/abs/2612.32538) | metadata |  |
+| 2026-12-19 | [Reframing GUI Grounding as Intent-Level Object Detection](https://arxiv.org/abs/2612.32063) | metadata |  |
+| 2026-12-19 | [DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use](https://arxiv.org/abs/2612.32416) | metadata |  |
 | 2026-12-18 | [Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment](https://arxiv.org/abs/2612.31173) | metadata |  |
 | 2026-12-18 | [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328) | metadata |  |
 | 2026-12-18 | [OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World](https://arxiv.org/abs/2612.29976) | metadata |  |
@@ -28,6 +40,7 @@ Dates retain their recorded precision. Explicit arXiv scope exclusions are liste
 | 2026-12-17 | [Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution](https://arxiv.org/abs/2612.28658) | metadata |  |
 | 2026-12-16 | [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++](https://arxiv.org/abs/2612.25782) | metadata |  |
 | 2026-12-16 | [ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?](https://arxiv.org/abs/2612.26541) | metadata |  |
+| 2026-12-16 | [NodeSnap: Pointing Priors and Element Tokens for Small Web Agents](https://arxiv.org/abs/2612.32392) | metadata |  |
 | 2026-12-16 | [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://arxiv.org/abs/2612.27067) | metadata |  |
 | 2026-12-16 | [JevAgent: Bringing Decision Models into Agent Systems](https://arxiv.org/abs/2612.26255) | metadata |  |
 | 2026-12-16 | [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](https://arxiv.org/abs/2612.26760) | metadata |  |

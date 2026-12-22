@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-22T00:30:06Z",
+  "id": "scan:2026-12-22T08:16:10Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-22T00:30:06Z",
-  "finished_at": "2026-12-22T00:36:01Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/50935505199",
+  "started_at": "2026-12-22T08:16:10Z",
+  "finished_at": "2026-12-22T08:21:14Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51008586456",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6796,
-    "bibliographic_records": 3113,
-    "arxiv_archive_records": 4421,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10147
-  },
-  "after": {
     "resources": 6797,
     "bibliographic_records": 3114,
     "arxiv_archive_records": 4422,
@@ -31,15 +22,96 @@
     "curated_resources": 3630,
     "candidates": 10150
   },
+  "after": {
+    "resources": 6810,
+    "bibliographic_records": 3127,
+    "arxiv_archive_records": 4435,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10163
+  },
   "new_papers": [
     {
-      "id": "arxiv:2612.28897",
-      "name": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
-      "url": "https://arxiv.org/abs/2612.28897",
+      "id": "arxiv:2612.32063",
+      "name": "Reframing GUI Grounding as Intent-Level Object Detection",
+      "url": "https://arxiv.org/abs/2612.32063",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.32392",
+      "name": "NodeSnap: Pointing Priors and Element Tokens for Small Web Agents",
+      "url": "https://arxiv.org/abs/2612.32392",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.32416",
+      "name": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+      "url": "https://arxiv.org/abs/2612.32416",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.32538",
+      "name": "The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents",
+      "url": "https://arxiv.org/abs/2612.32538",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.33378",
+      "name": "W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents",
+      "url": "https://arxiv.org/abs/2612.33378",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.33723",
+      "name": "Multiplexer: Shaping Web Agents as Standing Information Needs Evolve",
+      "url": "https://arxiv.org/abs/2612.33723",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.33907",
+      "name": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2612.33907",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.33947",
+      "name": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "url": "https://arxiv.org/abs/2612.33947",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.34040",
+      "name": "Retention Over Correction? Auditing Round-Trip Filtering in Small-Budget GUI Grounding",
+      "url": "https://arxiv.org/abs/2612.34040",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.34082",
+      "name": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "url": "https://arxiv.org/abs/2612.34082",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.34342",
+      "name": "DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation",
+      "url": "https://arxiv.org/abs/2612.34342",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.35149",
+      "name": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+      "url": "https://arxiv.org/abs/2612.35149",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.35248",
+      "name": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+      "url": "https://arxiv.org/abs/2612.35248",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 3,
+  "new_candidate_count": 13,
   "pending_metadata_changes": 30,
   "source_fetches": {
     "successful": 103,
@@ -50,18 +122,18 @@
     "successful": 32,
     "total": 32,
     "unique_identifiers": 1533,
-    "new_candidates": 0
+    "new_candidates": 2
   },
   "candidate_observations": {
-    "started_at": "2026-12-22T00:31:41Z",
-    "finished_at": "2026-12-22T00:35:21Z",
+    "started_at": "2026-12-22T08:17:21Z",
+    "finished_at": "2026-12-22T08:20:47Z",
     "ok": false,
-    "deferred": true,
-    "error": "Stage exceeded 220 seconds; last verified records retained.",
+    "exit_code": 1,
+    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-22T00:35:59Z",
+      "checked_at": "2026-12-22T08:21:13Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -75,53 +147,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-22T00:30:07Z",
-      "finished_at": "2026-12-22T00:30:40Z",
+      "started_at": "2026-12-22T08:16:11Z",
+      "finished_at": "2026-12-22T08:16:37Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-22T00:30:40Z",
-      "finished_at": "2026-12-22T00:31:16Z",
+      "started_at": "2026-12-22T08:16:37Z",
+      "finished_at": "2026-12-22T08:17:13Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-22T00:31:16Z",
-      "finished_at": "2026-12-22T00:31:23Z",
+      "started_at": "2026-12-22T08:17:13Z",
+      "finished_at": "2026-12-22T08:17:13Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
       "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-22T00:31:16Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-22T00:31:23Z",
-      "finished_at": "2026-12-22T00:31:30Z",
+      "started_at": "2026-12-22T08:17:13Z",
+      "finished_at": "2026-12-22T08:17:14Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-22T00:31:41Z",
-      "finished_at": "2026-12-22T00:35:21Z",
+      "started_at": "2026-12-22T08:17:21Z",
+      "finished_at": "2026-12-22T08:20:47Z",
       "ok": false,
-      "deferred": true,
-      "error": "Stage exceeded 220 seconds; last verified records retained.",
+      "exit_code": 1,
+      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-22T00:35:59Z",
+        "checked_at": "2026-12-22T08:21:13Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -134,38 +205,37 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-22T00:35:21Z",
-      "finished_at": "2026-12-22T00:35:28Z",
+      "started_at": "2026-12-22T08:20:47Z",
+      "finished_at": "2026-12-22T08:20:52Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-22T00:35:28Z",
-      "finished_at": "2026-12-22T00:35:48Z",
+      "started_at": "2026-12-22T08:20:52Z",
+      "finished_at": "2026-12-22T08:21:06Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
+    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
   ],
   "rate_limit_only": false,
-  "network_deferred_only": true,
+  "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "05c71d8773fa4b7b8259436c85e34eb6",
+    "round_id": "3bea159a61064abca94615cf77ed90b2",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 167,
-    "responses_received": 167,
+    "requests_reserved": 166,
+    "responses_received": 166,
     "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
       "github_candidates": 24
     },
@@ -180,17 +250,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 4,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
       "api.github.com": 24
     },
     "provider_cooldowns": {
-      "api.github.com": "2026-12-22T00:36:19.413842+00:00"
+      "api.github.com": "2026-12-22T08:21:30.034820+00:00"
     },
     "blocked_providers": [
       "api.github.com"
     ],
-    "ledger_sha256": "7ace130ab37ee7a4c57fb1fd1e08758dbcbd27ffc57e57d3d73dc7ca03ee9f65",
+    "ledger_sha256": "3adcf09a696b0227260d587133ba1909c386a616cd3d546a29c108ea4bb64f43",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

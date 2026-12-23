@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-23T08:16:36Z",
+  "id": "scan:2026-12-23T16:14:33Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-23T08:16:36Z",
-  "finished_at": "2026-12-23T08:22:33Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51284517208",
+  "started_at": "2026-12-23T16:14:33Z",
+  "finished_at": "2026-12-23T16:20:11Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51378776191",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,13 +14,13 @@
     ]
   },
   "before": {
-    "resources": 6813,
-    "bibliographic_records": 3130,
-    "arxiv_archive_records": 4438,
+    "resources": 6818,
+    "bibliographic_records": 3135,
+    "arxiv_archive_records": 4443,
     "excluded_records": 1308,
     "curated_papers": 1718,
     "curated_resources": 3630,
-    "candidates": 10173
+    "candidates": 10184
   },
   "after": {
     "resources": 6818,
@@ -31,39 +31,8 @@
     "curated_resources": 3630,
     "candidates": 10184
   },
-  "new_papers": [
-    {
-      "id": "arxiv:2612.35428",
-      "name": "Intellect-4",
-      "url": "https://arxiv.org/abs/2612.35428",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.35593",
-      "name": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "url": "https://arxiv.org/abs/2612.35593",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.36465",
-      "name": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
-      "url": "https://arxiv.org/abs/2612.36465",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.36607",
-      "name": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
-      "url": "https://arxiv.org/abs/2612.36607",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.37049",
-      "name": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
-      "url": "https://arxiv.org/abs/2612.37049",
-      "review_status": "metadata_verified"
-    }
-  ],
-  "new_candidate_count": 11,
+  "new_papers": [],
+  "new_candidate_count": 0,
   "pending_metadata_changes": 31,
   "source_fetches": {
     "successful": 103,
@@ -77,15 +46,15 @@
     "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-23T08:18:11Z",
-    "finished_at": "2026-12-23T08:21:51Z",
+    "started_at": "2026-12-23T16:15:40Z",
+    "finished_at": "2026-12-23T16:19:20Z",
     "ok": false,
     "deferred": true,
     "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-23T08:22:32Z",
+      "checked_at": "2026-12-23T16:20:10Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -99,24 +68,24 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-23T08:16:38Z",
-      "finished_at": "2026-12-23T08:17:16Z",
+      "started_at": "2026-12-23T16:14:34Z",
+      "finished_at": "2026-12-23T16:14:53Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-23T08:17:16Z",
-      "finished_at": "2026-12-23T08:17:56Z",
+      "started_at": "2026-12-23T16:14:53Z",
+      "finished_at": "2026-12-23T16:15:26Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-23T08:17:56Z",
-      "finished_at": "2026-12-23T08:17:56Z",
+      "started_at": "2026-12-23T16:15:26Z",
+      "finished_at": "2026-12-23T16:15:26Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
@@ -128,23 +97,23 @@
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-23T08:17:56Z",
-      "finished_at": "2026-12-23T08:17:59Z",
+      "started_at": "2026-12-23T16:15:26Z",
+      "finished_at": "2026-12-23T16:15:26Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-23T08:18:11Z",
-      "finished_at": "2026-12-23T08:21:51Z",
+      "started_at": "2026-12-23T16:15:40Z",
+      "finished_at": "2026-12-23T16:19:20Z",
       "ok": false,
       "deferred": true,
       "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-23T08:22:32Z",
+        "checked_at": "2026-12-23T16:20:10Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -157,16 +126,16 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-23T08:21:51Z",
-      "finished_at": "2026-12-23T08:21:59Z",
+      "started_at": "2026-12-23T16:19:20Z",
+      "finished_at": "2026-12-23T16:19:29Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-23T08:21:59Z",
-      "finished_at": "2026-12-23T08:22:20Z",
+      "started_at": "2026-12-23T16:19:29Z",
+      "finished_at": "2026-12-23T16:19:55Z",
       "ok": true,
       "exit_code": 0,
       "error": null
@@ -179,17 +148,16 @@
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "9aab510beb0646bca49e1791b4128467",
+    "round_id": "0eafb9d19c2b4280b2bd4bf3498c631b",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 165,
-    "responses_received": 164,
-    "unknown_attempts": 1,
+    "requests_reserved": 159,
+    "responses_received": 159,
+    "unknown_attempts": 0,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "harvest": 1,
-      "github_candidates": 23
+      "github_candidates": 18
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -202,13 +170,13 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 3,
+      "export.arxiv.org": 2,
       "arxiv.org": 2,
-      "api.github.com": 23
+      "api.github.com": 18
     },
     "provider_cooldowns": {},
     "blocked_providers": [],
-    "ledger_sha256": "1f65c9e7a4dc14d7d320c41c7af5fb4f051c6cc77ca61187bc2228cda7c0f30d",
+    "ledger_sha256": "10d4d72b5a64d2ce2823efc82943acc099e4fbe69dafb3703ddfe04b209c5ad3",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

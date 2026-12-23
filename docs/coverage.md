@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-23T00:31:40Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-23T08:17:56Z**. Generated from committed source receipts.
 
-- 5,348 curated resources. Another 1,465 records await review with bibliographic metadata only; the active catalog file holds 6,813 records in all.
-- 3,183 paper and survey records, including 3,130 arXiv identities and 53 publisher-only identities.
-- 4,438 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 10,173 discovery identifiers; 250 remain unresolved. Reviewed decisions include 508 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,348 curated resources. Another 1,470 records await review with bibliographic metadata only; the active catalog file holds 6,818 records in all.
+- 3,188 paper and survey records, including 3,135 arXiv identities and 53 publisher-only identities.
+- 4,443 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 10,184 discovery identifiers; 255 remain unresolved. Reviewed decisions include 509 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -49,7 +49,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [Yearly GUI Agents](https://github.com/qy0720/awesome-yearly-gui-agents) | 193 | 152 | 152 | 2 | 37 | 1 | 1 | OK · 2026-12-23 |
 | [OSU-NLP-Group/GUI-Agents-Paper-List / README.md](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) | 545 | 491 | 372 | 0 | 52 | 0 | 2 | OK · 2026-12-23 |
 | [opendilab/awesome-ui-agents / README.md](https://github.com/opendilab/awesome-ui-agents) | 144 | 97 | 95 | 6 | 32 | 9 | 0 | OK · 2026-12-23 |
-| [jin-s13/awesome-gui-agent-hub / AWESOME.md](https://github.com/jin-s13/awesome-gui-agent-hub) | 337 | 334 | 236 | 0 | 2 | 0 | 1 | OK · 2026-12-23 |
+| [jin-s13/awesome-gui-agent-hub / AWESOME.md](https://github.com/jin-s13/awesome-gui-agent-hub) | 345 | 342 | 236 | 0 | 2 | 0 | 1 | OK · 2026-12-23 |
 | [ZJU-REAL/Awesome-GUI-Agents / ICLR2026/Paperlist.md](https://github.com/ZJU-REAL/Awesome-GUI-Agents) | 7 | 0 | 0 | 0 | 7 | 0 | 0 | OK · 2026-12-23 |
 | [dqtz5vpvj9-create/awesome-mobile-gui-agents / README.md](https://github.com/dqtz5vpvj9-create/awesome-mobile-gui-agents) | 40 | 32 | 32 | 0 | 8 | 0 | 0 | OK · 2026-12-23 |
 | [PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents](https://github.com/PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents) | 247 | 212 | 211 | 9 | 26 | 0 | 0 | OK · 2026-12-23 |
@@ -70,7 +70,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [WebDreamer — first-party releases](https://github.com/OSU-NLP-Group/WebDreamer) | 5 | 3 | 3 | 0 | 2 | 0 | 0 | OK · 2026-12-23 |
 | [NNetNav — first-party releases](https://github.com/MurtyShikhar/NNetnav) | 6 | 2 | 2 | 0 | 3 | 1 | 0 | OK · 2026-12-23 |
 | [GroundGUI — first-party releases](https://github.com/PrentisAI/GroundGUI) | 11 | 10 | 10 | 0 | 0 | 1 | 0 | OK · 2026-12-23 |
-| [Seg2Click — first-party releases](https://github.com/jcwang0602/Seg2Click) | 12 | 9 | 9 | 0 | 1 | 2 | 0 | OK · 2026-12-23 |
+| [Seg2Click — first-party releases](https://github.com/jcwang0602/Seg2Click) | 10 | 6 | 6 | 0 | 1 | 0 | 3 | OK · 2026-12-23 |
 | [SwitchMem — first-party releases](https://github.com/dmis-lab/SwitchMem) | 1 | 1 | 1 | 0 | 0 | 0 | 0 | OK · 2026-12-23 |
 | [OpenMobile-2 — first-party releases](https://github.com/OpenMobile2/OpenMobile2-Code) | 13 | 9 | 9 | 0 | 2 | 2 | 0 | OK · 2026-12-23 |
 | [MobileGym++ — first-party releases](https://github.com/OpenMobile2/MobileGym-plusplus) | 8 | 4 | 4 | 0 | 4 | 0 | 0 | OK · 2026-12-23 |
@@ -95,7 +95,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [Awesome RL GUI Agents (reinforcement-learning GUI agent survey list)](https://github.com/Steve2457/Awesome-RL-GUI-Agents) | 205 | 160 | 157 | 38 | 5 | 2 | 0 | OK · 2026-12-23 |
 | [12britz/awesome-computer-use — agent, grounding, automation and evaluation sections](https://github.com/12britz/awesome-computer-use) | 120 | 115 | 115 | 0 | 4 | 1 | 0 | OK · 2026-12-23 |
 | [Agent-Tools/awesome-autonomous-web — browser-agent sections](https://github.com/Agent-Tools/awesome-autonomous-web) | 45 | 33 | 33 | 0 | 9 | 3 | 0 | OK · 2026-12-23 |
-| [haoruilee/awesome-agent-native-services — Browser & Web Execution Services](https://github.com/haoruilee/awesome-agent-native-services) | 51 | 32 | 32 | 0 | 7 | 6 | 6 | OK · 2026-12-23 |
+| [haoruilee/awesome-agent-native-services — Browser & Web Execution Services](https://github.com/haoruilee/awesome-agent-native-services) | 53 | 32 | 32 | 0 | 7 | 6 | 8 | OK · 2026-12-23 |
 | [LLM-Brained GUI Agents survey tables — data/benchmark.json](https://github.com/vyokky/LLM-Brained-GUI-Agents-Survey) | 121 | 95 | 95 | 0 | 24 | 1 | 1 | OK · 2026-12-23 |
 | [LLM-Brained GUI Agents survey tables — data/dataset.json](https://github.com/vyokky/LLM-Brained-GUI-Agents-Survey) | 74 | 58 | 58 | 2 | 11 | 3 | 0 | OK · 2026-12-23 |
 | [LLM-Brained GUI Agents survey tables — data/framework.json](https://github.com/vyokky/LLM-Brained-GUI-Agents-Survey) | 139 | 115 | 115 | 0 | 23 | 1 | 0 | OK · 2026-12-23 |
@@ -109,7 +109,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [AndroidWorld leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo) | 69 | 43 | 43 | 0 | 22 | 0 | 4 | OK · 2026-12-23 |
 | [WebArena and VisualWebArena leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ) | 83 | 46 | 43 | 4 | 26 | 6 | 1 | OK · 2026-12-23 |
 | [AndroidLab leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw) | 6 | 5 | 5 | 0 | 1 | 0 | 0 | OK · 2026-12-23 |
-| [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1242 | 1229 | 1045 | 13 | 0 | 0 | 0 | OK · 2026-12-23 |
+| [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1245 | 1232 | 1045 | 13 | 0 | 0 | 0 | OK · 2026-12-23 |
 | [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 30 | 24 | 24 | 0 | 1 | 1 | 4 | OK · 2026-12-23 |
 | [Hub model search "computer-use" (by likes)](https://huggingface.co/models?search=computer-use) | 5 | 2 | 2 | 0 | 0 | 0 | 3 | OK · 2026-12-23 |
 | [Hub dataset search "gui" (by likes)](https://huggingface.co/datasets?search=gui) | 18 | 15 | 15 | 0 | 0 | 3 | 0 | OK · 2026-12-23 |
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-23T00:30:29Z; **32/32** query windows succeeded. 1,534 distinct identifiers; 1 new to the candidate queue.
+Latest pass: 2026-12-23T08:17:55Z; **32/32** query windows succeeded. 1,535 distinct identifiers; 0 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

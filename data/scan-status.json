@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-23T00:29:35Z",
+  "id": "scan:2026-12-23T08:16:36Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-23T00:29:35Z",
-  "finished_at": "2026-12-23T00:36:23Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51208585618",
+  "started_at": "2026-12-23T08:16:36Z",
+  "finished_at": "2026-12-23T08:22:33Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51284517208",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6810,
-    "bibliographic_records": 3127,
-    "arxiv_archive_records": 4435,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10165
-  },
-  "after": {
     "resources": 6813,
     "bibliographic_records": 3130,
     "arxiv_archive_records": 4438,
@@ -31,27 +22,48 @@
     "curated_resources": 3630,
     "candidates": 10173
   },
+  "after": {
+    "resources": 6818,
+    "bibliographic_records": 3135,
+    "arxiv_archive_records": 4443,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10184
+  },
   "new_papers": [
     {
-      "id": "arxiv:2609.17380",
-      "name": "OPEN-1B: A Fully Auditable Training Run",
-      "url": "https://arxiv.org/abs/2609.17380",
+      "id": "arxiv:2612.35428",
+      "name": "Intellect-4",
+      "url": "https://arxiv.org/abs/2612.35428",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.31761",
-      "name": "Browser-Based Evaluation Can Overstate Gains in Web App Generation",
-      "url": "https://arxiv.org/abs/2612.31761",
+      "id": "arxiv:2612.35593",
+      "name": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://arxiv.org/abs/2612.35593",
       "review_status": "metadata_verified"
     },
     {
-      "id": "arxiv:2612.34726",
-      "name": "Lipkin model described on photonic quantum computers using dual-rail, d-rail or qumode programming",
-      "url": "https://arxiv.org/abs/2612.34726",
+      "id": "arxiv:2612.36465",
+      "name": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+      "url": "https://arxiv.org/abs/2612.36465",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.36607",
+      "name": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+      "url": "https://arxiv.org/abs/2612.36607",
+      "review_status": "metadata_verified"
+    },
+    {
+      "id": "arxiv:2612.37049",
+      "name": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+      "url": "https://arxiv.org/abs/2612.37049",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 8,
+  "new_candidate_count": 11,
   "pending_metadata_changes": 31,
   "source_fetches": {
     "successful": 103,
@@ -61,19 +73,19 @@
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1534,
-    "new_candidates": 1
+    "unique_identifiers": 1535,
+    "new_candidates": 0
   },
   "candidate_observations": {
-    "started_at": "2026-12-23T00:32:21Z",
-    "finished_at": "2026-12-23T00:35:34Z",
+    "started_at": "2026-12-23T08:18:11Z",
+    "finished_at": "2026-12-23T08:21:51Z",
     "ok": false,
     "deferred": true,
-    "error": "Stage exceeded 192.476 seconds; last verified records retained.",
+    "error": "Stage exceeded 220 seconds; last verified records retained.",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-23T00:36:22Z",
+      "checked_at": "2026-12-23T08:22:32Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -87,53 +99,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-23T00:29:36Z",
-      "finished_at": "2026-12-23T00:29:55Z",
+      "started_at": "2026-12-23T08:16:38Z",
+      "finished_at": "2026-12-23T08:17:16Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-23T00:29:55Z",
-      "finished_at": "2026-12-23T00:30:29Z",
+      "started_at": "2026-12-23T08:17:16Z",
+      "finished_at": "2026-12-23T08:17:56Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-23T00:30:29Z",
-      "finished_at": "2026-12-23T00:31:39Z",
+      "started_at": "2026-12-23T08:17:56Z",
+      "finished_at": "2026-12-23T08:17:56Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 2,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-23T00:31:39Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-23T00:31:39Z",
-      "finished_at": "2026-12-23T00:32:08Z",
+      "started_at": "2026-12-23T08:17:56Z",
+      "finished_at": "2026-12-23T08:17:59Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-23T00:32:21Z",
-      "finished_at": "2026-12-23T00:35:34Z",
+      "started_at": "2026-12-23T08:18:11Z",
+      "finished_at": "2026-12-23T08:21:51Z",
       "ok": false,
       "deferred": true,
-      "error": "Stage exceeded 192.476 seconds; last verified records retained.",
+      "error": "Stage exceeded 220 seconds; last verified records retained.",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-23T00:36:22Z",
+        "checked_at": "2026-12-23T08:22:32Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -146,40 +157,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-23T00:35:34Z",
-      "finished_at": "2026-12-23T00:35:42Z",
+      "started_at": "2026-12-23T08:21:51Z",
+      "finished_at": "2026-12-23T08:21:59Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-23T00:35:42Z",
-      "finished_at": "2026-12-23T00:36:08Z",
+      "started_at": "2026-12-23T08:21:59Z",
+      "finished_at": "2026-12-23T08:22:20Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Stage exceeded 192.476 seconds; last verified records retained."
+    "github_candidates: Stage exceeded 220 seconds; last verified records retained."
   ],
   "rate_limit_only": false,
   "network_deferred_only": true,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "f2050807406e4f43a7e16781d657ca26",
+    "round_id": "9aab510beb0646bca49e1791b4128467",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 161,
-    "responses_received": 159,
-    "unknown_attempts": 2,
+    "requests_reserved": 165,
+    "responses_received": 164,
+    "unknown_attempts": 1,
     "by_phase": {
       "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 3,
       "harvest": 1,
-      "github_candidates": 16
+      "github_candidates": 23
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -192,13 +202,13 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 6,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 16
+      "api.github.com": 23
     },
     "provider_cooldowns": {},
     "blocked_providers": [],
-    "ledger_sha256": "0cfb6ef8a8733617bbb476f28fc1fccf76ff0a1ada3c4339d617deb1b76c91d9",
+    "ledger_sha256": "1f65c9e7a4dc14d7d320c41c7af5fb4f051c6cc77ca61187bc2228cda7c0f30d",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

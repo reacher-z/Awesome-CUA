@@ -295,6 +295,8 @@ The [source registry](data/sources.json) credits the community collections and s
 
 Original repository code and annotations use the [MIT license](LICENSE). Linked resources retain their own terms.
 
+For verified BibTeX (`CITEME.bib`), `llms.txt`, and machine-readable metadata across the maintainer's related CUA, web-agent, and benchmark papers (*WebsiteBench*, *ClawBench*, *WebHarbor*, *WebWorld*, *Workflow-gym*), see the [Citation Hub](https://yuxuan.world/citation/) ([`reacher-z/citation`](https://github.com/reacher-z/citation) · [Hugging Face Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations)).
+
 To cite the catalog, use [CITATION.cff](CITATION.cff) or GitHub's "Cite this repository" button. The data changes with every scan, so pin the exact version you used. Each `v*` tag has a [data release](https://github.com/reacher-z/Awesome-CUA/releases) with versioned downloads built from the tagged commit: the catalog as JSONL, JSON and SQLite, the coverage ledger, topic and profile exports, and their `SHA256SUMS`. Cite the release tag, or record the commit from `git rev-parse HEAD` in your clone, or link files at that commit, such as `https://github.com/reacher-z/Awesome-CUA/blob/<commit>/data/catalog.jsonl`. [Cutting a release](docs/maintenance.md#versioned-data-releases).
 
 <!-- STAR_HISTORY:START -->

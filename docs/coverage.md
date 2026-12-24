@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-23T08:17:56Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-24T08:19:21Z**. Generated from committed source receipts.
 
-- 5,348 curated resources. Another 1,470 records await review with bibliographic metadata only; the active catalog file holds 6,818 records in all.
-- 3,188 paper and survey records, including 3,135 arXiv identities and 53 publisher-only identities.
-- 4,443 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 10,184 discovery identifiers; 255 remain unresolved. Reviewed decisions include 509 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,348 curated resources. Another 1,479 records await review with bibliographic metadata only; the active catalog file holds 6,827 records in all.
+- 3,197 paper and survey records, including 3,144 arXiv identities and 53 publisher-only identities.
+- 4,452 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 10,193 discovery identifiers; 255 remain unresolved. Reviewed decisions include 509 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -49,7 +49,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [Yearly GUI Agents](https://github.com/qy0720/awesome-yearly-gui-agents) | 193 | 152 | 152 | 2 | 37 | 1 | 1 | OK · 2026-12-24 |
 | [OSU-NLP-Group/GUI-Agents-Paper-List / README.md](https://github.com/OSU-NLP-Group/GUI-Agents-Paper-List) | 545 | 491 | 372 | 0 | 52 | 0 | 2 | OK · 2026-12-24 |
 | [opendilab/awesome-ui-agents / README.md](https://github.com/opendilab/awesome-ui-agents) | 144 | 97 | 95 | 6 | 32 | 9 | 0 | OK · 2026-12-24 |
-| [jin-s13/awesome-gui-agent-hub / AWESOME.md](https://github.com/jin-s13/awesome-gui-agent-hub) | 345 | 342 | 236 | 0 | 2 | 0 | 1 | OK · 2026-12-24 |
+| [jin-s13/awesome-gui-agent-hub / AWESOME.md](https://github.com/jin-s13/awesome-gui-agent-hub) | 346 | 343 | 236 | 0 | 2 | 0 | 1 | OK · 2026-12-24 |
 | [ZJU-REAL/Awesome-GUI-Agents / ICLR2026/Paperlist.md](https://github.com/ZJU-REAL/Awesome-GUI-Agents) | 7 | 0 | 0 | 0 | 7 | 0 | 0 | OK · 2026-12-24 |
 | [dqtz5vpvj9-create/awesome-mobile-gui-agents / README.md](https://github.com/dqtz5vpvj9-create/awesome-mobile-gui-agents) | 40 | 32 | 32 | 0 | 8 | 0 | 0 | OK · 2026-12-24 |
 | [PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents](https://github.com/PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents) | 247 | 212 | 211 | 9 | 26 | 0 | 0 | OK · 2026-12-24 |
@@ -135,14 +135,14 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [OpenGVLab GUI datasets — official Hub dataset index](https://huggingface.co/OpenGVLab) | 2 | 2 | 2 | 0 | 0 | 0 | 0 | OK · 2026-12-24 |
 | [OSU NLP Mind2Web datasets — official Hub dataset index](https://huggingface.co/osunlp) | 4 | 4 | 4 | 0 | 0 | 0 | 0 | OK · 2026-12-24 |
 | [StepFun Android datasets — official Hub dataset index](https://huggingface.co/stepfun-ai) | 1 | 1 | 1 | 0 | 0 | 0 | 0 | OK · 2026-12-24 |
-| [Survey bibliography references with no other registered listing (arXiv identifier query)](https://arxiv.org) | 4 | 4 | 3 | 0 | 0 | 0 | 0 | FAILED · 2026-12-24 |
+| [Survey bibliography references with no other registered listing (arXiv identifier query)](https://arxiv.org) | 4 | 4 | 3 | 0 | 0 | 0 | 0 | OK · 2026-12-24 |
 | [Efficient GUI Agents survey (arXiv 2609.02309) — HTML bibliography](https://arxiv.org/abs/2609.02309) | 122 | 75 | 74 | 2 | 42 | 0 | 3 | OK · 2026-12-24 |
 | [GUI Agents: A Survey (arXiv 2412.13501) — HTML bibliography](https://arxiv.org/abs/2412.13501) | 117 | 62 | 56 | 13 | 35 | 6 | 1 | OK · 2026-12-24 |
 | [Computer-use benchmark leads](https://github.com/reacher-z/Awesome-CUA/blob/main/docs/discovery-leads/benchmark-leads.md) | 161 | 105 | 3 | 4 | 0 | 52 | 0 | OK · 2026-12-24 |
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-24T00:31:03Z; **32/32** query windows succeeded. 1,535 distinct identifiers; 0 new to the candidate queue.
+Latest pass: 2026-12-24T08:19:16Z; **32/32** query windows succeeded. 1,536 distinct identifiers; 4 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

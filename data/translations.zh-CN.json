@@ -15110,6 +15110,9 @@
   "url:a3ea3a844de7dd8a6792": {
     "summary": "MWMBench 通过要求模型依据截图和坐标操作预测下一屏幕，评估移动端 GUI 世界模型。"
   },
+  "url:a3fde46d355d17fa678e": {
+    "summary": "Cloudbrowser 为 AI agent 提供可持久化的云端 Chrome，可通过 CDP 自动化、跨暂停和恢复保留配置、分叉为隔离副本，并观看实时桌面。"
+  },
   "url:a40fc87ac700add33232": {
     "summary": "这是一个用于评估动态网页点击前检查的数据集，包含成对的截图、点击结果和检查器答案，并提供 Lance 数据表及开发集和测试集。"
   },

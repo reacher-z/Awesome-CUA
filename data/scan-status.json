@@ -1,10 +1,10 @@
 {
-  "id": "scan:2026-12-24T08:16:28Z",
+  "id": "scan:2026-12-24T16:14:27Z",
   "schema_version": 1,
   "status": "partial",
-  "started_at": "2026-12-24T08:16:28Z",
-  "finished_at": "2026-12-24T08:23:02Z",
-  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51543665635",
+  "started_at": "2026-12-24T16:14:27Z",
+  "finished_at": "2026-12-24T16:19:28Z",
+  "run_url": "https://github.com/reacher-z/Awesome-CUA/actions/runs/51622422781",
   "schedule": {
     "timezone": "UTC",
     "times_local": [
@@ -14,15 +14,6 @@
     ]
   },
   "before": {
-    "resources": 6818,
-    "bibliographic_records": 3135,
-    "arxiv_archive_records": 4443,
-    "excluded_records": 1308,
-    "curated_papers": 1718,
-    "curated_resources": 3630,
-    "candidates": 10184
-  },
-  "after": {
     "resources": 6827,
     "bibliographic_records": 3144,
     "arxiv_archive_records": 4452,
@@ -31,85 +22,46 @@
     "curated_resources": 3630,
     "candidates": 10193
   },
+  "after": {
+    "resources": 6828,
+    "bibliographic_records": 3145,
+    "arxiv_archive_records": 4453,
+    "excluded_records": 1308,
+    "curated_papers": 1718,
+    "curated_resources": 3630,
+    "candidates": 10194
+  },
   "new_papers": [
     {
-      "id": "arxiv:2606.14168",
-      "name": "MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction",
-      "url": "https://arxiv.org/abs/2606.14168",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.36579",
-      "name": "FINALE: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents",
-      "url": "https://arxiv.org/abs/2612.36579",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.38033",
-      "name": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
-      "url": "https://arxiv.org/abs/2612.38033",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.38446",
-      "name": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.38446",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.38570",
-      "name": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "url": "https://arxiv.org/abs/2612.38570",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.38897",
-      "name": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "url": "https://arxiv.org/abs/2612.38897",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.39625",
-      "name": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "url": "https://arxiv.org/abs/2612.39625",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.39754",
-      "name": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "url": "https://arxiv.org/abs/2612.39754",
-      "review_status": "metadata_verified"
-    },
-    {
-      "id": "arxiv:2612.39766",
-      "name": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "url": "https://arxiv.org/abs/2612.39766",
+      "id": "arxiv:2508.16629",
+      "name": "Learn to Memorize: Optimizing LLM-based Agents with Adaptive Memory Framework",
+      "url": "https://arxiv.org/abs/2508.16629",
       "review_status": "metadata_verified"
     }
   ],
-  "new_candidate_count": 9,
+  "new_candidate_count": 1,
   "pending_metadata_changes": 34,
   "source_fetches": {
-    "successful": 102,
+    "successful": 103,
     "total": 103,
     "retired": 1
   },
   "paper_searches": {
     "successful": 32,
     "total": 32,
-    "unique_identifiers": 1536,
-    "new_candidates": 4
+    "unique_identifiers": 1537,
+    "new_candidates": 1
   },
   "candidate_observations": {
-    "started_at": "2026-12-24T08:19:29Z",
-    "finished_at": "2026-12-24T08:22:28Z",
+    "started_at": "2026-12-24T16:15:24Z",
+    "finished_at": "2026-12-24T16:18:57Z",
     "ok": false,
-    "deferred": true,
-    "error": "Stage exceeded 178.172 seconds; last verified records retained.",
+    "exit_code": 1,
+    "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
     "published": false,
     "durable_validation": {
       "ok": true,
-      "checked_at": "2026-12-24T08:23:01Z",
+      "checked_at": "2026-12-24T16:19:27Z",
       "mode": "resumable_triplet",
       "required": true,
       "files": {
@@ -123,53 +75,52 @@
   "phases": [
     {
       "name": "discovery",
-      "started_at": "2026-12-24T08:16:29Z",
-      "finished_at": "2026-12-24T08:18:42Z",
+      "started_at": "2026-12-24T16:14:28Z",
+      "finished_at": "2026-12-24T16:14:45Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "huggingface",
-      "started_at": "2026-12-24T08:18:42Z",
-      "finished_at": "2026-12-24T08:19:17Z",
+      "started_at": "2026-12-24T16:14:45Z",
+      "finished_at": "2026-12-24T16:15:15Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "recent_arxiv",
-      "started_at": "2026-12-24T08:19:17Z",
-      "finished_at": "2026-12-24T08:19:20Z",
+      "started_at": "2026-12-24T16:15:15Z",
+      "finished_at": "2026-12-24T16:15:15Z",
       "ok": true,
       "exit_code": 0,
       "error": null,
       "complete": true,
-      "new_count": 5,
+      "new_count": 0,
       "warnings": [],
-      "cache_used": false,
-      "rate_limited": false,
-      "deferred": false
+      "cache_used": true,
+      "source_retrieved_at": "2026-12-24T08:19:17Z"
     },
     {
       "name": "harvest",
-      "started_at": "2026-12-24T08:19:20Z",
-      "finished_at": "2026-12-24T08:19:21Z",
+      "started_at": "2026-12-24T16:15:15Z",
+      "finished_at": "2026-12-24T16:15:16Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "github_candidates",
-      "started_at": "2026-12-24T08:19:29Z",
-      "finished_at": "2026-12-24T08:22:28Z",
+      "started_at": "2026-12-24T16:15:24Z",
+      "finished_at": "2026-12-24T16:18:57Z",
       "ok": false,
-      "deferred": true,
-      "error": "Stage exceeded 178.172 seconds; last verified records retained.",
+      "exit_code": 1,
+      "error": "Candidate phase rejected: Primary metadata lies outside its query cohort\n",
       "published": false,
       "durable_validation": {
         "ok": true,
-        "checked_at": "2026-12-24T08:23:01Z",
+        "checked_at": "2026-12-24T16:19:27Z",
         "mode": "resumable_triplet",
         "required": true,
         "files": {
@@ -182,41 +133,39 @@
     },
     {
       "name": "build",
-      "started_at": "2026-12-24T08:22:28Z",
-      "finished_at": "2026-12-24T08:22:34Z",
+      "started_at": "2026-12-24T16:18:57Z",
+      "finished_at": "2026-12-24T16:19:03Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     },
     {
       "name": "validate",
-      "started_at": "2026-12-24T08:22:34Z",
-      "finished_at": "2026-12-24T08:22:51Z",
+      "started_at": "2026-12-24T16:19:03Z",
+      "finished_at": "2026-12-24T16:19:19Z",
       "ok": true,
       "exit_code": 0,
       "error": null
     }
   ],
   "warnings": [
-    "github_candidates: Stage exceeded 178.172 seconds; last verified records retained.",
-    "Discovery sources failed: arxiv-abstract-phrases"
+    "github_candidates: Candidate phase rejected: Primary metadata lies outside its query cohort\n"
   ],
   "rate_limit_only": false,
   "network_deferred_only": false,
   "policy": "Automated scans discover candidates and verify bibliographic metadata. Editorial approval, topic annotations, and license claims require separate source review.",
   "network_budget": {
-    "round_id": "bdc459a1f8c4491284ae6fc435ce2673",
+    "round_id": "2146a2c7e1164e2186e4e6a73b675ae2",
     "max_requests": 180,
     "max_seconds": 360,
-    "requests_reserved": 165,
-    "responses_received": 162,
-    "unknown_attempts": 3,
+    "requests_reserved": 166,
+    "responses_received": 166,
+    "unknown_attempts": 0,
     "by_phase": {
-      "discovery": 111,
+      "discovery": 109,
       "huggingface": 32,
-      "recent_arxiv": 1,
       "harvest": 1,
-      "github_candidates": 20
+      "github_candidates": 24
     },
     "by_provider": {
       "raw.githubusercontent.com": 66,
@@ -229,13 +178,17 @@
       "doc-04-10-sheets.googleusercontent.com": 1,
       "doc-0s-8k-sheets.googleusercontent.com": 1,
       "doc-04-0o-sheets.googleusercontent.com": 1,
-      "export.arxiv.org": 6,
+      "export.arxiv.org": 3,
       "arxiv.org": 2,
-      "api.github.com": 20
+      "api.github.com": 24
     },
-    "provider_cooldowns": {},
-    "blocked_providers": [],
-    "ledger_sha256": "28195cfb4f178ce5a7164c48435a7ddf1b7271da6b6c73676424df554b9e399f",
+    "provider_cooldowns": {
+      "api.github.com": "2026-12-24T16:19:37.036407+00:00"
+    },
+    "blocked_providers": [
+      "api.github.com"
+    ],
+    "ledger_sha256": "ffa2f957de80126e4330ea8df1beca1ddbdadf58ce200c2037cd4afcd420767f",
     "count_boundary": "Reservations are persisted before I/O; interrupted attempts remain conservatively charged. HTTP status observation does not establish complete or validated content."
   }
 }

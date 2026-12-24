@@ -1,11 +1,11 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-24T08:19:21Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-24T16:15:15Z**. Generated from committed source receipts.
 
-- 5,348 curated resources. Another 1,479 records await review with bibliographic metadata only; the active catalog file holds 6,827 records in all.
-- 3,197 paper and survey records, including 3,144 arXiv identities and 53 publisher-only identities.
-- 4,452 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
-- 10,193 discovery identifiers; 255 remain unresolved. Reviewed decisions include 509 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
+- 5,348 curated resources. Another 1,480 records await review with bibliographic metadata only; the active catalog file holds 6,828 records in all.
+- 3,198 paper and survey records, including 3,145 arXiv identities and 53 publisher-only identities.
+- 4,453 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
+- 10,194 discovery identifiers; 255 remain unresolved. Reviewed decisions include 509 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
 - 378 editorial proposals await verification or review.
 
 These are distinct resource identifiers, not distinct research projects. Papers, repositories, datasets, products, and publisher entities have different grains.
@@ -109,7 +109,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 | [AndroidWorld leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1cchzP9dlTZ3WXQTfYNhh3avxoLipqHN75v1Tb86uhHo) | 69 | 43 | 43 | 0 | 22 | 0 | 4 | OK · 2026-12-24 |
 | [WebArena and VisualWebArena leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1M801lEpBbKSNwP-vDBkC_pF7LdyGU1f_ufZb_NWNBZQ) | 83 | 46 | 43 | 4 | 26 | 6 | 1 | OK · 2026-12-24 |
 | [AndroidLab leaderboard spreadsheet](https://docs.google.com/spreadsheets/d/1Zv6mBfd4Ibt8mke24K6zAFrXe4AvEFaBLW3hpJqSgjw) | 6 | 5 | 5 | 0 | 1 | 0 | 0 | OK · 2026-12-24 |
-| [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1245 | 1232 | 1045 | 13 | 0 | 0 | 0 | FAILED · 2026-12-24 |
+| [arXiv abstract-phrase query: GUI, computer-use and web agents (all dates)](https://arxiv.org) | 1249 | 1236 | 1045 | 13 | 0 | 0 | 0 | OK · 2026-12-24 |
 | [Hub model search "gui" (by likes)](https://huggingface.co/models?search=gui) | 30 | 24 | 24 | 0 | 1 | 1 | 4 | OK · 2026-12-24 |
 | [Hub model search "computer-use" (by likes)](https://huggingface.co/models?search=computer-use) | 5 | 2 | 2 | 0 | 0 | 0 | 3 | OK · 2026-12-24 |
 | [Hub dataset search "gui" (by likes)](https://huggingface.co/datasets?search=gui) | 18 | 15 | 15 | 0 | 0 | 3 | 0 | OK · 2026-12-24 |
@@ -142,7 +142,7 @@ The denominator is the normalized identifiers extracted from each fetched docume
 
 ## Paper-discovery query coverage
 
-Latest pass: 2026-12-24T08:19:16Z; **32/32** query windows succeeded. 1,536 distinct identifiers; 4 new to the candidate queue.
+Latest pass: 2026-12-24T16:15:14Z; **32/32** query windows succeeded. 1,537 distinct identifiers; 1 new to the candidate queue.
 
 These are ranked search windows. New identifiers go through primary metadata verification and relevance review.
 

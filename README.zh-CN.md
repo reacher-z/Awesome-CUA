@@ -299,6 +299,8 @@ node --test tests/search_quality.test.mjs
 
 引用本目录时，请使用 [CITATION.cff](CITATION.cff) 或 GitHub 的“Cite this repository”按钮。数据随每次扫描更新，请固定所用的确切版本。每个 `v*` 标签都有一个[数据发布](https://github.com/reacher-z/Awesome-CUA/releases)，提供由该标签所指提交构建的版本化下载：JSONL、JSON 和 SQLite 格式的目录、覆盖台账、主题与规格导出，以及它们的 `SHA256SUMS`。请引用发布标签，或在克隆中用 `git rev-parse HEAD` 记录提交，或链接该提交下的文件，例如 `https://github.com/reacher-z/Awesome-CUA/blob/<commit>/data/catalog.jsonl`。[如何发布版本](docs/maintenance.md#versioned-data-releases)。
 
+本目录由 [Yuxuan Zhang](https://yuxuan.world/) 维护；相关研究论文与完整 BibTeX 见[维护者引用仓库（`CITEME.bib`）](https://github.com/reacher-z/citation)与[在线书目索引](https://yuxuan.world/citation/)。
+
 <!-- STAR_HISTORY:START -->
 
 ## Star 历史

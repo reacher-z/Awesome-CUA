@@ -201809,5 +201809,33 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "OpenDive",
+    "kind": "agent",
+    "url": "https://github.com/charleypepito1/opendive",
+    "environments": [
+      "cross-platform",
+      "desktop",
+      "web",
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "topics": [
+      "automation",
+      "efficiency",
+      "grounding",
+      "human-in-the-loop",
+      "safety-security"
+    ],
+    "summary": "Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision.",
+    "verify_terms": [
+      "OpenDive",
+      "Apache-2.0"
+    ],
+    "editorial_reviewed": true,
+    "reviewed_sha256": "1f1540b23369bf7f499c2a8fe69eca4590aaa57ea5131fe3b5add3a382e582d4",
+    "reviewed_at": "2026-12-26T02:17:11Z"
   }
 ]

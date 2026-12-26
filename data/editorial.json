@@ -201809,5 +201809,28 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "Nothing",
+    "kind": "agent",
+    "url": "https://github.com/Navdeesh-Official/Nothing",
+    "environments": [
+      "desktop",
+      "windows"
+    ],
+    "topics": [
+      "automation",
+      "grounding",
+      "safety-security",
+      "tool-integration"
+    ],
+    "summary": "Open-source native Windows desktop AI and computer-use agent combining UIA3, CDP, OCR and Set-of-Mark grounding with local llama.cpp models, sensitive-window blackout, posture controls and a loopback MCP server.",
+    "verify_terms": [
+      "Nothing",
+      "Computer Use"
+    ],
+    "scope": "core",
+    "editorial_reviewed": false,
+    "review_note": "Maintainer self-submission awaiting editorial review; primary evidence fetched from the repository README."
   }
 ]

@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,636 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
+1,637 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (293)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (44)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
+**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (294)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (44)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
 
 ## Benchmarks
 
@@ -264,6 +264,7 @@ All entries in this section: cross-platform, desktop, windows, macos, linux, ios
 | [OpenBUA](https://github.com/AliSharjeell/OpenBUA) | web | — | — | Chrome side-panel agent that works in the user's signed-in browser, reading DOM control inventories and tab screenshots, then clicking, typing and filling forms through injected synthetic events. | [✓ 2026‑10‑19](https://raw.githubusercontent.com/AliSharjeell/OpenBUA/HEAD/README.md) |
 | [OpenClaw](https://github.com/openclaw/openclaw) | cross-platform, desktop, web, macos, windows, linux | — | code MIT | OpenClaw is an open-source personal computer-use assistant that executes browser, desktop, terminal, and messaging workflows across local devices. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/openclaw/openclaw/HEAD/README.md) |
 | [OpenComputer](https://github.com/andykr1k/OpenComputer) | cross-platform, desktop, linux, windows, macos | — | code MIT | OpenComputer is a local-first cross-platform computer-use agent for Linux, Windows, and macOS powered by local vision-language models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/andykr1k/OpenComputer/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [Operit AI](https://github.com/AAswordman/Operit) | android, web | — | code LGPL-3.0 | An Android agent platform that operates app interfaces and web pages using visual screen understanding, device controls, and browser actions. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/AAswordman/Operit/HEAD/README.md) |
 | [Opus](https://github.com/jeffrey-zang/opus) | desktop, macos | — | code MIT | Electron app for macOS whose OpenAI Agents SDK loop operates apps through AppleScript, Accessibility-element clicks, key presses, shell commands and URIs, guided by element lists and screenshots. | [✓ 2026‑10‑20](https://raw.githubusercontent.com/jeffrey-zang/opus/HEAD/README.md) |
 | [ORBIT Local AI Agent](https://github.com/mostafa-kermaninia/Orbit-Local-AI-Agent) | desktop, windows, linux | — | code MIT | Local-first Python voice and desktop automation agent powered by Whisper STT and Ollama/Qwen models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mostafa-kermaninia/Orbit-Local-AI-Agent/main/README.md) |

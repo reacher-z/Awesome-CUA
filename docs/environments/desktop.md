@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-1,832 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
+1,833 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (227)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (78)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
+**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (228)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (78)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
 
 ## Benchmarks
 
@@ -533,6 +533,7 @@
 | [OpenBridge](https://github.com/AFK-surf/OpenBridge) | desktop, macos | — | code MIT | A local macOS agent app that can inspect and operate desktop applications after approval and offers a sandbox for reviewing proposed file changes. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/AFK-surf/OpenBridge/HEAD/README.md) |
 | [OpenClaw](https://github.com/openclaw/openclaw) | cross-platform, desktop, web, macos, windows, linux | — | code MIT | OpenClaw is an open-source personal computer-use assistant that executes browser, desktop, terminal, and messaging workflows across local devices. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/openclaw/openclaw/HEAD/README.md) |
 | [OpenComputer](https://github.com/andykr1k/OpenComputer) | cross-platform, desktop, linux, windows, macos | — | code MIT | OpenComputer is a local-first cross-platform computer-use agent for Linux, Windows, and macOS powered by local vision-language models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/andykr1k/OpenComputer/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | desktop, macos, linux, web | — | code Apache-2.0 | Desktop chat app whose bots run local Claude, Codex or Grok CLIs and each get a computer: a cloud Linux desktop, local VM, VPS or the host through Cua Driver, plus a built-in browser and approval cards. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/milind-soni/OpenMausBot/HEAD/README.md) |
 | [OpenVINO Autonomous GUI Agent](https://github.com/Shehrozkashif/OpenVINO-Autonomous-GUI-Agent) | desktop, windows, linux | — | code Apache-2.0 | Fully local desktop GUI agent running five INT4 OpenVINO models for screen perception, planning, action execution, and step verification. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Shehrozkashif/OpenVINO-Autonomous-GUI-Agent/HEAD/README.md) |
 | [Operit2](https://github.com/AAswordman/Operit2) | web, desktop, windows, macos, linux, android, ios, harmonyos, cross-platform | — | code AGPL-3.0 | A cross-device personal agent in preview that continues conversations and tasks across phones, desktops and cloud nodes, with file, terminal and browser tools that click, type and snapshot web pages. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/AAswordman/Operit2/dd6d34d81591f6455935c43ddf7101cd9a1215d2/README.md) |

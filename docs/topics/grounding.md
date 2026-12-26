@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,014 source-reviewed resources tagged `grounding`. Curated metadata; unknown facts are shown as —.
+1,015 source-reviewed resources tagged `grounding`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (34)](#benchmarks) · [Datasets (81)](#datasets) · [Models (255)](#models) · [Agents (89)](#agents) · [Frameworks (111)](#frameworks) · [Tools (135)](#tools) · [Products (3)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (300)](#papers)
+**Contents:** [Benchmarks (34)](#benchmarks) · [Datasets (81)](#datasets) · [Models (255)](#models) · [Agents (90)](#agents) · [Frameworks (111)](#frameworks) · [Tools (135)](#tools) · [Products (3)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (300)](#papers)
 
 ## Benchmarks
 
@@ -460,6 +460,7 @@
 | [Open Computer Use](https://github.com/e2b-dev/open-computer-use) | desktop, linux | — | code Apache-2.0 | Open Computer Use runs open-source vision-language models inside an E2B Desktop cloud Linux sandbox for autonomous GUI task execution. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/e2b-dev/open-computer-use/HEAD/README.md) |
 | [OpenAPA](https://github.com/laiye-ai/open-apa) | cross-platform, desktop, windows, macos, linux | — | code MIT | A computer-use agent for desktop GUI tasks that combines screenshot-based reasoning, visual grounding, planning, and action execution across applications. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/laiye-ai/open-apa/HEAD/README.md) |
 | [OpenComputer](https://github.com/andykr1k/OpenComputer) | cross-platform, desktop, linux, windows, macos | — | code MIT | OpenComputer is a local-first cross-platform computer-use agent for Linux, Windows, and macOS powered by local vision-language models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/andykr1k/OpenComputer/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenVINO Autonomous GUI Agent](https://github.com/Shehrozkashif/OpenVINO-Autonomous-GUI-Agent) | desktop, windows, linux | — | code Apache-2.0 | Fully local desktop GUI agent running five INT4 OpenVINO models for screen perception, planning, action execution, and step verification. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Shehrozkashif/OpenVINO-Autonomous-GUI-Agent/HEAD/README.md) |
 | [OSRS-CV](https://github.com/KaustubhLall/OSRS-CV) | desktop, windows | — | — | Uses YOLOv8 object detection, Tesseract OCR, and human-like Bézier mouse trajectories to automate Old School RuneScape GUI gameplay. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/KaustubhLall/OSRS-CV/HEAD/README.md) |
 | [PawWork (爪爪 / BrowserKitten)](https://github.com/Player-YN/BrowserKitten) | web | — | code MIT | Selection-first Chrome web agent where users highlight elements on the live page to scope and guide agent actions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Player-YN/BrowserKitten/main/README.md) |

@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-2,746 source-reviewed resources tagged `web`. Curated metadata; unknown facts are shown as —.
+2,747 source-reviewed resources tagged `web`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (210)](#benchmarks) · [Datasets (122)](#datasets) · [Models (190)](#models) · [Agents (247)](#agents) · [Frameworks (469)](#frameworks) · [Tools (681)](#tools) · [Infrastructure (65)](#infrastructure) · [Products (64)](#products) · [Learning resources (30)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (661)](#papers)
+**Contents:** [Benchmarks (210)](#benchmarks) · [Datasets (122)](#datasets) · [Models (190)](#models) · [Agents (248)](#agents) · [Frameworks (469)](#frameworks) · [Tools (681)](#tools) · [Infrastructure (65)](#infrastructure) · [Products (64)](#products) · [Learning resources (30)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (661)](#papers)
 
 ## Benchmarks
 
@@ -717,6 +717,7 @@
 | [OpenBUA](https://github.com/AliSharjeell/OpenBUA) | web | — | — | Chrome side-panel agent that works in the user's signed-in browser, reading DOM control inventories and tab screenshots, then clicking, typing and filling forms through injected synthetic events. | [✓ 2026‑10‑19](https://raw.githubusercontent.com/AliSharjeell/OpenBUA/HEAD/README.md) |
 | [OpenClaw](https://github.com/openclaw/openclaw) | cross-platform, desktop, web, macos, windows, linux | — | code MIT | OpenClaw is an open-source personal computer-use assistant that executes browser, desktop, terminal, and messaging workflows across local devices. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/openclaw/openclaw/HEAD/README.md) |
 | [OpenComet](https://github.com/princechouhan19/OpenCometAI) | web | — | code MIT | Chrome side-panel agent that tags page elements with numbered boxes, redacts faces, credential fields and text PII on-device before a model sees the screenshot and DOM text, and acts through selectors or debugger clicks. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/princechouhan19/OpenCometAI/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | desktop, macos, linux, web | — | code Apache-2.0 | Desktop chat app whose bots run local Claude, Codex or Grok CLIs and each get a computer: a cloud Linux desktop, local VM, VPS or the host through Cua Driver, plus a built-in browser and approval cards. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/milind-soni/OpenMausBot/HEAD/README.md) |
 | [OpenMinis](https://github.com/OpenMinis/OpenMinis) | cross-platform, ios, android, web | — | code GPL-3.0 | An open-source mobile agent for iOS and Android that interacts with websites and device tools while running scripts in an on-device Linux sandbox. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/OpenMinis/OpenMinis/HEAD/README.md) |
 | [OpenMuse](https://github.com/CopilotKit/OpenMuse) | cross-platform, web, android, ios | — | code MIT | OpenMuse is a personal agent application that browses public web pages in persistent Chromium and lets users inspect or take over the session. It also supports terminal, file, and PDF work. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/CopilotKit/OpenMuse/HEAD/README.md) |

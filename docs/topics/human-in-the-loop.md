@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-355 source-reviewed resources tagged `human-in-the-loop`. Curated metadata; unknown facts are shown as —.
+356 source-reviewed resources tagged `human-in-the-loop`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (5)](#benchmarks) · [Datasets (3)](#datasets) · [Models (2)](#models) · [Agents (82)](#agents) · [Frameworks (64)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (13)](#infrastructure) · [Products (10)](#products) · [Learning resources (1)](#learning-resources) · [Papers (107)](#papers)
+**Contents:** [Benchmarks (5)](#benchmarks) · [Datasets (3)](#datasets) · [Models (2)](#models) · [Agents (83)](#agents) · [Frameworks (64)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (13)](#infrastructure) · [Products (10)](#products) · [Learning resources (1)](#learning-resources) · [Papers (107)](#papers)
 
 ## Benchmarks
 
@@ -90,6 +90,7 @@
 | [Navisual](https://github.com/NavisualGuide/navisual) | cross-platform, desktop, macos, windows | — | — | Navisual is a non-intrusive visual desktop guide that observes the screen and highlights where the user should click next. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/NavisualGuide/navisual/HEAD/README.md) |
 | [open-cowork](https://github.com/coasty-ai/open-cowork) | cross-platform, desktop, web | — | code MIT | open-cowork is an open-source computer-use coworker that operates local desktops, cloud VMs, and browsers with human-in-the-loop approval. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/coasty-ai/open-cowork/HEAD/README.md) |
 | [OpenBridge](https://github.com/AFK-surf/OpenBridge) | desktop, macos | — | code MIT | A local macOS agent app that can inspect and operate desktop applications after approval and offers a sandbox for reviewing proposed file changes. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/AFK-surf/OpenBridge/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | desktop, macos, linux, web | — | code Apache-2.0 | Desktop chat app whose bots run local Claude, Codex or Grok CLIs and each get a computer: a cloud Linux desktop, local VM, VPS or the host through Cua Driver, plus a built-in browser and approval cards. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/milind-soni/OpenMausBot/HEAD/README.md) |
 | [OpenMuse](https://github.com/CopilotKit/OpenMuse) | cross-platform, web, android, ios | — | code MIT | OpenMuse is a personal agent application that browses public web pages in persistent Chromium and lets users inspect or take over the session. It also supports terminal, file, and PDF work. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/CopilotKit/OpenMuse/HEAD/README.md) |
 | [OpenPhone (Secondly)](https://github.com/secondly-com/OpenPhone) | android | — | code PolyForm-Noncommercial-1.0.0 | AI-native Android OS on LineageOS whose privileged assistant uses new framework services to read the screen and UI tree and tap, swipe and type across apps, with confirmations, watchers and an audit log. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/secondly-com/OpenPhone/HEAD/README.md) |

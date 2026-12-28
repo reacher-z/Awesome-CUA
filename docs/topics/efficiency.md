@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-554 source-reviewed resources tagged `efficiency`. Curated metadata; unknown facts are shown as —.
+555 source-reviewed resources tagged `efficiency`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (16)](#benchmarks) · [Datasets (1)](#datasets) · [Models (45)](#models) · [Agents (43)](#agents) · [Frameworks (115)](#frameworks) · [Tools (114)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (1)](#products) · [Learning resources (1)](#learning-resources) · [Papers (217)](#papers)
+**Contents:** [Benchmarks (16)](#benchmarks) · [Datasets (1)](#datasets) · [Models (45)](#models) · [Agents (44)](#agents) · [Frameworks (115)](#frameworks) · [Tools (114)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (1)](#products) · [Learning resources (1)](#learning-resources) · [Papers (217)](#papers)
 
 ## Benchmarks
 
@@ -121,6 +121,7 @@ All entries in this section: desktop.
 | [my_tiny_agent](https://github.com/yanjin101/my_tiny_agent) | desktop, windows | — | code MIT | Spec-driven small-LLM desktop agent that operates Windows end-to-end using OCR, YOLO icon detection, and Win32 APIs without a VLM. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/yanjin101/my_tiny_agent/master/README.md) |
 | [Offhand](https://github.com/humzakhan/offhand) | desktop, macos, windows | — | — | Offhand is an offline, accessibility-first desktop agent for macOS and Windows powered by compact local vision-language models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/humzakhan/offhand/HEAD/README.md) |
 | [OpenComputer](https://github.com/andykr1k/OpenComputer) | cross-platform, desktop, linux, windows, macos | — | code MIT | OpenComputer is a local-first cross-platform computer-use agent for Linux, Windows, and macOS powered by local vision-language models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/andykr1k/OpenComputer/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenVINO Autonomous GUI Agent](https://github.com/Shehrozkashif/OpenVINO-Autonomous-GUI-Agent) | desktop, windows, linux | — | code Apache-2.0 | Fully local desktop GUI agent running five INT4 OpenVINO models for screen perception, planning, action execution, and step verification. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Shehrozkashif/OpenVINO-Autonomous-GUI-Agent/HEAD/README.md) |
 | [Orynn](https://github.com/robomohit/Orynn) | desktop, windows | — | — | Orynn is a Windows desktop agent that controls native applications by UI Automation control names without screenshot loops. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/robomohit/Orynn/HEAD/README.md) |
 | [pebkac](https://github.com/michaelsoftmd/pebkac-chrome) | web | — | code AGPL-3.0 | Self-hosted web co-browser in which a smolagents code agent on a local llama.cpp model writes Python that drives Chrome through Zendriver: navigation, CSS-selector clicks and typing, Trafilatura text extraction and tabs. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/michaelsoftmd/pebkac-chrome/HEAD/README.md) |

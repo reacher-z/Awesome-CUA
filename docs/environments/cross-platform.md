@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-759 source-reviewed resources tagged `cross-platform`. Curated metadata; unknown facts are shown as —.
+760 source-reviewed resources tagged `cross-platform`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (28)](#benchmarks) · [Datasets (34)](#datasets) · [Models (144)](#models) · [Agents (60)](#agents) · [Frameworks (153)](#frameworks) · [Tools (176)](#tools) · [Infrastructure (11)](#infrastructure) · [Products (8)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (112)](#papers)
+**Contents:** [Benchmarks (28)](#benchmarks) · [Datasets (34)](#datasets) · [Models (144)](#models) · [Agents (61)](#agents) · [Frameworks (153)](#frameworks) · [Tools (176)](#tools) · [Infrastructure (11)](#infrastructure) · [Products (8)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (112)](#papers)
 
 ## Benchmarks
 
@@ -276,6 +276,7 @@
 | [OpenAPA](https://github.com/laiye-ai/open-apa) | cross-platform, desktop, windows, macos, linux | — | code MIT | A computer-use agent for desktop GUI tasks that combines screenshot-based reasoning, visual grounding, planning, and action execution across applications. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/laiye-ai/open-apa/HEAD/README.md) |
 | [OpenClaw](https://github.com/openclaw/openclaw) | cross-platform, desktop, web, macos, windows, linux | — | code MIT | OpenClaw is an open-source personal computer-use assistant that executes browser, desktop, terminal, and messaging workflows across local devices. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/openclaw/openclaw/HEAD/README.md) |
 | [OpenComputer](https://github.com/andykr1k/OpenComputer) | cross-platform, desktop, linux, windows, macos | — | code MIT | OpenComputer is a local-first cross-platform computer-use agent for Linux, Windows, and macOS powered by local vision-language models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/andykr1k/OpenComputer/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenMinis](https://github.com/OpenMinis/OpenMinis) | cross-platform, ios, android, web | — | code GPL-3.0 | An open-source mobile agent for iOS and Android that interacts with websites and device tools while running scripts in an on-device Linux sandbox. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/OpenMinis/OpenMinis/HEAD/README.md) |
 | [OpenMuse](https://github.com/CopilotKit/OpenMuse) | cross-platform, web, android, ios | — | code MIT | OpenMuse is a personal agent application that browses public web pages in persistent Chromium and lets users inspect or take over the session. It also supports terminal, file, and PDF work. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/CopilotKit/OpenMuse/HEAD/README.md) |
 | [Operit2](https://github.com/AAswordman/Operit2) | web, desktop, windows, macos, linux, android, ios, harmonyos, cross-platform | — | code AGPL-3.0 | A cross-device personal agent in preview that continues conversations and tasks across phones, desktops and cloud nodes, with file, terminal and browser tools that click, type and snapshot web pages. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/AAswordman/Operit2/dd6d34d81591f6455935c43ddf7101cd9a1215d2/README.md) |

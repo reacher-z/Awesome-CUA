@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-559 source-reviewed resources tagged `safety-security`. Curated metadata; unknown facts are shown as —.
+560 source-reviewed resources tagged `safety-security`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (48)](#benchmarks) · [Datasets (13)](#datasets) · [Models (9)](#models) · [Agents (31)](#agents) · [Frameworks (91)](#frameworks) · [Tools (76)](#tools) · [Infrastructure (9)](#infrastructure) · [Products (3)](#products) · [Learning resources (3)](#learning-resources) · [Surveys (9)](#surveys) · [Papers (267)](#papers)
+**Contents:** [Benchmarks (48)](#benchmarks) · [Datasets (13)](#datasets) · [Models (9)](#models) · [Agents (32)](#agents) · [Frameworks (91)](#frameworks) · [Tools (76)](#tools) · [Infrastructure (9)](#infrastructure) · [Products (3)](#products) · [Learning resources (3)](#learning-resources) · [Surveys (9)](#surveys) · [Papers (267)](#papers)
 
 ## Benchmarks
 
@@ -113,6 +113,7 @@
 | [Momo](https://github.com/HoldTroop/Momo) | web | — | — | Policy-compliant autonomous AI browser agent operating in local context with transparent intent logging and human oversight. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/HoldTroop/Momo/main/README.md) |
 | [MyFood Hermes Agent](https://github.com/delltrak/myfood-hermes-agent) | web | — | code MIT | Safety-first Hermes browser agent for ordering food through a visible web browser with explicit checkout confirmation. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/delltrak/myfood-hermes-agent/main/README.md) |
 | [OpenComet](https://github.com/princechouhan19/OpenCometAI) | web | — | code MIT | Chrome side-panel agent that tags page elements with numbered boxes, redacts faces, credential fields and text PII on-device before a model sees the screenshot and DOM text, and acts through selectors or debugger clicks. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/princechouhan19/OpenCometAI/HEAD/README.md) |
+| [OpenDive](https://github.com/charleypepito1/opendive) | cross-platform, desktop, web, macos, windows, linux | — | code Apache-2.0 | Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux that reads OS accessibility trees, a loopback browser DOM bridge, and an optional local GGUF router before single-frame RAM-only vision. | [✓ 2026‑12‑26](https://raw.githubusercontent.com/charleypepito1/opendive/HEAD/README.md) |
 | [OpenPhone (Secondly)](https://github.com/secondly-com/OpenPhone) | android | — | code PolyForm-Noncommercial-1.0.0 | AI-native Android OS on LineageOS whose privileged assistant uses new framework services to read the screen and UI tree and tap, swipe and type across apps, with confirmations, watchers and an audit log. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/secondly-com/OpenPhone/HEAD/README.md) |
 | [Orca](https://github.com/echoVic/orca-agent) | desktop, macos | — | code MIT | DeepSeek-native terminal coding agent in Rust whose bundled macOS computer-use driver lets it observe other apps' accessibility trees and screenshots and click, type, send keys and scroll after per-app approval. | [✓ 2026‑10‑20](https://raw.githubusercontent.com/echoVic/orca-agent/HEAD/README.md) |
 | [OS-Kairos](https://github.com/Wuzheng02/OS-Kairos) | android | [2503.16465](https://arxiv.org/abs/2503.16465) (2025) | — | Android GUI-agent research implementation that uses confidence-guided interaction to choose between autonomous actions and human assistance. | [✓ 2026‑10‑16](https://raw.githubusercontent.com/Wuzheng02/OS-Kairos/HEAD/README.md) |

@@ -107,6 +107,7 @@ Download the catalog, feeds and RAG documents; the data hub also lists sources, 
 - [Download manifest](https://awesomecua.com/downloads/manifest.json) - Export counts, byte sizes and SHA-256 checksums.
 - [Atom feed](https://awesomecua.com/feed.xml) - Research updates as an Atom feed.
 - [Hugging Face dataset](https://huggingface.co/datasets/TIGER-Lab/AwesomeCUA) - Read-only mirror; metadata_only and github_candidates are unreviewed.
+- [Datawren](https://datawren.norynta.com/) - MCP server and web interface for live building permits from Austin, Los Angeles and Seattle, plus remote MCP server health checks from the official registry.
 
 Clone the complete catalog:
 

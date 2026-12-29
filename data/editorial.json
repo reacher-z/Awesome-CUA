@@ -201809,5 +201809,38 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "MySky",
+    "kind": "agent",
+    "url": "https://github.com/MINT-SJTU/MySky",
+    "environments": [
+      "desktop",
+      "cross-platform"
+    ],
+    "topics": [
+      "grounding",
+      "tool-integration",
+      "planning",
+      "automation"
+    ],
+    "scope": "core",
+    "summary": "Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux.",
+    "verify_terms": [
+      "MySky",
+      "MySky-9B-v2",
+      "vllm serve"
+    ],
+    "evidence_urls": [
+      "https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md"
+    ],
+    "details": {
+      "repository_revision": "f33da11a6300e876158671e282991803042499bf"
+    },
+    "notes": "MIT-licensed Electron desktop app and persistent WebSocket gateway (`mysky.v1`) paired with open Hugging Face weights (`syding9/MySky-9B-v2` and `MySky-9B-v1`), on-device ASR (`Qwen3-ASR-0.6B` / `FireRedASR2-CTC`), and project page at https://mint-sjtu.github.io/MySky/.",
+    "editorial_reviewed": true,
+    "reviewed_sha256": "e705b0b1a5320383102a60b9c4987e5037cd10ecff7b75503f974d20ddfa6800",
+    "reviewed_at": "2026-12-29T04:53:24Z",
+    "read_basis": "Primary README fetched at pinned revision f33da11a6300e876158671e282991803042499bf on 2026-12-29; cross-checked against MINT-SJTU/MySky release v0.1.142, project page https://mint-sjtu.github.io/MySky/, and Hugging Face weights syding9/MySky-9B-v2."
   }
 ]

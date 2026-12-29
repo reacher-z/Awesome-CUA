@@ -16042,5 +16042,8 @@
   },
   "github:openlair/openskill": {
     "summary": "面向开放世界智能体自我进化的框架，通过检索公开文档与验证锚点，在隔离 Docker 沙盒中自动构建可复用的 SKILL.md 技能与确定性 pytest 虚拟验证器。"
+  },
+  "github:mint-sjtu/mysky": {
+    "summary": "开源本地 9B 全双工桌面 GUI 智能体，基于原生 vLLM 部署开源权重 MySky-9B-v2，结合端侧流式语音识别、边说边干语音打断与本地 SafetyGuard，支持 macOS、Windows 与 Linux。"
   }
 }

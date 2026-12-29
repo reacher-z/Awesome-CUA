@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,014 source-reviewed resources tagged `grounding`. Curated metadata; unknown facts are shown as —.
+1,015 source-reviewed resources tagged `grounding`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (34)](#benchmarks) · [Datasets (81)](#datasets) · [Models (255)](#models) · [Agents (89)](#agents) · [Frameworks (111)](#frameworks) · [Tools (135)](#tools) · [Products (3)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (300)](#papers)
+**Contents:** [Benchmarks (34)](#benchmarks) · [Datasets (81)](#datasets) · [Models (255)](#models) · [Agents (90)](#agents) · [Frameworks (111)](#frameworks) · [Tools (135)](#tools) · [Products (3)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (300)](#papers)
 
 ## Benchmarks
 
@@ -452,6 +452,7 @@
 | [Mobile QA Agent](https://github.com/SumanMadipeddi/mobile-QA-Agent) | android | — | code Apache-2.0 | Mobile QA Agent is a Supervisor-Planner-Executor multi-agent system built on Agent S3 for automated Android app testing via ADB. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/SumanMadipeddi/mobile-QA-Agent/HEAD/README.md) |
 | [MultimodalWebSurfer](https://microsoft.github.io/autogen/stable/reference/python/autogen_ext.agents.web_surfer.html) | web | — | — | MultimodalWebSurfer operates a Chromium browser through Playwright, using marked screenshots and a multimodal model to choose actions on web pages. | [✓ 2026‑11‑09](https://microsoft.github.io/autogen/stable/reference/python/autogen_ext.agents.web_surfer.html) |
 | [my_tiny_agent](https://github.com/yanjin101/my_tiny_agent) | desktop, windows | — | code MIT | Spec-driven small-LLM desktop agent that operates Windows end-to-end using OCR, YOLO icon detection, and Win32 APIs without a VLM. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/yanjin101/my_tiny_agent/master/README.md) |
+| [MySky](https://github.com/MINT-SJTU/MySky) | desktop, cross-platform | — | code MIT | Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux. | [✓ 2026‑12‑29](https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md) |
 | [Navisual](https://github.com/NavisualGuide/navisual) | cross-platform, desktop, macos, windows | — | — | Navisual is a non-intrusive visual desktop guide that observes the screen and highlights where the user should click next. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/NavisualGuide/navisual/HEAD/README.md) |
 | [NextGen macOS Computer-Use Agent](https://github.com/nextgen-agentics/computer-use-agent) | desktop, macos | — | — | macOS desktop automation agent using a 5-layer perception cascade from native Accessibility trees to OCR and VLM grounding. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/nextgen-agentics/computer-use-agent/HEAD/README.md) |
 | [Odin](https://github.com/madanlalit/odin) | desktop, macos | — | code MIT | Odin is a macOS computer automation agent combining vision LLMs, Accessibility context extraction, and native input control. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/madanlalit/odin/HEAD/README.md) |

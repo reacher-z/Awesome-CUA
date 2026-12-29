@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-564 source-reviewed resources tagged `planning`. Curated metadata; unknown facts are shown as —.
+565 source-reviewed resources tagged `planning`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (12)](#datasets) · [Models (60)](#models) · [Agents (89)](#agents) · [Frameworks (79)](#frameworks) · [Tools (2)](#tools) · [Products (2)](#products) · [Learning resources (4)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (298)](#papers)
+**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (12)](#datasets) · [Models (60)](#models) · [Agents (90)](#agents) · [Frameworks (79)](#frameworks) · [Tools (2)](#tools) · [Products (2)](#products) · [Learning resources (4)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (298)](#papers)
 
 ## Benchmarks
 
@@ -165,6 +165,7 @@
 | [Mobile-Agent-E code component](https://github.com/X-PLUG/MobileAgent/tree/main/Mobile-Agent-E) | android | [2501.11733](https://arxiv.org/abs/2501.11733) (2025) | code MIT | Android automation component with hierarchical planning, reflection and persistent tips/shortcuts learned across task sequences. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/X-PLUG/MobileAgent/HEAD/Mobile-Agent-E/README.md) |
 | [MobileGPT](https://github.com/fclab-skku/MobileGPT) | android | [2312.03003](https://arxiv.org/abs/2312.03003) (2023) | code Apache-2.0 | An Android client and Python-server agent that learns reusable app subtasks through exploration, selection, derivation and memory recall. | [✓ 2026‑10‑17](https://raw.githubusercontent.com/fclab-skku/MobileGPT/HEAD/README.md) |
 | [Multi-Agent Browser](https://github.com/sanzizlohar/multi-agent-browser) | web | — | — | Coordinates five specialized AI agents sharing a browser workspace to conduct collaborative web research. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/sanzizlohar/multi-agent-browser/main/README.md) |
+| [MySky](https://github.com/MINT-SJTU/MySky) | desktop, cross-platform | — | code MIT | Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux. | [✓ 2026‑12‑29](https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md) |
 | [Nanobrowser Free AI](https://github.com/AmineMabrouk17/nanobrowser-free-ai) | web | — | code Apache-2.0 | Privacy-focused Chrome extension multi-agent web automation assistant powered by free-tier Gemini models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/AmineMabrouk17/nanobrowser-free-ai/main/README.md) |
 | [NaviFlow](https://github.com/marc-ing/navi-flow) | web | — | code MIT | Supervised open-source AI browser agent for Chrome that plans, navigates, clicks, types, and verifies web workflows. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/marc-ing/navi-flow/main/README.md) |
 | [O-yuan (启原) v3.0](https://github.com/ZnFr60/O-yuan-Agent) | cross-platform, desktop, windows, macos, linux, web | — | code MIT | Cross-platform general-purpose agent equipped with 28+ built-in tools, multi-model deliberation, GUI automation, and persistent shell. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/ZnFr60/O-yuan-Agent/main/README.md) |

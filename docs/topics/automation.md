@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,636 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
+1,637 source-reviewed resources tagged `automation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (293)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (44)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
+**Contents:** [Benchmarks (11)](#benchmarks) · [Datasets (1)](#datasets) · [Models (15)](#models) · [Agents (294)](#agents) · [Frameworks (288)](#frameworks) · [Tools (770)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (44)](#products) · [Learning resources (17)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (131)](#papers)
 
 ## Benchmarks
 
@@ -234,6 +234,7 @@ All entries in this section: cross-platform, desktop, windows, macos, linux, ios
 | [Mobile Use Agent (Cloud Phone Skill)](https://github.com/chenjie1129/mobile-use-agent) | android | — | code MIT | Python SDK, CLI, and agent skill for driving cloud Android phones via Volcengine Mobile Use Agent OpenAPI with GPS and app state injection. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/chenjie1129/mobile-use-agent/HEAD/README.md) |
 | [Momos](https://github.com/iyulab/momos) | web, desktop | — | code AGPL-3.0 | Autonomous UI inspection agent that interacts with live applications to uncover runtime and UX flow defects missed by static analysis. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/iyulab/momos/main/README.md) |
 | [my_tiny_agent](https://github.com/yanjin101/my_tiny_agent) | desktop, windows | — | code MIT | Spec-driven small-LLM desktop agent that operates Windows end-to-end using OCR, YOLO icon detection, and Win32 APIs without a VLM. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/yanjin101/my_tiny_agent/master/README.md) |
+| [MySky](https://github.com/MINT-SJTU/MySky) | desktop, cross-platform | — | code MIT | Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux. | [✓ 2026‑12‑29](https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md) |
 | [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | web | — | code Apache-2.0 | A browser-extension agent that reads pages, interacts with elements and moves between tabs from a side-panel task interface. | [✓ 2026‑10‑17](https://raw.githubusercontent.com/nanobrowser/nanobrowser/HEAD/README.md) |
 | [Nanobrowser Free AI](https://github.com/AmineMabrouk17/nanobrowser-free-ai) | web | — | code Apache-2.0 | Privacy-focused Chrome extension multi-agent web automation assistant powered by free-tier Gemini models. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/AmineMabrouk17/nanobrowser-free-ai/main/README.md) |
 | [nanoMuse](https://github.com/nano-muse/nanoMuse) | cross-platform, desktop, web, android, ios, macos, linux, windows | [2610.08699](https://arxiv.org/abs/2610.08699) (2026) | code GPL-3.0 | nanoMuse is an open-source personal agent that maintains persistent cross-device memory and executes browser, desktop, and mobile tasks. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/nano-muse/nanoMuse/HEAD/README.md) |

@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-1,832 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
+1,833 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (227)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (78)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
+**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (228)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (78)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
 
 ## Benchmarks
 
@@ -506,6 +506,7 @@
 | [Minecraft-RL](https://github.com/otsolappalainen/Minecraft-RL) | desktop | — | — | Trains Proximal Policy Optimization (PPO) agents over visual frame buffers and action sockets in parallel Minecraft environments. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/otsolappalainen/Minecraft-RL/HEAD/README.md) |
 | [Momos](https://github.com/iyulab/momos) | web, desktop | — | code AGPL-3.0 | Autonomous UI inspection agent that interacts with live applications to uncover runtime and UX flow defects missed by static analysis. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/iyulab/momos/main/README.md) |
 | [my_tiny_agent](https://github.com/yanjin101/my_tiny_agent) | desktop, windows | — | code MIT | Spec-driven small-LLM desktop agent that operates Windows end-to-end using OCR, YOLO icon detection, and Win32 APIs without a VLM. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/yanjin101/my_tiny_agent/master/README.md) |
+| [MySky](https://github.com/MINT-SJTU/MySky) | desktop, cross-platform | — | code MIT | Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux. | [✓ 2026‑12‑29](https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md) |
 | [nanoMuse](https://github.com/nano-muse/nanoMuse) | cross-platform, desktop, web, android, ios, macos, linux, windows | [2610.08699](https://arxiv.org/abs/2610.08699) (2026) | code GPL-3.0 | nanoMuse is an open-source personal agent that maintains persistent cross-device memory and executes browser, desktop, and mobile tasks. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/nano-muse/nanoMuse/HEAD/README.md) |
 | [Navisual](https://github.com/NavisualGuide/navisual) | cross-platform, desktop, macos, windows | — | — | Navisual is a non-intrusive visual desktop guide that observes the screen and highlights where the user should click next. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/NavisualGuide/navisual/HEAD/README.md) |
 | [Nell (Open Source Instinct)](https://github.com/iabdulwasey/Nell) | cross-platform, desktop, web | — | — | Personal computer-use and browser agent controlled via text messages to execute local desktop and web workflows. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/iabdulwasey/Nell/main/README.md) |

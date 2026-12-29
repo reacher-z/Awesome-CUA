@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-759 source-reviewed resources tagged `cross-platform`. Curated metadata; unknown facts are shown as —.
+760 source-reviewed resources tagged `cross-platform`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (28)](#benchmarks) · [Datasets (34)](#datasets) · [Models (144)](#models) · [Agents (60)](#agents) · [Frameworks (153)](#frameworks) · [Tools (176)](#tools) · [Infrastructure (11)](#infrastructure) · [Products (8)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (112)](#papers)
+**Contents:** [Benchmarks (28)](#benchmarks) · [Datasets (34)](#datasets) · [Models (144)](#models) · [Agents (61)](#agents) · [Frameworks (153)](#frameworks) · [Tools (176)](#tools) · [Infrastructure (11)](#infrastructure) · [Products (8)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (112)](#papers)
 
 ## Benchmarks
 
@@ -263,6 +263,7 @@
 | [LocalFleet](https://github.com/Varun-Patkar/LocalFleet) | cross-platform, desktop, web | — | code MIT | Local-first team of AI desktop and browser bots coordinated through a unified chat interface with LM Studio/Ollama. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Varun-Patkar/LocalFleet/main/README.md) |
 | [Mano skill](https://github.com/Mininglamp-AI/mano-skill) | cross-platform, desktop, macos, windows, linux, web | — | — | Mano skill runs desktop tasks from natural-language instructions by inspecting screenshots and issuing mouse and keyboard actions. It offers cloud and on-device modes. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/Mininglamp-AI/mano-skill/HEAD/README.md) |
 | [Mobile-Agent](https://github.com/X-PLUG/MobileAgent) | android, cross-platform | [2401.16158](https://arxiv.org/abs/2401.16158) (2024), [2406.01014](https://arxiv.org/abs/2406.01014) (2024), [2508.15144](https://arxiv.org/abs/2508.15144) (2025), [2602.16855](https://arxiv.org/abs/2602.16855) (2026) | code MIT | Mobile device agent family using visual interface interaction. | [✓ 2026‑10‑16](https://raw.githubusercontent.com/X-PLUG/MobileAgent/HEAD/README.md) |
+| [MySky](https://github.com/MINT-SJTU/MySky) | desktop, cross-platform | — | code MIT | Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux. | [✓ 2026‑12‑29](https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md) |
 | [nanoMuse](https://github.com/nano-muse/nanoMuse) | cross-platform, desktop, web, android, ios, macos, linux, windows | [2610.08699](https://arxiv.org/abs/2610.08699) (2026) | code GPL-3.0 | nanoMuse is an open-source personal agent that maintains persistent cross-device memory and executes browser, desktop, and mobile tasks. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/nano-muse/nanoMuse/HEAD/README.md) |
 | [Navisual](https://github.com/NavisualGuide/navisual) | cross-platform, desktop, macos, windows | — | — | Navisual is a non-intrusive visual desktop guide that observes the screen and highlights where the user should click next. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/NavisualGuide/navisual/HEAD/README.md) |
 | [Nell (Open Source Instinct)](https://github.com/iabdulwasey/Nell) | cross-platform, desktop, web | — | — | Personal computer-use and browser agent controlled via text messages to execute local desktop and web workflows. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/iabdulwasey/Nell/main/README.md) |

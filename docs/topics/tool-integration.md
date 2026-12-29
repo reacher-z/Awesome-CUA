@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,402 source-reviewed resources tagged `tool-integration`. Curated metadata; unknown facts are shown as —.
+1,403 source-reviewed resources tagged `tool-integration`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (5)](#datasets) · [Models (55)](#models) · [Agents (128)](#agents) · [Frameworks (212)](#frameworks) · [Tools (779)](#tools) · [Infrastructure (23)](#infrastructure) · [Products (15)](#products) · [Learning resources (8)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (142)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (5)](#datasets) · [Models (55)](#models) · [Agents (129)](#agents) · [Frameworks (212)](#frameworks) · [Tools (779)](#tools) · [Infrastructure (23)](#infrastructure) · [Products (15)](#products) · [Learning resources (8)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (142)](#papers)
 
 ## Benchmarks
 
@@ -189,6 +189,7 @@
 | [Mobile Agent](https://github.com/looper42/mobile_agent) | android | — | code Apache-2.0 | Mobile Agent is an Android assistant that can use local tools and optional accessibility-based device control, with approval for sensitive actions. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/looper42/mobile_agent/HEAD/README.md) |
 | [Mobile Use Agent (Cloud Phone Skill)](https://github.com/chenjie1129/mobile-use-agent) | android | — | code MIT | Python SDK, CLI, and agent skill for driving cloud Android phones via Volcengine Mobile Use Agent OpenAPI with GPS and app state injection. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/chenjie1129/mobile-use-agent/HEAD/README.md) |
 | [MuseLite](https://github.com/yxq953/MuseLite) | android, web | — | code GPL-3.0 | MuseLite is a Python-first AI agent workspace for Android combining chat, execution sandboxes, browser automation, and scheduled tasks. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/yxq953/MuseLite/HEAD/README.md) |
+| [MySky](https://github.com/MINT-SJTU/MySky) | desktop, cross-platform | — | code MIT | Local 9B full-duplex desktop GUI agent serving open MySky-9B-v2 weights on stock vLLM with on-device streaming ASR, Act-While-Speaking voice interruption, and local SafetyGuard across macOS, Windows, and Linux. | [✓ 2026‑12‑29](https://raw.githubusercontent.com/MINT-SJTU/MySky/f33da11a6300e876158671e282991803042499bf/README.md) |
 | [Nakama](https://github.com/ahmadrosid/nakama) | web | — | code MIT | A team AI agent platform, run as managed cloud or one Docker container, whose agents can drive a per-user Kernel cloud browser or Chrome on the server to open pages, click and fill forms. | [✓ 2026‑11‑10](https://raw.githubusercontent.com/ahmadrosid/nakama/bfc563424cd8353f0020da2f80398bbef685075c/README.md) |
 | [NekoPilot](https://github.com/SkyAerope/NekoPilot) | web | — | code Apache-2.0 | NekoPilot is a Manifest V3 Chrome and Edge sidebar browser agent with Chrome DevTools Protocol control and multi-LLM support. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/SkyAerope/NekoPilot/HEAD/README.md) |
 | [Nell (Open Source Instinct)](https://github.com/iabdulwasey/Nell) | cross-platform, desktop, web | — | — | Personal computer-use and browser agent controlled via text messages to execute local desktop and web workflows. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/iabdulwasey/Nell/main/README.md) |

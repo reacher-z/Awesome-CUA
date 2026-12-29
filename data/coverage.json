@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-24T16:15:15Z",
-  "total_records": 6828,
-  "curated_records": 5348,
+  "as_of_utc": "2026-12-29T20:18:09Z",
+  "total_records": 6829,
+  "curated_records": 5349,
   "bibliographic_records": 3198,
   "arxiv_active_records": 3145,
   "non_arxiv_bibliographic_records": 53,
@@ -2843,12 +2843,12 @@
     "learning": 38,
     "model": 475,
     "paper": 3161,
-    "product": 75,
+    "product": 76,
     "survey": 37,
     "tool": 1162
   },
   "curated_by_environment": {
-    "android": 745,
+    "android": 746,
     "cross-platform": 759,
     "desktop": 1832,
     "harmonyos": 10,
@@ -2957,7 +2957,7 @@
       "windows": 43
     },
     "product": {
-      "android": 6,
+      "android": 7,
       "cross-platform": 8,
       "desktop": 23,
       "harmonyos": 1,
@@ -2990,7 +2990,7 @@
     }
   },
   "license_declarations_by_scope": {
-    "code": 2135,
+    "code": 2136,
     "data": 220,
     "weights": 346,
     "document": 8

@@ -201809,5 +201809,26 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "Droid",
+    "kind": "product",
+    "url": "https://github.com/AlexanderDetkov/droid",
+    "environments": [
+      "android"
+    ],
+    "topics": [
+      "mobile-navigation",
+      "cross-app",
+      "automation"
+    ],
+    "summary": "Open-source Android app in which a Claude Code, Codex or OpenCode agent uses the phone's own apps on a hidden virtual display while the owner keeps using the phone.",
+    "verify_terms": [
+      "Droid"
+    ],
+    "scope": "core",
+    "editorial_reviewed": true,
+    "reviewed_sha256": "4f5e3bea38579ef8040e8915c28da29d19e24a8c902ce19974b91f4150bf3897",
+    "reviewed_at": "2026-12-29T20:18:30Z"
   }
 ]

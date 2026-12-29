@@ -1,8 +1,8 @@
 # Coverage and quality ledger
 
-Evidence snapshot through **2026-12-24T16:15:15Z**. Generated from committed source receipts.
+Evidence snapshot through **2026-12-29T20:18:09Z**. Generated from committed source receipts.
 
-- 5,348 curated resources. Another 1,480 records await review with bibliographic metadata only; the active catalog file holds 6,828 records in all.
+- 5,349 curated resources. Another 1,480 records await review with bibliographic metadata only; the active catalog file holds 6,829 records in all.
 - 3,198 paper and survey records, including 3,145 arXiv identities and 53 publisher-only identities.
 - 4,453 retained arXiv metadata records; 1,308 explicit scope exclusions are outside the active catalog.
 - 10,194 discovery identifiers; 255 remain unresolved. Reviewed decisions include 509 non-resource links, 748 aliases and 2,052 out-of-scope resources; their reasons remain in the review queue.
@@ -25,7 +25,7 @@ Counts of source-reviewed resources. A resource tagged with several environments
 | [learning](learning.md) | 30 | 19 | 3 | 5 | 4 | 4 | 1 | · | 19 | 1 |
 | [model](models.md) | 190 | 179 | 22 | 18 | 21 | 100 | 7 | · | 144 | 90 |
 | [paper](topics.md) | 661 | 244 | 43 | 18 | 25 | 229 | 12 | 4 | 112 | 597 |
-| [product](products.md) | 64 | 23 | 9 | 9 | 4 | 6 | 2 | 1 | 8 | · |
+| [product](products.md) | 64 | 23 | 9 | 9 | 4 | 7 | 2 | 1 | 8 | · |
 | [survey](surveys.md) | 7 | 2 | 1 | · | · | 2 | 1 | · | 13 | 17 |
 | [tool](tools.md) | 681 | 577 | 264 | 294 | 198 | 74 | 48 | 2 | 176 | 21 |
 
@@ -193,7 +193,7 @@ The recorded title query returned 1,199 unique records out of 1,246 reported mat
 
 | Scope | Recorded declarations |
 | --- | ---: |
-| code | 2135 |
+| code | 2136 |
 | data | 220 |
 | weights | 346 |
 | document | 8 |

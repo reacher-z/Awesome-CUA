@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,014 source-reviewed resources tagged `grounding`. Curated metadata; unknown facts are shown as —.
+1,015 source-reviewed resources tagged `grounding`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (34)](#benchmarks) · [Datasets (81)](#datasets) · [Models (255)](#models) · [Agents (89)](#agents) · [Frameworks (111)](#frameworks) · [Tools (135)](#tools) · [Products (3)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (300)](#papers)
+**Contents:** [Benchmarks (34)](#benchmarks) · [Datasets (81)](#datasets) · [Models (255)](#models) · [Agents (89)](#agents) · [Frameworks (111)](#frameworks) · [Tools (135)](#tools) · [Products (3)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (301)](#papers)
 
 ## Benchmarks
 
@@ -776,6 +776,7 @@ All entries in this section: unspecified.
 
 | Date | Resource | Environments | Description |
 | --- | --- | --- | --- |
+| 2026‑12‑28 | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | web | TickCUA stores a visual key when a requested alert appears and matches it after a job list is sorted. Reversing the alerts tests whether the policy can choose different clicks on identical final screens. |
 | 2026‑10‑31 | [UI-UG 2: Advancing Mobile UI Understanding and Generation with Fine-Grained Supervision and Reinforcement Learning](https://arxiv.org/abs/2611.00926) | unspecified | Introduces UI-UG 2, a mobile UI model trained for component understanding, GUI grounding, and structured interface generation with render-aware RL. |
 | 2026‑10‑29 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | ios | Introduces online RL training for agents navigating live iOS apps, separating planning from UI grounding and using step-level and task-completion rewards. |
 | 2026‑10‑27 | [AdaGround: Token-Normalized Adaptive Zooming with Verifier-in-the-Loop Refinement for GUI Grounding](https://arxiv.org/abs/2610.36874) | unspecified | Introduces AdaGround, a training-free GUI grounding method that adjusts screenshot zoom to target size and uses a click verifier to refine or reject predictions. |

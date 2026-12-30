@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-356 source-reviewed resources tagged `memory`. Curated metadata; unknown facts are shown as —.
+357 source-reviewed resources tagged `memory`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (4)](#benchmarks) · [Datasets (4)](#datasets) · [Models (6)](#models) · [Agents (50)](#agents) · [Frameworks (51)](#frameworks) · [Tools (21)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (4)](#products) · [Learning resources (2)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (210)](#papers)
+**Contents:** [Benchmarks (4)](#benchmarks) · [Datasets (4)](#datasets) · [Models (6)](#models) · [Agents (50)](#agents) · [Frameworks (51)](#frameworks) · [Tools (21)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (4)](#products) · [Learning resources (2)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (211)](#papers)
 
 ## Benchmarks
 
@@ -208,6 +208,7 @@ All entries in this section: desktop.
 
 | Date | Resource | Environments | Description |
 | --- | --- | --- | --- |
+| 2026‑12‑28 | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | web | TickCUA stores a visual key when a requested alert appears and matches it after a job list is sorted. Reversing the alerts tests whether the policy can choose different clicks on identical final screens. |
 | 2026‑11‑04 | [Can LLM Agents Learn to Test? Maintaining Scoped Experience as Testing Evidence for Mobile GUI Testing](https://arxiv.org/abs/2611.05873) | android | AdaptiTest specifies scoped, revalidated memory for an LLM-based mobile GUI tester to reuse routes and locators across read-only Android test workflows. |
 | 2026‑11‑02 | [Coati: Host-Grounded Execution for Installable Mobile GUI Agents](https://arxiv.org/abs/2611.02644) | android | Introduces Coati, an installable Android GUI agent that checks action outcomes with phone-side evidence, stores per-app procedures, and routes simpler steps to a fast executor. |
 | 2026‑11‑02 | [ScienceCUA: Resource-to-Skill Construction and Execution-Guided Skill Evolution for Scientific Computer Use Agents](https://arxiv.org/abs/2611.03238) | unspecified | Introduces ScienceCUA, which turns scientific software documentation into reusable agent skills and revises them using execution feedback, with two audited evaluation variants. |

@@ -1,12 +1,12 @@
 {
-  "as_of_utc": "2026-12-24T16:15:15Z",
-  "total_records": 6828,
-  "curated_records": 5348,
-  "bibliographic_records": 3198,
-  "arxiv_active_records": 3145,
+  "as_of_utc": "2026-12-30T06:03:09Z",
+  "total_records": 6829,
+  "curated_records": 5349,
+  "bibliographic_records": 3199,
+  "arxiv_active_records": 3146,
   "non_arxiv_bibliographic_records": 53,
   "publication_metadata_records": 127,
-  "arxiv_archive_records": 4453,
+  "arxiv_archive_records": 4454,
   "excluded_records": 1308,
   "exclusion_revalidation_pending": 0,
   "metadata_only_records": 1480,
@@ -2842,7 +2842,7 @@
     "infrastructure": 122,
     "learning": 38,
     "model": 475,
-    "paper": 3161,
+    "paper": 3162,
     "product": 75,
     "survey": 37,
     "tool": 1162
@@ -2856,7 +2856,7 @@
     "linux": 550,
     "macos": 597,
     "unspecified": 825,
-    "web": 2746,
+    "web": 2747,
     "windows": 587
   },
   "curated_by_kind_and_environment": {
@@ -2953,7 +2953,7 @@
       "linux": 25,
       "macos": 18,
       "unspecified": 597,
-      "web": 661,
+      "web": 662,
       "windows": 43
     },
     "product": {

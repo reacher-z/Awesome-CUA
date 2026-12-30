@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,402 source-reviewed resources tagged `tool-integration`. Curated metadata; unknown facts are shown as —.
+1,403 source-reviewed resources tagged `tool-integration`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (5)](#datasets) · [Models (55)](#models) · [Agents (128)](#agents) · [Frameworks (212)](#frameworks) · [Tools (779)](#tools) · [Infrastructure (23)](#infrastructure) · [Products (15)](#products) · [Learning resources (8)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (142)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (5)](#datasets) · [Models (55)](#models) · [Agents (128)](#agents) · [Frameworks (212)](#frameworks) · [Tools (779)](#tools) · [Infrastructure (24)](#infrastructure) · [Products (15)](#products) · [Learning resources (8)](#learning-resources) · [Surveys (3)](#surveys) · [Papers (142)](#papers)
 
 ## Benchmarks
 
@@ -1257,6 +1257,7 @@
 | [BrowserOS / BrowserOS neo](https://github.com/browseros-ai/BrowserOS) | web, desktop, windows, macos, linux | — | code AGPL-3.0 | Chromium-based browser implementations for external agent control and built-in assistant workflows, with session visibility and replay facilities. | [✓ 2026‑10‑17](https://raw.githubusercontent.com/browseros-ai/BrowserOS/HEAD/README.md) |
 | [Celesto](https://github.com/CelestoAI/celesto) | desktop, linux, web | — | code Apache-2.0 | Celesto provisions secure, persistent virtual desktop computers and browser sandboxes for AI agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/CelestoAI/celesto/HEAD/README.md) |
 | [ChromiumFish](https://github.com/arman-bd/chromiumfish) | web, desktop, macos, linux | — | code MIT | ChromiumFish packages a modified Chromium browser for Playwright and external agents. It also includes an agent that reads pages and performs clicks, typing, and navigation. | [✓ 2026‑11‑09](https://github.com/arman-bd/chromiumfish) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | desktop, linux | — | code Apache-2.0 | Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs. | [✓ 2026‑12‑30](https://raw.githubusercontent.com/apenugon/chronovm/HEAD/README.md) |
 | [Computer Use (gVisor Cloud REPL)](https://github.com/r33drichards/computer-use) | desktop, web, linux | — | code Apache-2.0 | Provides a gVisor-isolated Linux desktop and Chromium container with persistent storage driven through a single JavaScript REPL MCP tool. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/r33drichards/computer-use/HEAD/README.md) |
 | [E2B](https://github.com/e2b-dev/E2B) | desktop | — | code Apache-2.0 | Cloud sandbox infrastructure for agents, with a Desktop SDK that exposes screenshots, mouse and keyboard control, application launch, and streaming. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/e2b-dev/E2B/HEAD/README.md) |
 | [GBOX](https://github.com/babelcloud/gbox) | cross-platform, android, desktop, macos, linux, windows, web | — | code Apache-2.0 | An environment service with CLI and MCP access that lets agents operate Android apps and desktop applications, including browsers and terminals. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/babelcloud/gbox/HEAD/README.md) |

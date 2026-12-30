@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-1,832 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
+1,833 source-reviewed resources tagged `desktop`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (227)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (78)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
+**Contents:** [Benchmarks (95)](#benchmarks) · [Datasets (78)](#datasets) · [Models (179)](#models) · [Agents (227)](#agents) · [Frameworks (309)](#frameworks) · [Tools (577)](#tools) · [Infrastructure (79)](#infrastructure) · [Products (23)](#products) · [Publishers (1)](#publishers) · [Learning resources (19)](#learning-resources) · [Surveys (2)](#surveys) · [Papers (244)](#papers)
 
 ## Benchmarks
 
@@ -1522,6 +1522,7 @@
 | [Celesto](https://github.com/CelestoAI/celesto) | desktop, linux, web | — | code Apache-2.0 | Celesto provisions secure, persistent virtual desktop computers and browser sandboxes for AI agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/CelestoAI/celesto/HEAD/README.md) |
 | [Cella](https://github.com/latere-ai/cella) | desktop, linux | — | code Apache-2.0 | A control plane for agent sandboxes defined by manifests. It runs workloads on several runtimes and exposes a virtual desktop with screen viewing and input controls. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/latere-ai/cella/HEAD/README.md) |
 | [ChromiumFish](https://github.com/arman-bd/chromiumfish) | web, desktop, macos, linux | — | code MIT | ChromiumFish packages a modified Chromium browser for Playwright and external agents. It also includes an agent that reads pages and performs clicks, typing, and navigation. | [✓ 2026‑11‑09](https://github.com/arman-bd/chromiumfish) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | desktop, linux | — | code Apache-2.0 | Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs. | [✓ 2026‑12‑30](https://raw.githubusercontent.com/apenugon/chronovm/HEAD/README.md) |
 | [ClawBox](https://github.com/coderkk1992/clawbox) | desktop, macos | — | code MIT | ClawBox runs OpenClaw and computer-use agents inside an isolated Apple Virtualization.framework macOS virtual machine sandbox. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/coderkk1992/clawbox/HEAD/README.md) |
 | [Computer Use (gVisor Cloud REPL)](https://github.com/r33drichards/computer-use) | desktop, web, linux | — | code Apache-2.0 | Provides a gVisor-isolated Linux desktop and Chromium container with persistent storage driven through a single JavaScript REPL MCP tool. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/r33drichards/computer-use/HEAD/README.md) |
 | [Computer Use VM](https://github.com/ZimengXiong/computer-use-vm) | desktop, macos | — | code MIT | Provisions disposable, headless macOS virtual machines so computer-use agents can operate isolated desktops without window switching. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/ZimengXiong/computer-use-vm/HEAD/README.md) |

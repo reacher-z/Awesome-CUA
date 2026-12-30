@@ -201809,5 +201809,27 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "ChronoVM",
+    "kind": "infrastructure",
+    "url": "https://github.com/apenugon/chronovm",
+    "environments": [
+      "desktop",
+      "linux"
+    ],
+    "topics": [
+      "sandbox",
+      "human-in-the-loop",
+      "tool-integration"
+    ],
+    "summary": "Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs.",
+    "verify_terms": [
+      "ChronoVM",
+      "microVM"
+    ],
+    "editorial_reviewed": true,
+    "reviewed_sha256": "22b958f24191dcb29e3c6cb8c1aa54031f77888d2f095b5a8789527ee94ae33d",
+    "reviewed_at": "2026-12-30T11:12:32Z"
   }
 ]

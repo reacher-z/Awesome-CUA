@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-382 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
+383 source-reviewed resources tagged `sandbox`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (63)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (101)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
+**Contents:** [Benchmarks (32)](#benchmarks) · [Datasets (1)](#datasets) · [Agents (27)](#agents) · [Frameworks (63)](#frameworks) · [Tools (71)](#tools) · [Infrastructure (102)](#infrastructure) · [Products (14)](#products) · [Publishers (1)](#publishers) · [Learning resources (3)](#learning-resources) · [Papers (69)](#papers)
 
 ## Benchmarks
 
@@ -263,6 +263,7 @@ All entries in this section: cross-platform, web.
 | [camofox-browser](https://github.com/jo-inc/camofox-browser) | web | — | code MIT | A browser server for AI agents that exposes accessibility snapshots and referenced page actions through a REST API, with isolated sessions and authenticated browsing support. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/jo-inc/camofox-browser/HEAD/README.md) |
 | [Celesto](https://github.com/CelestoAI/celesto) | desktop, linux, web | — | code Apache-2.0 | Celesto provisions secure, persistent virtual desktop computers and browser sandboxes for AI agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/CelestoAI/celesto/HEAD/README.md) |
 | [Cella](https://github.com/latere-ai/cella) | desktop, linux | — | code Apache-2.0 | A control plane for agent sandboxes defined by manifests. It runs workloads on several runtimes and exposes a virtual desktop with screen viewing and input controls. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/latere-ai/cella/HEAD/README.md) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | desktop, linux | — | code Apache-2.0 | Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs. | [✓ 2026‑12‑30](https://raw.githubusercontent.com/apenugon/chronovm/HEAD/README.md) |
 | [ClawBox](https://github.com/coderkk1992/clawbox) | desktop, macos | — | code MIT | ClawBox runs OpenClaw and computer-use agents inside an isolated Apple Virtualization.framework macOS virtual machine sandbox. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/coderkk1992/clawbox/HEAD/README.md) |
 | [CLYRedNote](https://github.com/Acrab-Agentic-Labs/AppSim-RedNote) | android | — | — | An Android Compose clone app for GUI-agent testing, with shopping, messaging, search, and content screens backed by seeded fictional data. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/Acrab-Agentic-Labs/AppSim-RedNote/HEAD/README.md) |
 | [Computer Use (gVisor Cloud REPL)](https://github.com/r33drichards/computer-use) | desktop, web, linux | — | code Apache-2.0 | Provides a gVisor-isolated Linux desktop and Chromium container with persistent storage driven through a single JavaScript REPL MCP tool. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/r33drichards/computer-use/HEAD/README.md) |

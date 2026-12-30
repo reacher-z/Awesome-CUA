@@ -6,7 +6,7 @@ Curated metadata. Each entry links its first-party evidence. Unknown facts are s
 
 *Paper* lists reviewed `introduced_by`/`documented_by` relations with the record's year. *License* lists publisher declarations by scope (code, data, weights, document). *Evidence* links the reviewed first-party snapshot and its retrieval date.
 
-**122 resources:** [Web (23)](#web) · [Desktop (33)](#desktop) · [Mobile (18)](#mobile) · [Cross-platform (46)](#cross-platform) · [Unspecified (2)](#unspecified)
+**123 resources:** [Web (23)](#web) · [Desktop (34)](#desktop) · [Mobile (18)](#mobile) · [Cross-platform (46)](#cross-platform) · [Unspecified (2)](#unspecified)
 
 Resources tagged with environments from more than one family are listed under *Cross-platform*; their exact environments stay in the table.
 
@@ -53,6 +53,7 @@ All entries in this section: web.
 | [Boxcar](https://github.com/Status-Labs/boxcar) | desktop, windows, linux | — | code MIT | Boxcar provisions disposable Windows 11 and Ubuntu desktop virtual-machine sandboxes for LLM computer-use agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/Status-Labs/boxcar/HEAD/README.md) |
 | [Browser Use macOS Harness](https://github.com/browser-use/macos-harness) | desktop, macos | — | code MIT | Official Browser Use harness for provisioning and driving isolated macOS virtual machines and desktop sessions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/browser-use/macos-harness/main/README.md) |
 | [Cella](https://github.com/latere-ai/cella) | desktop, linux | — | code Apache-2.0 | A control plane for agent sandboxes defined by manifests. It runs workloads on several runtimes and exposes a virtual desktop with screen viewing and input controls. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/latere-ai/cella/HEAD/README.md) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | desktop, linux | — | code Apache-2.0 | Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs. | [✓ 2026‑12‑30](https://raw.githubusercontent.com/apenugon/chronovm/HEAD/README.md) |
 | [ClawBox](https://github.com/coderkk1992/clawbox) | desktop, macos | — | code MIT | ClawBox runs OpenClaw and computer-use agents inside an isolated Apple Virtualization.framework macOS virtual machine sandbox. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/coderkk1992/clawbox/HEAD/README.md) |
 | [Computer Use VM](https://github.com/ZimengXiong/computer-use-vm) | desktop, macos | — | code MIT | Provisions disposable, headless macOS virtual machines so computer-use agents can operate isolated desktops without window switching. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/ZimengXiong/computer-use-vm/HEAD/README.md) |
 | [Cyberdesk](https://github.com/cyberdesk-hq/cyberdesk) | desktop, linux | — | code Apache-2.0 | Cyberdesk is an open-source virtual desktop orchestration platform and SDK for provisioning and controlling cloud desktop sandboxes for CUA. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/cyberdesk-hq/cyberdesk/HEAD/README.md) |

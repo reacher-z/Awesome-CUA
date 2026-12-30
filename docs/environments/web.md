@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-2,746 source-reviewed resources tagged `web`. Curated metadata; unknown facts are shown as —.
+2,747 source-reviewed resources tagged `web`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (210)](#benchmarks) · [Datasets (122)](#datasets) · [Models (190)](#models) · [Agents (247)](#agents) · [Frameworks (469)](#frameworks) · [Tools (681)](#tools) · [Infrastructure (65)](#infrastructure) · [Products (64)](#products) · [Learning resources (30)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (661)](#papers)
+**Contents:** [Benchmarks (210)](#benchmarks) · [Datasets (122)](#datasets) · [Models (190)](#models) · [Agents (247)](#agents) · [Frameworks (469)](#frameworks) · [Tools (681)](#tools) · [Infrastructure (65)](#infrastructure) · [Products (64)](#products) · [Learning resources (30)](#learning-resources) · [Surveys (7)](#surveys) · [Papers (662)](#papers)
 
 ## Benchmarks
 
@@ -2145,6 +2145,7 @@
 
 | Date | Resource | Environments | Description |
 | --- | --- | --- | --- |
+| 2026‑12‑28 | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | web | TickCUA stores a visual key when a requested alert appears and matches it after a job list is sorted. Reversing the alerts tests whether the policy can choose different clicks on identical final screens. |
 | 2026‑11‑04 | [MKD2World: A Typed Spatial MarkDown World Model For Web Agents](https://arxiv.org/abs/2611.06544) | web, desktop | Introduces MKD2World, a desktop web world model that represents interface elements in Typed Spatial Markdown and predicts post-action states, supported by AtomBlock-WebUI annotations. |
 | 2026‑11‑04 | [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039) | web | Baya compiles a web task into a program using a Trusted Website API before viewing live content, limiting how webpage prompt injections can alter agent control flow. |
 | 2026‑11‑03 | [Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining](https://arxiv.org/abs/2611.04142) | web | Applies sequential pattern mining to MiniWoB++ web-agent traces, producing reviewable failure signatures and an early-termination policy to reduce token use. |

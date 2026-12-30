@@ -201809,5 +201809,27 @@
     "reviewed_sha256": "27eacbfb85fb67f942d90d1d649c305c013f68d615320f79e4181099d8bc2e8b",
     "reviewed_at": "2026-12-09T05:34:00Z",
     "read_basis": "Primary README fetched at pinned revision 84ca182da055fafb6453dcec4a6defdbbfd987c1 on 2026-12-09; cross-checked against arXiv:2606.06741 and EMNLP 2026 ACL Anthology record 2026.emnlp-main.1118."
+  },
+  {
+    "name": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2612.44286",
+    "environments": [
+      "web"
+    ],
+    "topics": [
+      "memory",
+      "grounding",
+      "efficiency",
+      "evaluation"
+    ],
+    "summary": "TickCUA stores a visual key when a requested alert appears and matches it after a job list is sorted. Reversing the alerts tests whether the policy can choose different clicks on identical final screens.",
+    "scope": "core",
+    "verify_terms": [
+      "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters"
+    ],
+    "editorial_reviewed": true,
+    "reviewed_sha256": "acb6dd33c5f5ba32b9649949a96e871763c25b05478129b305ff299a8582eb49",
+    "reviewed_at": "2026-12-30T06:01:30Z"
   }
 ]

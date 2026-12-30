@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-554 source-reviewed resources tagged `efficiency`. Curated metadata; unknown facts are shown as —.
+555 source-reviewed resources tagged `efficiency`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (16)](#benchmarks) · [Datasets (1)](#datasets) · [Models (45)](#models) · [Agents (43)](#agents) · [Frameworks (115)](#frameworks) · [Tools (114)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (1)](#products) · [Learning resources (1)](#learning-resources) · [Papers (217)](#papers)
+**Contents:** [Benchmarks (16)](#benchmarks) · [Datasets (1)](#datasets) · [Models (45)](#models) · [Agents (43)](#agents) · [Frameworks (115)](#frameworks) · [Tools (114)](#tools) · [Infrastructure (1)](#infrastructure) · [Products (1)](#products) · [Learning resources (1)](#learning-resources) · [Papers (218)](#papers)
 
 ## Benchmarks
 
@@ -400,6 +400,7 @@ All entries in this section: web.
 
 | Date | Resource | Environments | Description |
 | --- | --- | --- | --- |
+| 2026‑12‑28 | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | web | TickCUA stores a visual key when a requested alert appears and matches it after a job list is sorted. Reversing the alerts tests whether the policy can choose different clicks on identical final screens. |
 | 2026‑11‑04 | [Visual Token Routing: Learning to keep tokens that matter](https://arxiv.org/abs/2611.06854) | unspecified | Introduces Visual Token Routing (VTR), which selects visual tokens from current and earlier screenshots to reduce computer-use agent inference cost while retaining action-relevant information. |
 | 2026‑11‑03 | [Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining](https://arxiv.org/abs/2611.04142) | web | Applies sequential pattern mining to MiniWoB++ web-agent traces, producing reviewable failure signatures and an early-termination policy to reduce token use. |
 | 2026‑11‑02 | [Coati: Host-Grounded Execution for Installable Mobile GUI Agents](https://arxiv.org/abs/2611.02644) | android | Introduces Coati, an installable Android GUI agent that checks action outcomes with phone-side evidence, stores per-app procedures, and routes simpler steps to a fast executor. |

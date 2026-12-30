@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-1,542 source-reviewed resources tagged `evaluation`. Curated metadata; unknown facts are shown as —.
+1,543 source-reviewed resources tagged `evaluation`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (307)](#benchmarks) · [Datasets (101)](#datasets) · [Models (29)](#models) · [Agents (45)](#agents) · [Frameworks (102)](#frameworks) · [Tools (74)](#tools) · [Infrastructure (31)](#infrastructure) · [Products (5)](#products) · [Publishers (1)](#publishers) · [Learning resources (12)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (822)](#papers)
+**Contents:** [Benchmarks (307)](#benchmarks) · [Datasets (101)](#datasets) · [Models (29)](#models) · [Agents (45)](#agents) · [Frameworks (102)](#frameworks) · [Tools (74)](#tools) · [Infrastructure (31)](#infrastructure) · [Products (5)](#products) · [Publishers (1)](#publishers) · [Learning resources (12)](#learning-resources) · [Surveys (13)](#surveys) · [Papers (823)](#papers)
 
 ## Benchmarks
 
@@ -787,6 +787,7 @@ All entries in this section: cross-platform, desktop.
 
 | Date | Resource | Environments | Description |
 | --- | --- | --- | --- |
+| 2026‑12‑28 | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286) | web | TickCUA stores a visual key when a requested alert appears and matches it after a job list is sorted. Reversing the alerts tests whether the policy can choose different clicks on identical final screens. |
 | 2026‑11‑03 | [Interpretable Early Termination of Web Navigation Agents via Closed Sequential Pattern Mining](https://arxiv.org/abs/2611.04142) | web | Applies sequential pattern mining to MiniWoB++ web-agent traces, producing reviewable failure signatures and an early-termination policy to reduce token use. |
 | 2026‑11‑02 | [Computer-Use Agents Gain Little Benefit from a World Model When Conditioned on Tutorials](https://arxiv.org/abs/2611.04073) | unspecified | RAG-PolicyJudge selects computer-use actions proposed with task-specific tutorials; the study compares its decisions with and without world-model rollouts. |
 | 2026‑11‑02 | [MAGAR: Multimodal Agents for GUI-Based 3D Mechanical Assembly and Minimal Rework](https://arxiv.org/abs/2611.02472) | unspecified | Introduces MAGAR-Bench for GUI-based 3D mechanical assembly decisions and recovery, and MAGAR, a selective correction method for assembly outputs and actions. |

@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All platforms](../environments.md) · [Research by topic](../topics.md)
 
-550 source-reviewed resources tagged `linux`. Curated metadata; unknown facts are shown as —.
+551 source-reviewed resources tagged `linux`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (25)](#benchmarks) · [Datasets (26)](#datasets) · [Models (21)](#models) · [Agents (77)](#agents) · [Frameworks (111)](#frameworks) · [Tools (198)](#tools) · [Infrastructure (59)](#infrastructure) · [Products (4)](#products) · [Learning resources (4)](#learning-resources) · [Papers (25)](#papers)
+**Contents:** [Benchmarks (25)](#benchmarks) · [Datasets (26)](#datasets) · [Models (21)](#models) · [Agents (77)](#agents) · [Frameworks (111)](#frameworks) · [Tools (198)](#tools) · [Infrastructure (60)](#infrastructure) · [Products (4)](#products) · [Learning resources (4)](#learning-resources) · [Papers (25)](#papers)
 
 ## Benchmarks
 
@@ -510,6 +510,7 @@
 | [Celesto](https://github.com/CelestoAI/celesto) | desktop, linux, web | — | code Apache-2.0 | Celesto provisions secure, persistent virtual desktop computers and browser sandboxes for AI agents. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/CelestoAI/celesto/HEAD/README.md) |
 | [Cella](https://github.com/latere-ai/cella) | desktop, linux | — | code Apache-2.0 | A control plane for agent sandboxes defined by manifests. It runs workloads on several runtimes and exposes a virtual desktop with screen viewing and input controls. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/latere-ai/cella/HEAD/README.md) |
 | [ChromiumFish](https://github.com/arman-bd/chromiumfish) | web, desktop, macos, linux | — | code MIT | ChromiumFish packages a modified Chromium browser for Playwright and external agents. It also includes an agent that reads pages and performs clicks, typing, and navigation. | [✓ 2026‑11‑09](https://github.com/arman-bd/chromiumfish) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | desktop, linux | — | code Apache-2.0 | Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs. | [✓ 2026‑12‑30](https://raw.githubusercontent.com/apenugon/chronovm/HEAD/README.md) |
 | [Computer Use (gVisor Cloud REPL)](https://github.com/r33drichards/computer-use) | desktop, web, linux | — | code Apache-2.0 | Provides a gVisor-isolated Linux desktop and Chromium container with persistent storage driven through a single JavaScript REPL MCP tool. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/r33drichards/computer-use/HEAD/README.md) |
 | [Cyberdesk](https://github.com/cyberdesk-hq/cyberdesk) | desktop, linux | — | code Apache-2.0 | Cyberdesk is an open-source virtual desktop orchestration platform and SDK for provisioning and controlling cloud desktop sandboxes for CUA. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/cyberdesk-hq/cyberdesk/HEAD/README.md) |
 | [Deck](https://github.com/cofy-x/deck) | cross-platform, desktop, macos, windows, linux | — | code Apache-2.0 | Deck is an open-source desktop cockpit for managing isolated local AI agent sandboxes, desktop sessions, and developer handoffs. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/cofy-x/deck/HEAD/README.md) |

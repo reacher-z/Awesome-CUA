@@ -2,9 +2,9 @@
 
 [Home](../../README.md) · [All topics](../topics.md) · [Full arXiv bibliography](../papers.md)
 
-355 source-reviewed resources tagged `human-in-the-loop`. Curated metadata; unknown facts are shown as —.
+356 source-reviewed resources tagged `human-in-the-loop`. Curated metadata; unknown facts are shown as —.
 
-**Contents:** [Benchmarks (5)](#benchmarks) · [Datasets (3)](#datasets) · [Models (2)](#models) · [Agents (82)](#agents) · [Frameworks (64)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (13)](#infrastructure) · [Products (10)](#products) · [Learning resources (1)](#learning-resources) · [Papers (107)](#papers)
+**Contents:** [Benchmarks (5)](#benchmarks) · [Datasets (3)](#datasets) · [Models (2)](#models) · [Agents (82)](#agents) · [Frameworks (64)](#frameworks) · [Tools (68)](#tools) · [Infrastructure (14)](#infrastructure) · [Products (10)](#products) · [Learning resources (1)](#learning-resources) · [Papers (107)](#papers)
 
 ## Benchmarks
 
@@ -269,6 +269,7 @@
 | [AgentTab](https://github.com/wolfiesch/chrome-bridge) | web | — | code MIT | AgentTab provides task-owned Chrome tabs for AI agents, with page snapshots, browser actions, human handoff, and optional review of consequential actions. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/wolfiesch/chrome-bridge/HEAD/README.md) |
 | [AriaOS](https://github.com/jeremie225ci/ariaos) | desktop, linux | — | — | AriaOS provisions a dedicated virtual machine desktop where computer-use agents operate GUI apps, terminals, and voice interactions. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/jeremie225ci/ariaos/HEAD/README.md) |
 | [Browserplane](https://github.com/mathisarends/browserplane) | web, desktop, linux | — | — | Reference control plane for scaling remote Chromium browsers with a Postgres-backed session broker and live WebSocket tab mirroring. | [✓ 2026‑11‑04](https://raw.githubusercontent.com/mathisarends/browserplane/main/README.md) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | desktop, linux | — | code Apache-2.0 | Bare-metal Linux 6.12 KVM microVM sandboxes for computer-use and coding agents, offering Merkle RAM and disk forks, interactive desktop replay, HITL freeze checkpoints, MCP tools, and Python/TypeScript SDKs. | [✓ 2026‑12‑30](https://raw.githubusercontent.com/apenugon/chronovm/HEAD/README.md) |
 | [ibara](https://github.com/MayberryDT/ibara) | desktop, linux, web | — | code MIT | ibara connects MCP-enabled agents to spare Omarchy computers for desktop and browser tasks. A console displays screens and tasks and lets a person take control. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/MayberryDT/ibara/HEAD/README.md) |
 | [Open Computer](https://github.com/Mintplex-Labs/open-computer) | desktop, linux, web | — | code AGPL-3.0 | Open Computer gives agents an isolated Debian desktop with a browser and native app controls. People can watch and assist through a live interface. | [✓ 2026‑11‑09](https://raw.githubusercontent.com/Mintplex-Labs/open-computer/HEAD/README.md) |
 | [Phi Browser](https://github.com/phibrowser/phibrowser-mac) | web, desktop, macos | — | code Apache-2.0 | Native macOS client of a Chromium browser whose agent Spaces let the built-in assistant or external agents drive windows over a consent-gated DevTools Protocol socket while the user watches and can take control. | [✓ 2026‑10‑18](https://raw.githubusercontent.com/phibrowser/phibrowser-mac/HEAD/README.md) |
